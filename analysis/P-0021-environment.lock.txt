@@ -1,0 +1,9 @@
+# P-0021 runtime lock (direct imports and Astropy's runtime dependencies)
+# Platform used: Windows x86_64
+# Python: 3.14.7
+astropy==8.0.3
+astropy-iers-data==0.2026.12.7.0.34.41
+numpy==2.5.4
+packaging==26.2
+pyerfa==2.0.1.5
+PyYAML==6.0.3
