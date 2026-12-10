@@ -1,10 +1,10 @@
 {
-  "protocol": "P-0018",
+  "protocol": "P-0022",
   "inputPath": "sources/world-catalogue/nasa-pscomppars.csv",
   "inputSha256": "f33ffcaed191df1782701e2bd617167bb6a41969350ec94445e27e8c9ca6bc05",
   "inputRows": 6448,
   "eligibleRows": 6448,
-  "outputPath": "sources/world-catalogue/seed.json",
+  "outputFileName": "seed.json",
   "outputSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
   "outputRecords": 100,
   "rankedExoplanetPoolSize": 6446,

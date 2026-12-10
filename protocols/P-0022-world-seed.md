@@ -1,4 +1,4 @@
-# P-0018 — frozen 100-world seed catalogue
+# P-0022 — frozen 100-world seed catalogue
 
 Status: frozen before downloading the archive rows. This iteration answers only whether the initial 100 identities can be generated deterministically from the proposed composition and a dated public snapshot. It does not assess atmospheric products or methane detectability.
 
@@ -13,7 +13,7 @@ Status: frozen before downloading the archive rows. This iteration answers only 
 
 - Source: NASA Exoplanet Archive TAP `pscomppars` table, queried for `pl_name,hostname,sy_dist` where `sy_dist IS NOT NULL AND sy_dist > 0`, ordered by `sy_dist,pl_name`.
 - The exact response bytes are saved before running selection. `input-manifest.json` records UTC retrieval time, TAP URL/query, HTTP status and headers where available, byte count and SHA-256. A changed or unavailable live service does not alter this snapshot.
-- Reproduction: `python sources/world-catalogue/generate_seed.py --input sources/world-catalogue/nasa-pscomppars.csv --output sources/world-catalogue/seed.json --manifest sources/world-catalogue/seed-manifest.json`.
+- Reproduction: `python sources/world-catalogue/generate_seed.py --input sources/world-catalogue/nasa-pscomppars.csv --output <fresh-dir>/seed.json --manifest <fresh-dir>/seed-manifest.json`.
 - The generator reads only the frozen CSV, the fixed six local targets, and these rules. It writes UTF-8 JSON with LF line endings and a final newline. The seed manifest records input hash, output hash, selected IDs, rank rule and exclusions.
 
 ## Scope and uncertainty

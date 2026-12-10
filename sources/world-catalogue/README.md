@@ -4,16 +4,16 @@ This directory contains a verbatim NASA Exoplanet Archive TAP snapshot, the inpu
 
 ## Replay
 
-From the repository root, with Python 3.10 or later:
+From the repository root, with Python 3.10 or later. For an independent replay, use fresh output paths such as:
 
 ```powershell
 python sources/world-catalogue/generate_seed.py `
   --input sources/world-catalogue/nasa-pscomppars.csv `
-  --output sources/world-catalogue/seed.json `
-  --manifest sources/world-catalogue/seed-manifest.json
+  --output results/world-catalogue-replay/seed.json `
+  --manifest results/world-catalogue-replay/seed-manifest.json
 ```
 
-To capture a new archive revision, choose new output and manifest paths. The capture utility refuses to overwrite an existing snapshot; never replace the frozen CSV or its `input-manifest.json`. Record any refresh as a new source revision and apply the selection rule in [P-0018](../../protocols/P-0018-world-seed.md).
+The generator refuses to overwrite an existing output or manifest, so replay into fresh files and compare their checksums with `seed.json` and `seed-manifest.json`. To capture a new archive revision, choose new input and manifest paths. The capture utility also refuses to overwrite an existing snapshot; never replace the frozen CSV or its `input-manifest.json`. Record any refresh as a new source revision and apply the selection rule in [P-0022](../../protocols/P-0022-world-seed.md).
 
 The recorded response contains 6,448 positive-distance PSCompPars rows. Both preselected spectroscopy targets were present, so the pool contains 6,446 rows after excluding them; no malformed, duplicate-name or incomplete rows were encountered. The generator selected the 92 nearest remaining rows using numeric `sy_dist`, followed by exact planet name for ties. The resulting 100 IDs are unique. No planet observations, spectra or methane outcomes were accessed.
 

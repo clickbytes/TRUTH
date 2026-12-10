@@ -75,6 +75,8 @@ def main() -> None:
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, required=True)
     args = parser.parse_args()
+    if args.output.exists() or args.manifest.exists():
+        raise SystemExit("Refusing to overwrite an existing seed or manifest; choose fresh output and manifest paths")
     rows, exclusions = load_rows(args.input)
     by_name = {row["name"]: row for row in rows}
 
@@ -121,12 +123,12 @@ def main() -> None:
     output_bytes = canonical_bytes(selected)
     args.output.write_bytes(output_bytes)
     manifest = {
-        "protocol": "P-0018",
+        "protocol": "P-0022",
         "inputPath": args.input.as_posix(),
         "inputSha256": sha256(args.input),
         "inputRows": len(rows) + len(exclusions),
         "eligibleRows": len(rows),
-        "outputPath": args.output.as_posix(),
+        "outputFileName": args.output.name,
         "outputSha256": hashlib.sha256(output_bytes).hexdigest(),
         "outputRecords": len(selected),
         "rankedExoplanetPoolSize": len(ranked),
