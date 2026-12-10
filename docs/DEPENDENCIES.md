@@ -25,3 +25,7 @@ Other projects referenced in ASAP's own audit (not individually re-read this ite
 
 ## Proposed integration contract
 TRUTH owns detector/material response, inverse instrument design, causal test protocol. ASAP owns science target/selection evaluation; GERG forward observation windows; NICEIL/BABE state and trajectory; MATTER metadata/provenance; Objectivity/AVED/SEED/time-matters conditional models; SENSILICA/NOVA optional benchmarked implementation. Pin commit IDs and check licenses before importing any code/data, do not recursively clone all siblings by default. First use read-only adapters or exported manifests; no shared API assumed to exist. Avoid evidence double counting when two projects share data.
+
+## Follow-up checkout audit
+
+The [full repository scan](SIBLING-CONTEXT.md) adds commit and tree IDs, available data and code, historical submodule pins, licence files and a searchable local catalogue. It identifies the original ANDROMEDA documents inside GERG and records the corrected research-boilerplate README blob. The [version manifest](../sources/sibling-revisions.json) preserves both the historical entries and the identifiers verified against the acquired Git objects.

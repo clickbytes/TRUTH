@@ -20,3 +20,7 @@ Evidence classes: primary paper/official documentation, sibling proposal or comp
 
 ## Claim ledger
 No empirical TRUTH claims. Hypotheses H-H01, H-M01, H-M02, H-F01, H-F02 are proposed in HYPOTHESIS.md. Standard causality is the null assumption; the causal-support argument is a conditional deduction, not an experiment. First protocol P-0001 is proposed, not frozen or executed. No measured medium or FTL result.
+
+## Repository source collection
+
+The [source and integration report](../docs/SIBLING-CONTEXT.md) identifies concrete inputs for each TRUTH track. The [revision manifest](sibling-revisions.json) records the acquired commits, file counts, nested pins, historical document identifiers and verified source digests. The [local full-text index](checkouts/context.sqlite) and [working copies](checkouts/) can be restored using the commands in the report.
