@@ -23,6 +23,7 @@ Evidence classes: primary paper/official documentation, sibling proposal or comp
 | S015 | [Groves et al. release mask and geometry](../iterations/I-0011.md) | NGC 628 catalogue centers and the ESO DR1.1 segmentation image. The catalogue and cube share observational lineage. |
 | S016 | [NIST isotope mass inputs](P-0013-mass-inputs.json), [primary CO uncertainty review](P-0010-mader-primary-source.md) | Evaluated neutral-atom masses, measured line provenance and unresolved uncertainty semantics. |
 | S017 | [Frozen NASA Exoplanet Archive PSCompPars snapshot](world-catalogue/README.md), [I-0022](../iterations/I-0022.md) | Confirmed exoplanet identities, host names and composite system distances for the initial 100-world seed; not observation products or methane evidence. |
+| S018 | [Frozen NASA Atmospheric Spectroscopy metadata snapshot](world-catalogue-coverage/README.md), [I-0023](../iterations/I-0023.md) | Exact-name coverage metadata for the seed identities; not file retrieval, unique visits, pipeline accounting or methane evidence. |
 
 ## Claim ledger
 The [claim ledger](../claims/development.md) identifies the scope and falsifier of each development result. The archival extraction uses observed astronomical data. Instrument and timing comparisons use simulations. The [P-0001 development subset](../iterations/I-0002.md) has been executed. The full held-out evaluation and physical validation of the [research hypotheses](../HYPOTHESIS.md) remain open.
