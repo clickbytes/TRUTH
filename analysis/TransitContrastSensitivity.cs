@@ -47,7 +47,7 @@ var scenarios = correlations.Select(rho =>
 }).ToArray();
 double worst = scenarios.Max(scenario => scenario.PooledThresholdPpm);
 using var output = File.Open(args[2], FileMode.CreateNew);
-JsonSerializer.Serialize(output, new Report("P-0025", scenarios, worst, worst <= 100), SensitivityJson.Default.Report);
+JsonSerializer.Serialize(output, new Report("P-0025", scenarios, worst, worst <= 100), new SensitivityJson(new JsonSerializerOptions(SensitivityJson.Default.Options) { NewLine = "\n" }).Report);
 output.WriteByte(10);
 
 static double Information(Bin[] bins, double rho)

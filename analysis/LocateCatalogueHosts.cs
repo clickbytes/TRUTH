@@ -69,7 +69,7 @@ if (hosts.Single(host => host.Status == "reference-origin").TargetIds.Length != 
     throw new InvalidDataException("Wrong local control membership.");
 
 using var output = File.Open(args[2], FileMode.CreateNew);
-JsonSerializer.Serialize(output, new Map("P-0024", 100, hosts.Count, distanceDifferences, hosts), MapJson.Default.Map);
+JsonSerializer.Serialize(output, new Map("P-0024", 100, hosts.Count, distanceDifferences, hosts), new MapJson(new JsonSerializerOptions(MapJson.Default.Options) { NewLine = "\n" }).Map);
 output.WriteByte(10);
 
 static Point Project(double longitude, double latitude, double distancePc)
