@@ -2,7 +2,7 @@
 
 **Preserve information. Reconstruct matter. Test the limits of observation.**
 
-**Research status.** TRUTH is an instrument and materials research programme with a synthetic development pilot and measured software benchmarks. Astronomical, instrument and laboratory validation remain open.
+**Research status.** TRUTH has a reproducible extraction from archival astronomical data, synthetic instrument and receiver studies, molecular reference calculations and measured software benchmarks. Independent validation of instrument performance, material response and physical timing remains open.
 
 ## Mission
 
@@ -37,9 +37,9 @@ H and M are the primary tracks. F is a gated research subtrack. The reference sc
 
 | Track | Available today | What remains open |
 |---|---|---|
-| H | [414 configurations and 13,248 synthetic trials](iterations/I-0002.md). The [CPU/GPU comparison](iterations/I-0005.md) includes paired end-to-end CPU timings and an isolated GPU pixel benchmark. | Stronger calibrated estimators, real detector effects, independent spectra and a final evaluation split. |
-| M | [CO rotational isotope shift](iterations/I-0003.md) from two measured ¹³CO hyperfine components and a ¹²CO line. The fit-derived catalogue comparison is recorded separately. | Empirical uncertainty of the ¹²CO input, independent replication and response of a usable material. |
-| F | [36 deterministic receiver traces](iterations/I-0004.md) with a sham, a delayed signal and a causal reshaping filter. | Independent physical timing, source choices and detector calibration. |
+| H | [13,248 synthetic pilot trials](iterations/I-0002.md), a [57-channel archival spectrum](iterations/I-0010.md) and [10,240 paired synthetic line-recovery trials](iterations/I-0014.md). | Empirical covariance, aperture-matched flux references, independently calibrated data and a final evaluation split. |
+| M | [Measured CO line inputs](iterations/I-0003.md) and a [comparison of two isotope mass conventions](iterations/I-0013.md). | [¹²CO uncertainty semantics](iterations/I-0009.md), an independent molecular family and measured material response. |
+| F | [Noiseless receiver controls](iterations/I-0004.md), [white-noise false alarms](iterations/I-0012.md) and [correlated-noise controls](iterations/I-0015.md). | Independent physical timing, source choices and detector calibration. |
 
 ## Run the reference checks
 
@@ -58,7 +58,7 @@ For execution with a worker limit and single-trial replay, see the [pilot CLI](s
 
 The [calibrated centroid comparison](iterations/I-0006.md) uses disjoint training and evaluation scenes. The [checkpoint benchmark](iterations/I-0008.md) measures the final runner at 12 and 16 workers.
 
-The [native ESO input inventory](iterations/I-0007.md) identifies the NGC 628 PHANGS-MUSE cube. The [observational baseline](iterations/I-0010.md) uses the collaboration's CADC release to recover a spectrum in a fixed 3 arcsec aperture. An independent implementation reproduced the 705-pixel membership and all 57 channel sums. The reported errors include diagonal variance only.
+The [native ESO input inventory](iterations/I-0007.md) identifies the NGC 628 PHANGS-MUSE cube. A [second CADC download](iterations/I-0017.md) reproduced the spectrum for a fixed 3 arcsec aperture. Independent geometry and flux reductions agreed on 705 pixels and all 57 channels. The reported errors include diagonal variance only. The [catalogue footprint check](iterations/I-0011.md) found all 705 pixels outside the segmented nebular regions.
 
 ## Research documents
 

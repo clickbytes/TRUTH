@@ -19,9 +19,12 @@ Evidence classes: primary paper/official documentation, sibling proposal or comp
 | S011 | [HITRAN](https://hitran.org/), [JINA REACLIB](https://reaclib.jinaweb.org/), [SkyNet](https://jonaslippuner.com/research/skynet/) | planned data/solver evaluation; not ingested |
 | S012 | [PySCF](https://pyscf.org/), [Psi4](https://psicode.org/), [Quantum ESPRESSO](https://www.quantum-espresso.org/), [ExoMol](https://www.exomol.com/) | candidate toolchain, versions not installed or benchmarked |
 | S013 | [Sibling audit](../docs/DEPENDENCIES.md) | reviewed versions and boundaries; internal proposals not independent verification |
+| S014 | [PHANGS-MUSE archive and paper attribution](P-0008-provenance.md), [CADC acquisition lock](P-0009-cutout-lock.json) | Native reduced NGC 628 spectrum, units, WCS, variance and retained source digests. |
+| S015 | [Groves et al. release mask and geometry](../iterations/I-0011.md) | NGC 628 catalogue centers and the ESO DR1.1 segmentation image. The catalogue and cube share observational lineage. |
+| S016 | [NIST isotope mass inputs](P-0013-mass-inputs.json), [primary CO uncertainty review](P-0010-mader-primary-source.md) | Evaluated neutral-atom masses, measured line provenance and unresolved uncertainty semantics. |
 
 ## Claim ledger
-No empirical TRUTH claims. Hypotheses H-H01, H-M01, H-M02, H-F01, H-F02 are proposed in HYPOTHESIS.md. Standard causality is the null assumption; the causal-support argument is a conditional deduction, not an experiment. First protocol P-0001 is proposed, not frozen or executed. No measured medium or FTL result.
+The [claim ledger](../claims/development.md) identifies the scope and falsifier of each development result. The archival extraction uses observed astronomical data. Instrument and timing comparisons use simulations. The [P-0001 development subset](../iterations/I-0002.md) has been executed. The full held-out evaluation and physical validation of the [research hypotheses](../HYPOTHESIS.md) remain open.
 
 ## Repository source collection
 
