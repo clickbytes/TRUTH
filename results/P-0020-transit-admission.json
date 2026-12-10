@@ -1,0 +1,89 @@
+{
+  "protocol": "P-0020",
+  "sourceCommit": "a86e7747d311f8a61c598bc336e93761c5439428",
+  "jwstProgramme": 1331,
+  "windowsMicrometres": [
+    [
+      1.6,
+      1.75
+    ],
+    [
+      2.2,
+      2.5
+    ],
+    [
+      3.15,
+      3.55
+    ]
+  ],
+  "visits": [
+    {
+      "number": 1,
+      "bytes": 3216,
+      "gitBlobSha1": "70a7bcc110a8582d30e6a87487cf32f441b1a0c1",
+      "sha256": "4df7eb3f1c0c6e8d07156077b6eb16f3f0e6672a57ad81a88e302c01ceea2366",
+      "bins": 67,
+      "minCentreMicrometres": 0.6292,
+      "maxCentreMicrometres": 5.2084,
+      "minimumReportedErrorPpm": 63.3,
+      "maximumReportedErrorPpm": 3528.8,
+      "windowBinCounts": [
+        2,
+        4,
+        4
+      ],
+      "catalogueEligible": true
+    },
+    {
+      "number": 2,
+      "bytes": 3229,
+      "gitBlobSha1": "ec5b7a8293ca727427e97dd3ba1293ac6f0edd76",
+      "sha256": "75c67ce331de8ec85485bd18dbde7549adb24ae96d4314964c87b9dd68ebbeae",
+      "bins": 67,
+      "minCentreMicrometres": 0.6292,
+      "maxCentreMicrometres": 5.2084,
+      "minimumReportedErrorPpm": 70,
+      "maximumReportedErrorPpm": 2791.7,
+      "windowBinCounts": [
+        2,
+        4,
+        4
+      ],
+      "catalogueEligible": true
+    },
+    {
+      "number": 3,
+      "bytes": 3212,
+      "gitBlobSha1": "94a89b49696c3f77a40bc3e134467516f865be53",
+      "sha256": "2f9209a690ddbd90bd2cf3736f0ea03b5c735126ee84f77007ee96cfc7ab2369",
+      "bins": 67,
+      "minCentreMicrometres": 0.6292,
+      "maxCentreMicrometres": 5.2084,
+      "minimumReportedErrorPpm": 52.3,
+      "maximumReportedErrorPpm": 2320.4,
+      "windowBinCounts": [
+        2,
+        4,
+        4
+      ],
+      "catalogueEligible": true
+    },
+    {
+      "number": 4,
+      "bytes": 3214,
+      "gitBlobSha1": "1bc7315f77ff439670b2516dd4873801d1fc32fb",
+      "sha256": "a5f6de55da17dcac87f0e8749c73c96abf1066406c0cde5ba1c2355f2b2a17ac",
+      "bins": 67,
+      "minCentreMicrometres": 0.6292,
+      "maxCentreMicrometres": 5.2084,
+      "minimumReportedErrorPpm": 58.6,
+      "maximumReportedErrorPpm": 4069.5,
+      "windowBinCounts": [
+        2,
+        4,
+        4
+      ],
+      "catalogueEligible": true
+    }
+  ]
+}
