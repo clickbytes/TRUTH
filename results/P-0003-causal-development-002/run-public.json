@@ -1,0 +1,14 @@
+{
+  "schema": "p0003-run-v1",
+  "protocolHash": "57533f4d6d522556e7ad14b78c2e95756039f5456e50264e4e5ab060ff94ab51",
+  "cliHash": "61726014376383c41b33006fefce65d0b6b1c03311b7d6091e41a2a4bf3a6a4a",
+  "runtime": {
+    "command": "dotnet run --project src/Truth.Causal -- run --out results/P-0003-causal-development-002",
+    "framework": ".NET 10.0.14",
+    "operatingSystem": "Microsoft Windows 10.0.19044",
+    "architecture": "X64",
+    "runtimeVersion": "10.0.14"
+  },
+  "originalRunLockSha256": "2264250a3f21607c4d1a4414e4905f8c636a87efadb91e02a32b5230d0d4e7ac",
+  "provenanceNote": "Public metadata copy. The original process command contained the checkout path. The original lock is identified by its hash."
+}

@@ -1,0 +1,3 @@
+# These archived runs are checksummed over the bytes emitted by their producing runtime.
+P-0003-causal-development-*/causal-results.json -text whitespace=cr-at-eol
+P-0003-causal-development-003/run.json -text whitespace=cr-at-eol
