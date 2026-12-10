@@ -37,3 +37,5 @@ jobs:
       - run: dotnet run --file analysis/CoMassSensitivity.cs -- sources/P-0002-observed-v1.json sources/P-0013-mass-inputs.json results/P-0013-mass-sensitivity.json
       - run: git diff --exit-code -- results/P-0013-mass-sensitivity.json
       - run: dotnet run --file analysis/AuditLineBenchmark.cs -- results/P-0016/benchmark.json.gz
+      - run: ./tests/CheckWorldCatalogue.ps1
+        shell: pwsh
