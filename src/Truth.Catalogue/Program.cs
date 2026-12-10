@@ -28,6 +28,7 @@ app.MapGet("/api/revisions/{revision:int}", (int revision) => store.Revision(rev
 app.MapGet("/api/proposals", () => Results.Ok(store.Proposals()));
 app.MapGet("/api/reserve", () => Results.Ok(store.Reserve()));
 app.MapGet("/api/audit", (int? take) => Results.Ok(store.Audit(take ?? 200)));
+app.MapTaskRoutes(new CatalogueTaskStore(dbPath));
 app.MapGet("/api/catalogue/export", (HttpContext context) => Export(store.Current().Revision, context));
 app.MapGet("/api/revisions/{revision:int}/export", (int revision, HttpContext context) => Export(revision, context));
 app.MapPost("/api/proposals", async (SubmitProposal? request) =>

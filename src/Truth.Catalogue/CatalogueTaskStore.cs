@@ -157,7 +157,8 @@ public sealed class CatalogueTaskStore
         using var transaction = db.BeginTransaction(deferred: false);
         var task = ReadById(db, transaction, id) ?? throw new CatalogueTaskNotFoundException($"Task '{id}' was not found.");
         var now = DateTimeOffset.UtcNow;
-        if (task.Status != "claimed" || !string.Equals(task.LeaseOwner, request.Agent, StringComparison.Ordinal) || task.LeaseExpiresUtc <= now)
+        if (task.Status != "claimed" || !string.Equals(task.LeaseOwner, request.Agent, StringComparison.Ordinal) ||
+            task.ClaimedUtc != request.ClaimedUtc || task.LeaseExpiresUtc <= now)
             throw new CatalogueTaskConflictException("Only the current claimant may close a task before its lease expires.");
         using (var update = db.CreateCommand())
         {
@@ -197,7 +198,7 @@ public sealed class CatalogueTaskStore
 
 public sealed record CreateTaskRequest(string? RequestId, string Title, string CreatedBy, IReadOnlyList<string>? SourceReferences);
 public sealed record ClaimTaskRequest(string Agent, int LeaseSeconds = 300);
-public sealed record CloseTaskRequest(string Agent, string? Note);
+public sealed record CloseTaskRequest(string Agent, DateTimeOffset ClaimedUtc, string? Note);
 public sealed record CatalogueTask(string Id, string? RequestId, string Title, string CreatedBy, IReadOnlyList<string> SourceReferences,
     string Status, DateTimeOffset CreatedUtc, DateTimeOffset? ClaimedUtc, string? LeaseOwner, DateTimeOffset? LeaseExpiresUtc,
     DateTimeOffset? ClosedUtc, string? ClosedBy, string? CloseNote);

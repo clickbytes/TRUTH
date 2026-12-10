@@ -13,7 +13,7 @@ The host can place this call beside its existing route mappings; catalogue snaps
 - `GET /api/tasks` lists tasks oldest first.
 - `POST /api/tasks` accepts `{ requestId?, title, createdBy, sourceReferences? }`. A `requestId` is optional; when supplied, repeating an identical create returns the same task, while reusing it for different content returns 409. Source references are stored as supplied.
 - `POST /api/tasks/claim` accepts `{ agent, leaseSeconds? }`; the default lease is 300 seconds, bounded to 1–86,400. It returns 200 and the claimed task, or 204 when no open or expired task is available.
-- `POST /api/tasks/{id}/close` accepts `{ agent, note? }`. Only the current claimant can close a task before its lease expires. Missing task returns 404; expired or wrong-owner claims return 409.
+- `POST /api/tasks/{id}/close` accepts `{ agent, claimedUtc, note? }`. Echo the exact `claimedUtc` from the claim response. Only the current claimant and current lease can close a task before expiry. A missing task returns 404. Expired, superseded or wrong-owner claims return 409.
 
 Claim and close each acquire a SQLite `BEGIN IMMEDIATE` transaction. Candidate selection and claim update happen in that same transaction, so concurrent processes sharing this database cannot both claim one live lease. An expired task becomes eligible for a new claim; reclaim replaces the lease owner and timestamps. All times are stored as UTC ISO-8601 values. Closed tasks are terminal.
 
