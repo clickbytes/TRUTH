@@ -1,0 +1,9 @@
+{
+  "source": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+  "query": "select pl_name,hostname,glon,glat,sy_dist,sy_disterr1,sy_disterr2 from pscomppars where pl_name in ('TRAPPIST-1 e','LHS 1140 b','Proxima Cen b','Proxima Cen d','Barnard b','Barnard c','Barnard d','Barnard e','eps Eri b','GJ 887 b','GJ 887 c','GJ 887 d','GJ 887 e','Ross 128 b','Gl 725 A b','GJ 15 A b','GJ 15 A c','tau Cet f','tau Cet g','tau Cet h','eps Ind A b','GJ 1061 b','GJ 1061 c','GJ 1061 d','YZ Cet b','YZ Cet c','YZ Cet d','Teegarden''s Star b','Teegarden''s Star c','Teegarden''s Star d','Kapteyn c','Wolf 1061 b','Wolf 1061 c','Wolf 1061 d','GJ 9066 c','GJ 674 b','GJ 687 b','GJ 687 c','GJ 876 b','GJ 876 c','GJ 876 d','GJ 876 e','GJ 1002 b','GJ 1002 c','GJ 832 b','GJ 682 b','GJ 682 c','GJ 3323 b','GJ 3323 c','GJ 251 b','GJ 251 c','GJ 411 b','HD 95735 c','GJ 229 A c','GJ 229 b','HD 180617 b','GJ 273 b','GJ 273 c','HD 20794 b','HD 20794 d','HD 20794 e','HD 20794 f','HN Lib b','GJ 896 A b','GJ 581 b','GJ 581 c','GJ 581 e','GJ 338 B b','GJ 625 b','HD 219134 b','HD 219134 c','HD 219134 d','HD 219134 f','HD 219134 g','HD 219134 h','Gl 725 B c','LTT 1445 A b','LTT 1445 A c','GJ 393 b','GJ 4274 b','GJ 4274 c','GJ 667 C b','GJ 667 C c','GJ 667 C e','GJ 667 C f','GJ 667 C g','GJ 514 b','GJ 3378 b','GJ 1151 c','GJ 486 b','Gl 686 b','GJ 1289 b','61 Vir b','61 Vir c') order by pl_name",
+  "format": "json",
+  "retrievedUtc": "2026-12-10T23:11:25.3754736+00:00",
+  "sha256": "7059fe35492d621a697085986dcae21c5b159e5f303a97cbc05337cdfda88b7d",
+  "bytes": 15535,
+  "expectedTargets": 94
+}
