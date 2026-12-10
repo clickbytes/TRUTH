@@ -1,0 +1,97 @@
+{
+  "protocol": "P-0025",
+  "scenarios": [
+    {
+      "rho": 0,
+      "visits": [
+        {
+          "number": 1,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.00010558068255344453,
+          "thresholdPpm": 351.12535525836586
+        },
+        {
+          "number": 2,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.00013936299428677674,
+          "thresholdPpm": 305.6192389082297
+        },
+        {
+          "number": 3,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.00023405723422457403,
+          "thresholdPpm": 235.82692591272118
+        },
+        {
+          "number": 4,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.00017675570104999183,
+          "thresholdPpm": 271.37367067708675
+        }
+      ],
+      "pooledThresholdPpm": 140.89094597048359
+    },
+    {
+      "rho": 0.4,
+      "visits": [
+        {
+          "number": 1,
+          "bins": 10,
+          "fisherPerPpmSquared": 7.718193300124312E-05,
+          "thresholdPpm": 410.67342353455206
+        },
+        {
+          "number": 2,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.00010465092423946949,
+          "thresholdPpm": 352.68167127586975
+        },
+        {
+          "number": 3,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.00017697206174177314,
+          "thresholdPpm": 271.2077333218021
+        },
+        {
+          "number": 4,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.0001327254555973636,
+          "thresholdPpm": 313.16795176254374
+        }
+      ],
+      "pooledThresholdPpm": 162.73435388200733
+    },
+    {
+      "rho": 0.8,
+      "visits": [
+        {
+          "number": 1,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.0001398318642892405,
+          "thresholdPpm": 305.10642297395964
+        },
+        {
+          "number": 2,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.0002081920478312389,
+          "thresholdPpm": 250.04740727476158
+        },
+        {
+          "number": 3,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.0003549391322420872,
+          "thresholdPpm": 191.5038381792683
+        },
+        {
+          "number": 4,
+          "bins": 10,
+          "fisherPerPpmSquared": 0.0002641303749642042,
+          "thresholdPpm": 221.99605165560362
+        }
+      ],
+      "pooledThresholdPpm": 116.01662040586464
+    }
+  ],
+  "worstPooledThresholdPpm": 162.73435388200733,
+  "meets100PpmGate": false
+}
