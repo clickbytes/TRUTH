@@ -7,4 +7,3 @@
   </PropertyGroup>
   <ItemGroup><ProjectReference Include="../../src/Truth.Core/Truth.Core.csproj" /></ItemGroup>
 </Project>
-

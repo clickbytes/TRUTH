@@ -8,9 +8,10 @@ namespace Truth.PilotReport;
 record Scene(double Photons, double DriftFwhm, double SeparationFwhm, bool Heterogeneous,
     double ReferenceFraction, double DriftCorrelation);
 record Result(double? CentroidErrorFwhm, double? IntegratedRatioErrorDex,
-    double? SpatialContrastErrorDex, double DetectedSciencePhotons, string? Failure);
+    double? SpatialContrastErrorDex, double DetectedSciencePhotons, string? Failure,
+    string? CentroidStatus, string? IntegratedRatioStatus, string? SpatialContrastStatus);
 record Trial(string Schema, string Id, int Repetition, ulong SourceSeed, ulong Seed, string Arm, Scene Scene, Result Result);
-record Endpoint(string Name, Func<Result, double?> Read);
+record Endpoint(string Name, Func<Result, double?> Read, Func<Result, string?> Status);
 record Grid(double[] Photons, double[] DriftFwhm, double[] SeparationFwhm, bool[] Heterogeneous,
     double[] ReferenceFraction, double[] DriftCorrelation);
 record Manifest(string Version, ulong[] Seeds, int Repetitions, Grid Grids);
@@ -26,9 +27,9 @@ static class Program
     };
     static readonly Endpoint[] Endpoints =
     [
-        new("centroid_fwhm", r => r.CentroidErrorFwhm),
-        new("integrated_o3n2_dex", r => r.IntegratedRatioErrorDex),
-        new("spatial_contrast_dex", r => r.SpatialContrastErrorDex)
+        new("centroid_fwhm", r => r.CentroidErrorFwhm, r => r.CentroidStatus),
+        new("integrated_o3n2_dex", r => r.IntegratedRatioErrorDex, r => r.IntegratedRatioStatus),
+        new("spatial_contrast_dex", r => r.SpatialContrastErrorDex, r => r.SpatialContrastStatus)
     ];
 
     static int Main(string[] args)
@@ -49,8 +50,9 @@ static class Program
                   ?? throw new InvalidDataException("Missing run lock");
         if (run.Schema != "truth-run-v1" || run.Manifest.Version != "pilot-v1")
             throw new InvalidDataException("Unsupported run lock");
-        var records = File.ReadLines(inputPath).Select(line =>
-            JsonSerializer.Deserialize<Trial>(line, Json) ?? throw new InvalidDataException("Null trial")).ToArray();
+        if (Convert.ToHexStringLower(SHA256.HashData(JsonSerializer.SerializeToUtf8Bytes(run.Manifest, Json))) != run.ConfigHash)
+            throw new InvalidDataException("Run manifest differs from its stored configuration hash");
+        var records = File.ReadLines(inputPath).Select(ReadTrial).ToArray();
         if (records.Length == 0 || records.Any(t => t.Schema != "trial-v1" || t.Arm is not ("A" or "B" or "C")))
             throw new InvalidDataException("Invalid or empty trial input");
         if (records.Select(t => t.Id).Distinct().Count() != records.Length)
@@ -68,6 +70,7 @@ static class Program
 
         var byCondition = new StringBuilder("arm,photons,drift_fwhm,separation_fwhm,heterogeneous,reference_fraction,drift_correlation,endpoint,attempted,valid,flagged,mean_error,rmse,mean_detected_science_photons\n");
         var paired = new StringBuilder("comparison,photons,drift_fwhm,separation_fwhm,heterogeneous,reference_fraction,drift_correlation,endpoint,attempted,valid_pairs,rmse_base,rmse_compared,rmse_base_minus_compared,bootstrap_low,bootstrap_high\n");
+        var statuses = new StringBuilder("arm,photons,drift_fwhm,separation_fwhm,heterogeneous,reference_fraction,drift_correlation,endpoint,status,count\n");
         foreach (var ((arm, scene), rows) in groups.OrderBy(g => g.Key.Arm, StringComparer.Ordinal)
                      .ThenBy(g => SceneColumns(g.Key.Scene), StringComparer.Ordinal))
         {
@@ -75,6 +78,13 @@ static class Program
             foreach (var endpoint in Endpoints)
             {
                 var valid = rows.Select(t => endpoint.Read(t.Result)).OfType<double>().ToArray();
+                var reportedStatuses = rows.Select(t => t.Result.Failure ?? endpoint.Status(t.Result) ??
+                    (endpoint.Read(t.Result).HasValue ? "valid" : "missing without a reported reason"));
+                foreach (var status in reportedStatuses.GroupBy(s => s).OrderBy(g => g.Key, StringComparer.Ordinal))
+                {
+                    var reason = status.Key.Replace("\"", "\"\"");
+                    statuses.AppendLine($"{arm},{columns},{endpoint.Name},\"{reason}\",{status.Count()}");
+                }
                 double? mean = valid.Length == 0 ? null : valid.Average();
                 var flagged = rows.Count(t => t.Result.Failure != null);
                 byCondition.AppendLine($"{arm},{columns},{endpoint.Name},{rows.Length},{valid.Length},{flagged},{Format(mean)},{Format(Rms(valid))},{Format(rows.Average(t => t.Result.DetectedSciencePhotons))}");
@@ -103,6 +113,7 @@ static class Program
         Directory.CreateDirectory(destination);
         File.WriteAllText(Path.Combine(destination, "by-condition.csv"), byCondition.ToString().ReplaceLineEndings("\n"));
         File.WriteAllText(Path.Combine(destination, "paired.csv"), paired.ToString().ReplaceLineEndings("\n"));
+        File.WriteAllText(Path.Combine(destination, "status-counts.csv"), statuses.ToString().ReplaceLineEndings("\n"));
         using var input = File.OpenRead(args[0]);
         var summary = new
         {
@@ -116,6 +127,26 @@ static class Program
         File.WriteAllText(Path.Combine(destination, "summary.json"), metadata + "\n");
         Console.WriteLine(metadata);
         return 0;
+    }
+
+    static Trial ReadTrial(string line)
+    {
+        using var doc = JsonDocument.Parse(line);
+        var root = doc.RootElement;
+        using var payload = new MemoryStream();
+        using (var writer = new Utf8JsonWriter(payload))
+        {
+            writer.WriteStartObject();
+            foreach (var name in new[] { "schema", "id", "repetition", "sourceSeed", "seed", "arm", "scene", "result" })
+            {
+                writer.WritePropertyName(name);
+                root.GetProperty(name).WriteTo(writer);
+            }
+            writer.WriteEndObject();
+        }
+        if (Convert.ToHexStringLower(SHA256.HashData(payload.GetBuffer().AsSpan(0, (int)payload.Length))) != root.GetProperty("integrity").GetString())
+            throw new InvalidDataException("Trial payload checksum mismatch for " + root.GetProperty("id").GetString());
+        return root.Deserialize<Trial>(Json) ?? throw new InvalidDataException("Null trial");
     }
 
     static IEnumerable<(string, Scene)> ExpectedGroups(Grid grid)

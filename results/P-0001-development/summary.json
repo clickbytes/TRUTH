@@ -1,0 +1,13 @@
+{
+  "phase": "development",
+  "records": 13248,
+  "conditions": 414,
+  "repeatsPerCondition": 32,
+  "inputSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515",
+  "ConfigHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89",
+  "ModelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+  "bootstrapDraws": 1000,
+  "bootstrapSeed": 26317,
+  "uncertainty": "Exploratory paired percentile interval per condition on finite endpoint pairs; no multiple-testing adjustment.",
+  "flaggedTrials": 0
+}

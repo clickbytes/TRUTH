@@ -1,0 +1,227 @@
+[
+  {
+    "Round": 0,
+    "Workers": 1,
+    "Trials": 13248,
+    "WallSeconds": 1.9079632,
+    "TrialsPerSecond": 6943.530147751278,
+    "MaxSampledWorkingSetBytes": 58580992,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 1,
+    "Trials": 13248,
+    "WallSeconds": 1.9351106,
+    "TrialsPerSecond": 6846.1203199445035,
+    "MaxSampledWorkingSetBytes": 58560512,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 2,
+    "Trials": 13248,
+    "WallSeconds": 1.4337986,
+    "TrialsPerSecond": 9239.791418404231,
+    "MaxSampledWorkingSetBytes": 51974144,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 4,
+    "Trials": 13248,
+    "WallSeconds": 1.1703081,
+    "TrialsPerSecond": 11320.095964472946,
+    "MaxSampledWorkingSetBytes": 54423552,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 6,
+    "Trials": 13248,
+    "WallSeconds": 1.0047636,
+    "TrialsPerSecond": 13185.191024037893,
+    "MaxSampledWorkingSetBytes": 50839552,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 8,
+    "Trials": 13248,
+    "WallSeconds": 1.0642619,
+    "TrialsPerSecond": 12448.063770769206,
+    "MaxSampledWorkingSetBytes": 53100544,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 10,
+    "Trials": 13248,
+    "WallSeconds": 0.9439486,
+    "TrialsPerSecond": 14034.66248056303,
+    "MaxSampledWorkingSetBytes": 51060736,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 12,
+    "Trials": 13248,
+    "WallSeconds": 0.9294617,
+    "TrialsPerSecond": 14253.41141006671,
+    "MaxSampledWorkingSetBytes": 52584448,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 1,
+    "Workers": 16,
+    "Trials": 13248,
+    "WallSeconds": 0.9218377,
+    "TrialsPerSecond": 14371.293341550254,
+    "MaxSampledWorkingSetBytes": 52801536,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 16,
+    "Trials": 13248,
+    "WallSeconds": 0.9105233,
+    "TrialsPerSecond": 14549.87478079913,
+    "MaxSampledWorkingSetBytes": 55263232,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 12,
+    "Trials": 13248,
+    "WallSeconds": 0.9079799,
+    "TrialsPerSecond": 14590.631356487078,
+    "MaxSampledWorkingSetBytes": 54407168,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 10,
+    "Trials": 13248,
+    "WallSeconds": 0.9574272,
+    "TrialsPerSecond": 13837.083383467692,
+    "MaxSampledWorkingSetBytes": 50110464,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 8,
+    "Trials": 13248,
+    "WallSeconds": 1.024434,
+    "TrialsPerSecond": 12932.019046615009,
+    "MaxSampledWorkingSetBytes": 52027392,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 6,
+    "Trials": 13248,
+    "WallSeconds": 1.0157569,
+    "TrialsPerSecond": 13042.490777074712,
+    "MaxSampledWorkingSetBytes": 51970048,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 4,
+    "Trials": 13248,
+    "WallSeconds": 1.0768668,
+    "TrialsPerSecond": 12302.357171750491,
+    "MaxSampledWorkingSetBytes": 53071872,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 2,
+    "Trials": 13248,
+    "WallSeconds": 1.3528037,
+    "TrialsPerSecond": 9792.995096036477,
+    "MaxSampledWorkingSetBytes": 53243904,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 2,
+    "Workers": 1,
+    "Trials": 13248,
+    "WallSeconds": 1.9347876,
+    "TrialsPerSecond": 6847.26323447597,
+    "MaxSampledWorkingSetBytes": 58589184,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 2,
+    "Trials": 13248,
+    "WallSeconds": 1.3916035,
+    "TrialsPerSecond": 9519.953061342545,
+    "MaxSampledWorkingSetBytes": 50880512,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 4,
+    "Trials": 13248,
+    "WallSeconds": 1.0730647,
+    "TrialsPerSecond": 12345.947080357782,
+    "MaxSampledWorkingSetBytes": 51560448,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 6,
+    "Trials": 13248,
+    "WallSeconds": 1.0309618,
+    "TrialsPerSecond": 12850.136639398277,
+    "MaxSampledWorkingSetBytes": 51445760,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 8,
+    "Trials": 13248,
+    "WallSeconds": 1.0061957,
+    "TrialsPerSecond": 13166.424781978298,
+    "MaxSampledWorkingSetBytes": 54804480,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 10,
+    "Trials": 13248,
+    "WallSeconds": 0.9472725,
+    "TrialsPerSecond": 13985.416023372367,
+    "MaxSampledWorkingSetBytes": 52342784,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 12,
+    "Trials": 13248,
+    "WallSeconds": 0.9085294,
+    "TrialsPerSecond": 14581.80659866373,
+    "MaxSampledWorkingSetBytes": 52555776,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 16,
+    "Trials": 13248,
+    "WallSeconds": 0.8775528,
+    "TrialsPerSecond": 15096.527525181391,
+    "MaxSampledWorkingSetBytes": 52797440,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  },
+  {
+    "Round": 3,
+    "Workers": 1,
+    "Trials": 13248,
+    "WallSeconds": 1.9367237,
+    "TrialsPerSecond": 6840.418176325306,
+    "MaxSampledWorkingSetBytes": 60801024,
+    "TrialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515"
+  }
+]

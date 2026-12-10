@@ -33,7 +33,7 @@ flowchart TD
 | F (within M) | Field-sensitive matter, causality and signal speed | Separate prompt detection, prediction, fast group velocity and new information |
 | X | Integration | Independent demonstration at equal resources |
 
-Two primary tracks (H/M); F is a gated research subtrack, not a third prerequisite. All are proposed, not implemented.
+H and M are the primary tracks. F is a gated research subtrack. The first H implementation runs a public synthetic pilot in C# on .NET 10. Its 414 configurations cover an integrated spectrograph, a simultaneous reference and two spatial channels. The [development report](iterations/I-0002.md) includes the complete trial archive, missing endpoints and measured CPU scaling.
 
 ## Research documents
 
@@ -52,4 +52,4 @@ Two primary tracks (H/M); F is a gated research subtrack, not a third prerequisi
 
 A more sensitive detector does not change the speed of propagation. No algorithm may use future samples or inaccessible ground truth. Report both error and throughput; reject a filter that merely destroys information. Real physical transformations (redshift, Doppler, lensing, absorption) are not automatically errors. All empirical claims need a declared reference, uncertainty, control, reproducible code and independent validation. No unmeasured value is silently treated as known.
 
-No hardware or materials have been built or validated. This is the initial design specification.
+Hardware, materials and held-out scientific validation remain open.

@@ -88,6 +88,19 @@ foreach (Arm arm in Enum.GetValues<Arm>())
         Spectrograph.Run(scene with { DriftFwhm = 0 }, arm, (ulong)i).CentroidErrorFwhm).ToArray();
     Check(zeroDriftCentroids.All(x => x.HasValue && double.IsFinite(x.Value)) &&
           zeroDriftCentroids.Distinct().Count() > 1, $"{arm}: photon noise affects measured centroid at zero drift");
+    // At zero drift and with the full pixel window the total is a sum of independent
+    // Poisson counts. Check two budgets spanning the two sampler branches.
+    foreach (var photons in new[] { 1_000, 100_000 })
+    {
+        var samples = Enumerable.Range(20_000, 2048).Select(i => Spectrograph.Run(
+            scene with { Photons = photons, DriftFwhm = 0 }, arm, (ulong)i).DetectedSciencePhotons).ToArray();
+        double expected = photons * (0.95 - (arm == Arm.A ? 0 : scene.ReferenceFraction));
+        var mean = samples.Average();
+        var variance = samples.Sum(x => (x - mean) * (x - mean)) / (samples.Length - 1);
+        Check(Math.Abs(mean - expected) < 6 * Math.Sqrt(expected / samples.Length) &&
+              Math.Abs(variance / expected - 1) < 0.15,
+            $"{arm}: Poisson total at {photons} input photons (mean={mean:F2}, variance/expected={variance / expected:F3})");
+    }
 }
 
 foreach (var bad in new[]

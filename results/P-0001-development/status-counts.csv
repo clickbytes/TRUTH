@@ -1,0 +1,1258 @@
+arm,photons,drift_fwhm,separation_fwhm,heterogeneous,reference_fraction,drift_correlation,endpoint,status,count
+A,1000,0,0,false,0,0,centroid_fwhm,"valid",32
+A,1000,0,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0,0,true,0,0,centroid_fwhm,"valid",32
+A,1000,0,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0,1,false,0,0,centroid_fwhm,"valid",32
+A,1000,0,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0,1,true,0,0,centroid_fwhm,"valid",32
+A,1000,0,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0,2,false,0,0,centroid_fwhm,"valid",32
+A,1000,0,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0,2,true,0,0,centroid_fwhm,"valid",32
+A,1000,0,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0.25,0,false,0,0,centroid_fwhm,"valid",32
+A,1000,0.25,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0.25,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0.25,0,true,0,0,centroid_fwhm,"valid",32
+A,1000,0.25,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0.25,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0.25,1,false,0,0,centroid_fwhm,"valid",32
+A,1000,0.25,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0.25,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0.25,1,true,0,0,centroid_fwhm,"valid",32
+A,1000,0.25,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0.25,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0.25,2,false,0,0,centroid_fwhm,"valid",32
+A,1000,0.25,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0.25,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,0.25,2,true,0,0,centroid_fwhm,"valid",32
+A,1000,0.25,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,0.25,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,1,0,false,0,0,centroid_fwhm,"valid",32
+A,1000,1,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,1,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,1,0,true,0,0,centroid_fwhm,"valid",32
+A,1000,1,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,1,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,1,1,false,0,0,centroid_fwhm,"valid",32
+A,1000,1,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,1,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,1,1,true,0,0,centroid_fwhm,"valid",32
+A,1000,1,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,1,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,1,2,false,0,0,centroid_fwhm,"valid",32
+A,1000,1,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,1000,1,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,1000,1,2,true,0,0,centroid_fwhm,"valid",32
+A,1000,1,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,1000,1,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0,0,false,0,0,centroid_fwhm,"valid",32
+A,10000,0,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0,0,true,0,0,centroid_fwhm,"valid",32
+A,10000,0,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0,1,false,0,0,centroid_fwhm,"valid",32
+A,10000,0,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0,1,true,0,0,centroid_fwhm,"valid",32
+A,10000,0,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0,2,false,0,0,centroid_fwhm,"valid",32
+A,10000,0,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0,2,true,0,0,centroid_fwhm,"valid",32
+A,10000,0,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0.25,0,false,0,0,centroid_fwhm,"valid",32
+A,10000,0.25,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0.25,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0.25,0,true,0,0,centroid_fwhm,"valid",32
+A,10000,0.25,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0.25,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0.25,1,false,0,0,centroid_fwhm,"valid",32
+A,10000,0.25,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0.25,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0.25,1,true,0,0,centroid_fwhm,"valid",32
+A,10000,0.25,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0.25,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0.25,2,false,0,0,centroid_fwhm,"valid",32
+A,10000,0.25,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0.25,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,0.25,2,true,0,0,centroid_fwhm,"valid",32
+A,10000,0.25,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,0.25,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,1,0,false,0,0,centroid_fwhm,"valid",32
+A,10000,1,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,1,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,1,0,true,0,0,centroid_fwhm,"valid",32
+A,10000,1,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,1,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,1,1,false,0,0,centroid_fwhm,"valid",32
+A,10000,1,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,1,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,1,1,true,0,0,centroid_fwhm,"valid",32
+A,10000,1,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,1,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,1,2,false,0,0,centroid_fwhm,"valid",32
+A,10000,1,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,10000,1,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,10000,1,2,true,0,0,centroid_fwhm,"valid",32
+A,10000,1,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,10000,1,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0,0,false,0,0,centroid_fwhm,"valid",32
+A,100000,0,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0,0,true,0,0,centroid_fwhm,"valid",32
+A,100000,0,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0,1,false,0,0,centroid_fwhm,"valid",32
+A,100000,0,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0,1,true,0,0,centroid_fwhm,"valid",32
+A,100000,0,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0,2,false,0,0,centroid_fwhm,"valid",32
+A,100000,0,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0,2,true,0,0,centroid_fwhm,"valid",32
+A,100000,0,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0.25,0,false,0,0,centroid_fwhm,"valid",32
+A,100000,0.25,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0.25,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0.25,0,true,0,0,centroid_fwhm,"valid",32
+A,100000,0.25,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0.25,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0.25,1,false,0,0,centroid_fwhm,"valid",32
+A,100000,0.25,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0.25,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0.25,1,true,0,0,centroid_fwhm,"valid",32
+A,100000,0.25,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0.25,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0.25,2,false,0,0,centroid_fwhm,"valid",32
+A,100000,0.25,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0.25,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,0.25,2,true,0,0,centroid_fwhm,"valid",32
+A,100000,0.25,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,0.25,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,1,0,false,0,0,centroid_fwhm,"valid",32
+A,100000,1,0,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,1,0,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,1,0,true,0,0,centroid_fwhm,"valid",32
+A,100000,1,0,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,1,0,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,1,1,false,0,0,centroid_fwhm,"valid",32
+A,100000,1,1,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,1,1,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,1,1,true,0,0,centroid_fwhm,"valid",32
+A,100000,1,1,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,1,1,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,1,2,false,0,0,centroid_fwhm,"valid",32
+A,100000,1,2,false,0,0,integrated_o3n2_dex,"valid",32
+A,100000,1,2,false,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+A,100000,1,2,true,0,0,centroid_fwhm,"valid",32
+A,100000,1,2,true,0,0,integrated_o3n2_dex,"valid",32
+A,100000,1,2,true,0,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,0,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,0,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,0,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,0,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,0,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,0,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,0,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,0,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,1,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,0,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,1,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,0,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,1,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,0,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,1,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,0,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,2,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,0,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,2,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,0,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,2,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,0,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0,2,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,0,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,0.25,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,false,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,0.25,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,false,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,0.25,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,true,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,0.25,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,0,true,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,0,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,0.25,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,false,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,0.25,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,false,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,0.25,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,true,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,0.25,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,1,true,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,0.25,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,false,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,0.25,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,false,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,0.25,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,true,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,0.25,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,0.25,2,true,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,0.25,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,1,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,1,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,false,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,1,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,0,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,1,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,1,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,false,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,1,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,0,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,1,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,1,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,true,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,1,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,0,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,1,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,1,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,0,true,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,1,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,0,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,1,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,1,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,false,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,1,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,1,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,1,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,1,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,false,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,1,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,1,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,1,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,1,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,true,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,1,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,1,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,1,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,1,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,1,true,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,1,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,1,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,false,0.05,0,centroid_fwhm,"valid",32
+B,1000,1,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,1,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,false,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,1,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,2,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,false,0.15,0,centroid_fwhm,"valid",32
+B,1000,1,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,1,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,false,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,1,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,2,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,true,0.05,0,centroid_fwhm,"valid",32
+B,1000,1,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,1000,1,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,true,0.05,0.9,centroid_fwhm,"valid",32
+B,1000,1,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,2,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,true,0.15,0,centroid_fwhm,"valid",32
+B,1000,1,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,1000,1,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,1000,1,2,true,0.15,0.9,centroid_fwhm,"valid",32
+B,1000,1,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,1000,1,2,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,0,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,0,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,0,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,0,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,0,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,0,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,0,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,0,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,1,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,0,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,1,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,0,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,1,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,0,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,1,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,0,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,2,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,0,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,2,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,0,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,2,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,0,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0,2,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,0,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,0.25,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,false,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,0.25,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,false,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,0.25,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,true,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,0.25,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,0,true,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,0,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,0.25,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,false,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,0.25,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,false,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,0.25,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,true,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,0.25,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,1,true,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,0.25,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,false,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,0.25,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,false,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,0.25,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,true,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,0.25,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,0.25,2,true,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,0.25,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,1,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,1,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,false,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,1,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,0,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,1,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,1,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,false,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,1,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,0,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,1,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,1,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,true,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,1,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,0,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,1,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,1,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,0,true,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,1,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,0,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,1,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,1,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,false,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,1,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,1,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,1,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,1,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,false,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,1,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,1,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,1,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,1,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,true,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,1,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,1,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,1,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,1,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,1,true,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,1,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,1,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,false,0.05,0,centroid_fwhm,"valid",32
+B,10000,1,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,1,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,false,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,1,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,2,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,false,0.15,0,centroid_fwhm,"valid",32
+B,10000,1,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,1,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,false,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,1,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,2,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,true,0.05,0,centroid_fwhm,"valid",32
+B,10000,1,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,10000,1,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,true,0.05,0.9,centroid_fwhm,"valid",32
+B,10000,1,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,2,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,true,0.15,0,centroid_fwhm,"valid",32
+B,10000,1,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,10000,1,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,10000,1,2,true,0.15,0.9,centroid_fwhm,"valid",32
+B,10000,1,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,10000,1,2,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,0,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,0,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,0,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,0,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,0,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,0,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,0,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,0,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,1,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,0,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,1,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,0,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,1,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,0,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,1,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,0,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,2,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,0,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,2,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,0,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,2,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,0,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0,2,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,0,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,0.25,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,false,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,0.25,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,false,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,0.25,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,true,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,0.25,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,0,true,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,0,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,0.25,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,false,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,0.25,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,false,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,0.25,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,true,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,0.25,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,1,true,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,0.25,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,false,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,0.25,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,false,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,0.25,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,true,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,0.25,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,0.25,2,true,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,0.25,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,1,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,1,0,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,false,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,1,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,0,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,1,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,1,0,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,false,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,1,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,0,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,1,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,1,0,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,true,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,1,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,0,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,1,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,1,0,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,0,true,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,1,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,0,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,1,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,1,1,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,false,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,1,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,1,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,1,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,1,1,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,false,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,1,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,1,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,1,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,1,1,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,true,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,1,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,1,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,1,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,1,1,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,1,true,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,1,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,1,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,false,0.05,0,centroid_fwhm,"valid",32
+B,100000,1,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,1,2,false,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,false,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,1,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,2,false,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,false,0.15,0,centroid_fwhm,"valid",32
+B,100000,1,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,1,2,false,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,false,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,1,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,2,false,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,true,0.05,0,centroid_fwhm,"valid",32
+B,100000,1,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+B,100000,1,2,true,0.05,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,true,0.05,0.9,centroid_fwhm,"valid",32
+B,100000,1,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,2,true,0.05,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,true,0.15,0,centroid_fwhm,"valid",32
+B,100000,1,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+B,100000,1,2,true,0.15,0,spatial_contrast_dex,"Not measured by integrated arm.",32
+B,100000,1,2,true,0.15,0.9,centroid_fwhm,"valid",32
+B,100000,1,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+B,100000,1,2,true,0.15,0.9,spatial_contrast_dex,"Not measured by integrated arm.",32
+C,1000,0,0,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,0,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0,0,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,0,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0,0,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,0,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0,0,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,0,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0,1,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,0,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,0,1,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,0,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,0,1,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,0,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0,1,true,0.05,0,spatial_contrast_dex,"No usable regional line counts.",3
+C,1000,0,1,true,0.05,0,spatial_contrast_dex,"valid",29
+C,1000,0,1,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,0,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0,1,true,0.15,0,spatial_contrast_dex,"No usable regional line counts.",3
+C,1000,0,1,true,0.15,0,spatial_contrast_dex,"valid",29
+C,1000,0,2,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,0,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,0,2,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,0,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,0,2,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,0,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0,2,true,0.05,0,spatial_contrast_dex,"No usable regional line counts.",1
+C,1000,0,2,true,0.05,0,spatial_contrast_dex,"valid",31
+C,1000,0,2,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,0,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,0.25,0,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,0.25,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,false,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,false,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,0.25,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,false,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,false,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,0.25,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,true,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,true,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,0.25,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,0,true,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,0,true,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,0.25,1,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,0.25,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,0.25,1,false,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,1000,0.25,1,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,0.25,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,0.25,1,false,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,1000,0.25,1,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,0.25,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,true,0.05,0,spatial_contrast_dex,"No usable regional line counts.",2
+C,1000,0.25,1,true,0.05,0,spatial_contrast_dex,"valid",30
+C,1000,0.25,1,true,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"No usable regional line counts.",3
+C,1000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"valid",29
+C,1000,0.25,1,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,0.25,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,true,0.15,0,spatial_contrast_dex,"No usable regional line counts.",2
+C,1000,0.25,1,true,0.15,0,spatial_contrast_dex,"valid",30
+C,1000,0.25,1,true,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"No usable regional line counts.",2
+C,1000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"valid",30
+C,1000,0.25,2,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,0.25,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,0.25,2,false,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,1000,0.25,2,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,0.25,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,0.25,2,false,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,1000,0.25,2,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,0.25,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,true,0.05,0,spatial_contrast_dex,"No usable regional line counts.",1
+C,1000,0.25,2,true,0.05,0,spatial_contrast_dex,"valid",31
+C,1000,0.25,2,true,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"No usable regional line counts.",1
+C,1000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"valid",31
+C,1000,0.25,2,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,0.25,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,true,0.15,0,spatial_contrast_dex,"No usable regional line counts.",1
+C,1000,0.25,2,true,0.15,0,spatial_contrast_dex,"valid",31
+C,1000,0.25,2,true,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,0.25,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"No usable regional line counts.",1
+C,1000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"valid",31
+C,1000,1,0,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,1,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,1,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,false,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,1,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,0,false,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,1,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,1,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,false,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,1,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,0,false,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,1,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,1,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,true,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,1,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,0,true,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,1,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,1,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,0,true,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,1,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,0,true,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,1000,1,1,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,1,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,1,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,1,1,false,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,1,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,1,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,1000,1,1,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,1,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,1,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,1,1,false,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,1,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,1,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,1000,1,1,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,1,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,1,1,true,0.05,0,spatial_contrast_dex,"No usable regional line counts.",6
+C,1000,1,1,true,0.05,0,spatial_contrast_dex,"valid",26
+C,1000,1,1,true,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,1,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,1,true,0.05,0.9,spatial_contrast_dex,"No usable regional line counts.",4
+C,1000,1,1,true,0.05,0.9,spatial_contrast_dex,"valid",28
+C,1000,1,1,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,1,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,1,1,true,0.15,0,spatial_contrast_dex,"No usable regional line counts.",4
+C,1000,1,1,true,0.15,0,spatial_contrast_dex,"valid",28
+C,1000,1,1,true,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,1,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,1,true,0.15,0.9,spatial_contrast_dex,"No usable regional line counts.",4
+C,1000,1,1,true,0.15,0.9,spatial_contrast_dex,"valid",28
+C,1000,1,2,false,0.05,0,centroid_fwhm,"valid",32
+C,1000,1,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,1,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,1,2,false,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,1,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,2,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,1000,1,2,false,0.15,0,centroid_fwhm,"valid",32
+C,1000,1,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,1,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,1,2,false,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,1,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,2,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,1000,1,2,true,0.05,0,centroid_fwhm,"valid",32
+C,1000,1,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,1000,1,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,1000,1,2,true,0.05,0.9,centroid_fwhm,"valid",32
+C,1000,1,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,2,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,1000,1,2,true,0.15,0,centroid_fwhm,"valid",32
+C,1000,1,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,1000,1,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,1000,1,2,true,0.15,0.9,centroid_fwhm,"valid",32
+C,1000,1,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,1000,1,2,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,0,0,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,0,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0,0,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,0,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0,0,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,0,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0,0,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,0,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0,1,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,0,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0,1,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,0,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0,1,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,0,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0,1,true,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0,1,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,0,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0,1,true,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0,2,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,0,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0,2,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,0,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0,2,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,0,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0,2,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,0,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,0,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,0.25,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,false,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,false,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,0.25,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,false,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,false,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,0.25,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,true,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,true,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,0.25,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,0,true,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,0,true,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,0.25,1,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,0.25,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,false,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,0.25,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,false,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,0.25,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,true,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,true,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,0.25,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,true,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,1,true,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,0.25,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,false,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,0.25,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,false,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,0.25,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,true,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,0.25,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,0.25,2,true,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,0.25,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,0,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,1,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,1,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,false,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,1,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,0,false,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,1,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,1,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,false,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,1,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,0,false,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,1,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,1,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,true,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,1,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,0,true,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,1,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,1,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,0,true,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,1,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,0,true,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,10000,1,1,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,1,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,1,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,1,1,false,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,1,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,1,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,1,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,1,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,1,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,1,1,false,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,1,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,1,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,1,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,1,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,1,1,true,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,1,1,true,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,1,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,1,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,1,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,1,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,1,1,true,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,1,1,true,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,1,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,1,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,2,false,0.05,0,centroid_fwhm,"valid",32
+C,10000,1,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,1,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,1,2,false,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,1,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,2,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,2,false,0.15,0,centroid_fwhm,"valid",32
+C,10000,1,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,1,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,1,2,false,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,1,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,2,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,2,true,0.05,0,centroid_fwhm,"valid",32
+C,10000,1,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,10000,1,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,10000,1,2,true,0.05,0.9,centroid_fwhm,"valid",32
+C,10000,1,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,2,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,10000,1,2,true,0.15,0,centroid_fwhm,"valid",32
+C,10000,1,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,10000,1,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,10000,1,2,true,0.15,0.9,centroid_fwhm,"valid",32
+C,10000,1,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,10000,1,2,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,0,0,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,0,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0,0,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,0,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0,0,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,0,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0,0,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,0,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0,1,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,0,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0,1,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,0,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0,1,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,0,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0,1,true,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0,1,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,0,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0,1,true,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0,2,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,0,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0,2,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,0,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0,2,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,0,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0,2,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,0,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,0,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,0.25,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,false,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,false,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,0.25,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,false,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,false,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,0.25,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,true,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,true,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,0.25,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,0,true,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,0,true,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,0.25,1,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,0.25,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,false,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,0.25,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,false,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,0.25,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,true,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,true,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,0.25,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,true,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,1,true,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,1,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,0.25,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,false,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,0.25,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,false,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,0.25,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,true,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,0.25,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,0.25,2,true,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,0.25,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,0.25,2,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,0,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,1,0,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,1,0,false,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,false,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,1,0,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,0,false,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,1,0,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,1,0,false,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,false,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,1,0,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,0,false,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,1,0,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,1,0,true,0.05,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,true,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,1,0,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,0,true,0.05,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,1,0,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,1,0,true,0.15,0,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,0,true,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,1,0,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,0,true,0.15,0.9,spatial_contrast_dex,"Unidentifiable at configured separation.",32
+C,100000,1,1,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,1,1,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,1,1,false,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,1,1,false,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,1,1,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,1,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,1,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,1,1,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,1,1,false,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,1,1,false,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,1,1,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,1,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,1,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,1,1,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,1,1,true,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,1,1,true,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,1,1,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,1,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,1,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,1,1,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,1,1,true,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,1,1,true,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,1,1,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,1,true,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,2,false,0.05,0,centroid_fwhm,"valid",32
+C,100000,1,2,false,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,1,2,false,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,1,2,false,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,1,2,false,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,2,false,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,2,false,0.15,0,centroid_fwhm,"valid",32
+C,100000,1,2,false,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,1,2,false,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,1,2,false,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,1,2,false,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,2,false,0.15,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,2,true,0.05,0,centroid_fwhm,"valid",32
+C,100000,1,2,true,0.05,0,integrated_o3n2_dex,"valid",32
+C,100000,1,2,true,0.05,0,spatial_contrast_dex,"valid",32
+C,100000,1,2,true,0.05,0.9,centroid_fwhm,"valid",32
+C,100000,1,2,true,0.05,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,2,true,0.05,0.9,spatial_contrast_dex,"valid",32
+C,100000,1,2,true,0.15,0,centroid_fwhm,"valid",32
+C,100000,1,2,true,0.15,0,integrated_o3n2_dex,"valid",32
+C,100000,1,2,true,0.15,0,spatial_contrast_dex,"valid",32
+C,100000,1,2,true,0.15,0.9,centroid_fwhm,"valid",32
+C,100000,1,2,true,0.15,0.9,integrated_o3n2_dex,"valid",32
+C,100000,1,2,true,0.15,0.9,spatial_contrast_dex,"valid",32

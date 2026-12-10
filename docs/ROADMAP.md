@@ -1,6 +1,6 @@
 # Proposed roadmap and measurable gates
 
-Status: no completed research gate; documentation only. This is a proposed ordering, not a time estimate. Track H/M concurrently, F conditional, X after validated gains.
+The [source audit](../iterations/I-0001.md) and [H development pilot](../iterations/I-0002.md) are complete. This ordering tracks scientific gates. H and M can proceed concurrently, F is conditional, and X requires validated gains.
 
 | ID | Work | Deliverable | Exit condition |
 |---|---|---|---|
@@ -49,4 +49,4 @@ Implement P-0001 without claiming real-world results. Start with standard calibr
 
 Parallel M: validate nominal isotope shift against measured/held-out CO spectra; catalogue known molecular/atomic references across relevant band; choose one accessible measured medium. Parallel F: reproduce published distinction between pulse peak and information; derive a no-go for a causal linear detector and log its domain. F beyond this is blocked until a finite physical alternative is specified.
 
-Track gate statuses proposed / protocol-frozen / implemented / reproduced / independently validated / failed / blocked. Report separately implementation and empirical validation. Current state 0/22 roadmap gates executed (R00 is documentation and requires owner review); no hardware, search, FTL or laboratory claim.
+Track statuses include proposed, protocol-frozen, implemented, reproduced, independently validated, failed and blocked. The H02/H03 development subset has a runnable simulation and regression checks. Full gate acceptance requires the remaining instrument effects, budgets and validation in P-0001. R00 awaits owner review. All scientific exit conditions remain open.
