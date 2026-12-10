@@ -12,3 +12,4 @@ protocols/*.md text eol=lf
 # The independent replay records the original byte hash of this range manifest.
 results/P-0009/ranges.json -text
 sources/P-0013-nist-*.html -text
+sources/P-0021-TargetTable.ecsv -text

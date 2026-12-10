@@ -1,0 +1,181 @@
+{
+  "protocol": "P-0021",
+  "status": "completed empirical table audit; not independent validation of interpolated map",
+  "source": {
+    "paper_doi": "10.3847/1538-3881/ae0d88",
+    "repository_commit": "ec5cf959ceb1bc7a30d9eb93228a107501b11845",
+    "repository_commit_signature": "unsigned per GitHub API; commit/path/blob IDs verified over HTTPS",
+    "table_path": "TargetTable.ecsv",
+    "expected_and_observed_git_blob_sha1": "919c6cc4b045702d09b74380dbe967f4f9778a80",
+    "observed_sha256": "06b22de81205b06a02669ec9c9750e7fd1a84b5ddd8b21c5ea8342647753803c",
+    "byte_length": 12960,
+    "source_rows": 164,
+    "columns": [
+      "Latex Name",
+      "l",
+      "b",
+      "distance (pc)",
+      "N(HI)",
+      "N(HI) uncertainty",
+      "N(HI) uncertainty adjusted",
+      "nhi",
+      "nhi uncertainty",
+      "nhi uncertainty adjusted",
+      "Instrument/Grating",
+      "N(HI) source numbers"
+    ],
+    "directions": "Galactic longitude l and latitude b, degrees",
+    "distance": "distance (pc), treated as published endpoint distance from Sun",
+    "response": "N(HI), log10 column density in cm^-2 (dex scale)",
+    "derived_average_density_column": "nhi (cm^-3), retained in row audit and excluded from endpoint and column-prediction outcomes",
+    "limit_metadata": "No limit/censoring qualifier or mask column in the ECSV; raw numeric fields retained. This does not establish that every underlying literature fit was uncensored."
+  },
+  "environment": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "astropy": "8.0.3",
+    "workers": 1
+  },
+  "row_accounting": {
+    "all_source_rows": 164,
+    "unique_target_ids": 164,
+    "finite_positive_distance_rows": 164,
+    "valid_distance_and_direction_rows": 164,
+    "eligible_numeric_reported_rows_used_as_points": 164,
+    "explicit_limit_rows_flagged_in_source": 0,
+    "nonfinite_or_masked_log_column_rows": 0,
+    "reported_column_uncertainty_rows": 164,
+    "reported_column_uncertainty_zero_count": 15,
+    "reported_column_uncertainty_min_dex": 0.0,
+    "reported_column_uncertainty_max_dex": 0.66,
+    "adjusted_column_uncertainty_zero_count": 0,
+    "adjusted_column_uncertainty_min_dex": 0.1,
+    "adjusted_column_uncertainty_max_dex": 0.66
+  },
+  "endpoint_definition": "Published star endpoint at d<=R from Sun; more distant path crossings excluded. Coverage is sampled angular endpoint coverage, not gas density.",
+  "endpoint_coverage": [
+    {
+      "radius_ly": 1,
+      "endpoint_count": 0,
+      "fraction_of_finite_positive_distance_rows": 0.0,
+      "nearest_endpoint_separation_median_deg": null,
+      "nearest_endpoint_separation_p95_deg": null,
+      "nearest_endpoint_separation_max_deg": null
+    },
+    {
+      "radius_ly": 4,
+      "endpoint_count": 0,
+      "fraction_of_finite_positive_distance_rows": 0.0,
+      "nearest_endpoint_separation_median_deg": null,
+      "nearest_endpoint_separation_p95_deg": null,
+      "nearest_endpoint_separation_max_deg": null
+    },
+    {
+      "radius_ly": 16,
+      "endpoint_count": 23,
+      "fraction_of_finite_positive_distance_rows": 0.1402439024390244,
+      "nearest_endpoint_separation_median_deg": 21.463161332795746,
+      "nearest_endpoint_separation_p95_deg": 43.0208058988882,
+      "nearest_endpoint_separation_max_deg": 53.650833031325284
+    }
+  ],
+  "prediction_target_and_unit": "published log10 N(HI)/cm^-2, dex",
+  "point_value_handling": "All finite numeric table entries are used as reported point values because the pinned paper/table calls them N(HI) measurements and has no censoring flag; the source does not prove that no underlying literature fit was censored. No values are converted from an identified limit.",
+  "predictive_comparison": {
+    "status": "scored",
+    "decision": "no resolved difference on this split",
+    "split_rule": "sha256(P-0021|20261211|target_id), first 64 bits unsigned big-endian < 2^62 => holdout",
+    "eligible_n": 164,
+    "train_n": 130,
+    "holdout_n": 34,
+    "train_design_rank_distance_only": 2,
+    "train_design_rank_direction_distance": 5,
+    "train_singular_values_distance_only": [
+      17.884426214952057,
+      3.171069318619626
+    ],
+    "train_singular_values_direction_distance": [
+      17.916342481697363,
+      6.793654125640312,
+      6.607791056671674,
+      6.300394680059958,
+      3.066177031434093
+    ],
+    "distance_only_coefficients_intercept_logdistance": [
+      17.706225737435243,
+      0.4106651489568258
+    ],
+    "direction_distance_coefficients_intercept_logdistance_xyz": [
+      17.65426333781319,
+      0.4566564704769955,
+      0.17499896398801204,
+      -0.047040357439359665,
+      -0.06391488848096775
+    ],
+    "distance_only": {
+      "rmse_dex": 0.35749808293419444,
+      "mae_dex": 0.2619892515931286,
+      "mean_signed_error_dex": 0.01294784772649247
+    },
+    "direction_plus_distance": {
+      "rmse_dex": 0.3552552388401512,
+      "mae_dex": 0.25655845658177023,
+      "mean_signed_error_dex": -0.019054800300377546
+    },
+    "rmse_difference_direction_minus_distance_dex": -0.0022428440940432393,
+    "bootstrap": {
+      "rng": "NumPy Generator(PCG64(20261211))",
+      "replicates": 10000,
+      "interval_percentile": [
+        2.5,
+        97.5
+      ],
+      "rmse_difference_ci95_dex": [
+        -0.037184782957553855,
+        0.026587468472519936
+      ]
+    },
+    "heldout_paired_squared_error_difference_direction_minus_distance_dex2": [
+      0.08315803547382296,
+      0.001314503350872004,
+      0.019356625189179688,
+      0.06582034396873193,
+      -0.0019600460811165826,
+      -0.0032162969925113296,
+      -0.03996217893211802,
+      -0.038541182700526436,
+      -0.01705367348031142,
+      0.011690523712711624,
+      -0.00040325894232237994,
+      -0.021062028976685694,
+      0.04770241890494238,
+      -0.036755549394722475,
+      0.0773525384500193,
+      0.009569596463867236,
+      -0.01025416210289521,
+      0.028053832854748835,
+      0.02984013579262056,
+      -0.1746599544119965,
+      0.04757192971017733,
+      -0.022717958874563772,
+      -0.16752530764111084,
+      -0.11644259548082425,
+      -0.052586809481159257,
+      -0.012923453711924639,
+      -0.050881230138286465,
+      -0.04510763322484603,
+      -0.0276202803381664,
+      0.11425261356454983,
+      0.09836434542438888,
+      0.00020620394953766924,
+      0.019446899205654605,
+      0.13162083922972
+    ]
+  },
+  "limitations": [
+    "Table values compile measurements from many sources and instruments; reported statistical uncertainties may omit systematics and medium-resolution fit uncertainties may be underestimated, as discussed in the paper.",
+    "The endpoint audit measures only the locations of tabulated stellar endpoints, not volume filling, gas along the ray, or full-sky map accuracy.",
+    "The predictor comparison uses one prespecified 25% holdout and unweighted OLS; metrics are conditional on numeric table points and are exploratory.",
+    "The source table contains no row-level censoring metadata. Numeric entries are preserved exactly; no inferred limits are converted or reclassified."
+  ]
+}

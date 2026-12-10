@@ -1,0 +1,41 @@
+{
+  "run_id": "P-0021",
+  "protocol_freeze_commit": "e881bd5",
+  "implementation_commit": "3a67772",
+  "command": "python analysis/P-0021-local-hi.py",
+  "working_directory": "repository root",
+  "workers": 1,
+  "network_required_for_run": false,
+  "environment_lock": "analysis/P-0021-environment.lock.txt",
+  "runtime": {
+    "python": "3.14.7",
+    "numpy": "2.5.4",
+    "astropy": "8.0.3",
+    "platform": "Windows x86_64"
+  },
+  "input": {
+    "paper_doi": "10.3847/1538-3881/ae0d88",
+    "source_repo_commit": "ec5cf959ceb1bc7a30d9eb93228a107501b11845",
+    "path": "sources/P-0021-TargetTable.ecsv",
+    "git_blob_sha1": "919c6cc4b045702d09b74380dbe967f4f9778a80",
+    "sha256": "06b22de81205b06a02669ec9c9750e7fd1a84b5ddd8b21c5ea8342647753803c",
+    "bytes": 12960
+  },
+  "outputs": [
+    "results/P-0021/summary.json",
+    "results/P-0021/row-audit.csv",
+    "results/P-0021/endpoint-inclusions.csv"
+  ],
+  "sha256": {
+    "analysis/P-0021-local-hi.py": "6fe7b62d5b246f6577ad7b13ecb337db4bb403b886d8f74cf92283f54cbf350e",
+    "analysis/P-0021-environment.lock.txt": "f555ee4c6b8734a18e0b364900912aa34e396782c9dd17a234986926375338fd",
+    "protocols/P-0021.md": "3fa9e5b5567bc586cd1d4aa3d979161b3b4cfc02a658215a1302d9c41d84d515",
+    "protocols/P-0021-execution-note.md": "d35221a3ca06d24a00147082a9a77797b4819953251e56c380c0483ee0b8a694",
+    "sources/P-0021-TargetTable.ecsv": "06b22de81205b06a02669ec9c9750e7fd1a84b5ddd8b21c5ea8342647753803c",
+    "sources/P-0021-source.json": "dd3dcd0a37736dababc9d0faaf0e77efaed7b30ea013287eb42730091e732508",
+    "results/P-0021/summary.json": "f7c7a8a1723f3ea711951825added312d5aab53132790d78897bc0e908f3e528",
+    "results/P-0021/row-audit.csv": "efb6445eeaa0bd39dcdccde57fdccb8ea5e78d215229f16b67e7babc485eacb6",
+    "results/P-0021/endpoint-inclusions.csv": "5a1b115509195d89a68dc4836e9029f3197a478d103ff02de0c6bd3b37410b08"
+  },
+  "result_status": "completed; no resolved holdout RMSE difference; endpoint counts and metrics are reported in summary.json"
+}

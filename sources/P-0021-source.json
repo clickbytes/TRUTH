@@ -1,0 +1,48 @@
+{
+  "protocol": "P-0021",
+  "checked_utc_date": "2026-12-11",
+  "paper": {
+    "title": "Toward a 2D H I Map of the Local Interstellar Medium",
+    "authors": [
+      "Allison Youngblood", "Kevin France", "Tommi Koskinen", "James Paul Mason",
+      "Seth Redfield", "Brian E. Wood", "Vincent Bourrier", "Leonardo dos Santos",
+      "Christopher Johns-Krull", "George W. King", "Jeffrey L. Linsky", "Sarah Peacock"
+    ],
+    "journal": "The Astronomical Journal",
+    "volume": 170,
+    "article": 342,
+    "publication_date": "2025-11-21",
+    "doi": "10.3847/1538-3881/ae0d88",
+    "crossref_metadata_url": "https://api.crossref.org/works/10.3847/1538-3881/ae0d88",
+    "publisher_url": "https://iopscience.iop.org/article/10.3847/1538-3881/ae0d88",
+    "license": "CC BY 4.0",
+    "reported_targets": 164,
+    "source_uncertainty_context": {
+      "direct_lya_log_column_typical_dex": [0.01, 0.30],
+      "interpolated_map_log_column_approximate_dex": [0.20, 0.48]
+    }
+  },
+  "repository": {
+    "url": "https://github.com/allisony/LISM_map",
+    "commit": "ec5cf959ceb1bc7a30d9eb93228a107501b11845",
+    "commit_author": "Allison Youngblood",
+    "commit_date_utc": "2025-09-09T17:17:32Z",
+    "commit_message": "Updated target table",
+    "signature_status": "unsigned (GitHub API verification=false, reason=unsigned)",
+    "tree_sha1": "a974e8af1b8b26b7b7036e72f01a8f8747c78380",
+    "repository_license_at_pinned_commit": "MIT (software license; paper/table source credited under paper CC BY 4.0)",
+    "table_path": "TargetTable.ecsv",
+    "table_blob_sha1": "919c6cc4b045702d09b74380dbe967f4f9778a80",
+    "table_url": "https://raw.githubusercontent.com/allisony/LISM_map/ec5cf959ceb1bc7a30d9eb93228a107501b11845/TargetTable.ecsv",
+    "table_bytes": 12960,
+    "archived_local_path": "sources/P-0021-TargetTable.ecsv",
+    "table_sha256": "06b22de81205b06a02669ec9c9750e7fd1a84b5ddd8b21c5ea8342647753803c",
+    "verified_against_github_tree": true,
+    "verified_local_git_blob_sha1": true
+  },
+  "verification": {
+    "doi_resolved_by_crossref": true,
+    "repository_commit_returned_by_github_api": true,
+    "target_blob_path_and_sha_match_registration": true
+  }
+}
