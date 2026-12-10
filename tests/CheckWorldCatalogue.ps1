@@ -121,6 +121,29 @@ try {
     Assert-Equal ($reopened.objects.id -join ',') ($published.objects.id -join ',') 'Database recovery'
     $events = Invoke-RestMethod "$base/api/audit"
     Assert-Equal (@($events | Where-Object event -eq 'proposal.approved').Count) 1 'Audit of approval'
+    $job = @{ requestId = 'single-job'; title = 'Check provenance'; createdBy = 'test-reviewer' }
+    $createdTask = (Send-Json '/api/tasks' $job).GetAwaiter().GetResult()
+    Assert-Equal ([int]$createdTask.StatusCode) 201 'Task created'
+    $task = $createdTask.Content.ReadAsStringAsync().GetAwaiter().GetResult() | ConvertFrom-Json
+    $claims = @()
+    foreach ($agent in 'worker-a', 'worker-b') {
+        $claims += Send-Json '/api/tasks/claim' @{ agent = $agent; leaseSeconds = 4 }
+    }
+    $queueResponses = @($claims | ForEach-Object { $_.GetAwaiter().GetResult() })
+    $queueCodes = @($queueResponses | ForEach-Object { [int]$_.StatusCode })
+    Assert-Equal (($queueCodes | Sort-Object) -join ',') '200,204' 'Exclusive task claim'
+    $claim = $queueResponses[[Array]::IndexOf($queueCodes, 200)].Content.ReadAsStringAsync().GetAwaiter().GetResult() | ConvertFrom-Json -DateKind String
+    Assert-Equal $claim.id $task.id 'Claimed task'
+    $expiry = [DateTimeOffset]::Parse($claim.leaseExpiresUtc)
+    while ([DateTimeOffset]::UtcNow -lt $expiry.AddMilliseconds(120)) { Start-Sleep -Milliseconds 100 }
+    $reclaim = (Send-Json '/api/tasks/claim' @{ agent = $claim.leaseOwner; leaseSeconds = 30 }).GetAwaiter().GetResult()
+    Assert-Equal ([int]$reclaim.StatusCode) 200 'Expired task reclaim'
+    $newClaim = $reclaim.Content.ReadAsStringAsync().GetAwaiter().GetResult() | ConvertFrom-Json -DateKind String
+    Assert-Equal $newClaim.id $task.id 'Reclaimed same task'
+    $close = "/api/tasks/$($task.id)/close"
+    Assert-Equal ([int](Send-Json $close @{ agent = $claim.leaseOwner; claimedUtc = $claim.claimedUtc }).GetAwaiter().GetResult().StatusCode) 409 'Stale holder rejection'
+    Assert-Equal ([int](Send-Json $close @{ agent = $newClaim.leaseOwner; claimedUtc = $newClaim.claimedUtc; note = 'Verified' }).GetAwaiter().GetResult().StatusCode) 200 'Current holder closure'
+    Write-Output 'PASS exclusive agent task claims, expiry, reclaim and stale-holder rejection'
     Write-Output "PASS 100 unique objects, immutable history, conflicting approvals, idempotency and process restart. Artifacts at $run"
 }
 finally {
