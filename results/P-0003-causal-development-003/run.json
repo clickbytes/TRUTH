@@ -1,0 +1,12 @@
+{
+  "schema": "p0003-run-v1",
+  "protocolHash": "57533f4d6d522556e7ad14b78c2e95756039f5456e50264e4e5ab060ff94ab51",
+  "cliHash": "d21a66eb07048664e6538e70a34bf3a4a7a6d939b49a908363fe0df4eb3c6b0a",
+  "runtime": {
+    "command": "dotnet run --project src/Truth.Causal -- run --out \u003Cnew-output-directory\u003E",
+    "framework": ".NET 10.0.14",
+    "operatingSystem": "Microsoft Windows 10.0.19044",
+    "architecture": "X64",
+    "runtimeVersion": "10.0.14"
+  }
+}
