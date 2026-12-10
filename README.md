@@ -2,7 +2,7 @@
 
 **Preserve information. Reconstruct matter. Test the limits of observation.**
 
-Status: **v0.1.0 research proposal**, unpublished, no experimental results. TRUTH is an instrument and materials research programme, not an established theory or a claim of faster-than-light communication.
+**Research status.** TRUTH is an instrument and materials research programme with a synthetic development pilot and measured software benchmarks. Astronomical, instrument and laboratory validation remain open.
 
 ## Mission
 
