@@ -1,0 +1,11 @@
+{
+  "protocol": "P-0018",
+  "protocol_revision": 2,
+  "attempt": 1,
+  "status": "failed-before-science-output",
+  "command": "dotnet run --file analysis/SolarRegion.cs",
+  "exit_code": 1,
+  "failure": "Single-file runner disabled reflection-based System.Text.Json serialization; exception occurred at output serialization after the calculation, before any result record was emitted.",
+  "preserved": true,
+  "resolution": "Use DefaultJsonTypeInfoResolver; calculation inputs and decision rule unchanged."
+}
