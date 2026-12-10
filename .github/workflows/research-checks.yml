@@ -28,6 +28,7 @@ jobs:
       - run: dotnet run --no-build -c Release --project tests/Truth.Checks
       - run: dotnet run --no-build -c Release --project tests/Truth.CliChecks
       - run: dotnet run --no-build -c Release --project tests/Truth.CausalChecks
+      - run: dotnet run --no-build -c Release --project src/Truth.Causal -- correlated-noise --workers 2 --out runs/ci-correlated.json
       - run: dotnet run --no-build -c Release --project tests/Truth.ArchiveChecks
       - run: dotnet run --no-build -c Release --project analysis/NativeDownload -- self-test
       - run: dotnet run --no-build -c Release --project analysis/NativeCutout -- --selftest

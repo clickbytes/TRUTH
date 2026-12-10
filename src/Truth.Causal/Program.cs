@@ -29,8 +29,9 @@ internal static class Program
         try
         {
             if (args[0] == "noise") return NoisyReceiver.Run(args[1..]);
+            if (args[0] == "correlated-noise") return CorrelatedNoise.Run(args[1..]);
             if (args[0] == "audit") return await AuditAsync(Parse(args[1..], "--input"));
-            if (args[0] != "run") throw new ArgumentException("Expected command 'run', 'audit' or 'noise'.");
+            if (args[0] != "run") throw new ArgumentException("Expected command 'run', 'audit', 'noise' or 'correlated-noise'.");
             var options = Parse(args[1..], "--out");
             var outputDirectory = Path.GetFullPath(options["--out"]);
             Directory.CreateDirectory(outputDirectory);
@@ -129,6 +130,7 @@ Truth.Causal — deterministic P-0003 software control (.NET 10)
   dotnet run --project src/Truth.Causal -- run --out results/P-0003-causal-dev-001
   dotnet run --project src/Truth.Causal -- audit --input results/P-0003-causal-dev-001/causal-results.json
   dotnet run --project src/Truth.Causal -- noise --workers 16 --out runs/noisy-receiver.json
+  dotnet run --project src/Truth.Causal -- correlated-noise --workers 16 --out results/P-0015/ar1.json
 
 Requires a new output directory. Writes `run.json` (protocol/CLI hashes and runtime)
 and `causal-results.json` (36 trials, receiver traces, pair checks and independent audit).

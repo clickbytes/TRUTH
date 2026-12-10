@@ -110,7 +110,7 @@ internal static class NoisyReceiver
             throw new InvalidDataException("Early negative noise at the inclusive threshold must commit at tick 2 for both signs.");
     }
 
-    private static double[] GenerateNoise(int delay, int index)
+    internal static double[] GenerateNoise(int delay, int index)
     {
         string id = FormattableString.Invariant($"P-0012|{delay}|{index}");
         ulong state = BinaryPrimitives.ReadUInt64LittleEndian(SHA256.HashData(Encoding.UTF8.GetBytes(id)));
@@ -134,7 +134,7 @@ internal static class NoisyReceiver
         }
     }
 
-    private static double FamilywiseCriticalValue(int looks)
+    internal static double FamilywiseCriticalValue(int looks)
     {
         double targetCdf = (1 + Math.Pow(0.99, 1.0 / looks)) / 2;
         double low = 0, high = 6;
@@ -156,7 +156,7 @@ internal static class NoisyReceiver
         return 0.5 + h * sum / (3 * Math.Sqrt(2 * Math.PI));
     }
 
-    private static double[] Wilson(double rate)
+    internal static double[] Wilson(double rate)
     {
         const double z = 1.959963984540054;
         double d = 1 + z*z / Histories;

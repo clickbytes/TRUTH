@@ -1,0 +1,3265 @@
+{
+  "schema": "p0015-correlated-noise-v1",
+  "protocol": "P-0015",
+  "evidenceClass": "synthetic receiver noise; not physical detector data",
+  "scope": "prearrival nuisance alarms only; source is exactly zero over all D eligible prearrival ticks",
+  "workers": 16,
+  "p12ArchivePath": "results/P-0012/noisy-receiver.json",
+  "p12ArchiveSha256": "fd27e6e6886cc0fcafc6bfa11b3ba2382640dc7ae873f5fe4a6c6e07404fec57",
+  "historiesPerCondition": 8192,
+  "seedAndInnovationModel": "P-0012 seeded SplitMix64/cosine Box-Muller innovations; seed is shared across rho and both sign counterfactuals",
+  "conditions": [
+    {
+      "delay": 8,
+      "rho": -0.9,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 1239,
+      "fraction": 0.1512451171875,
+      "wilson95": [
+        0.14365004951693003,
+        0.15916711346633347
+      ],
+      "positiveAlarms": 649,
+      "negativeAlarms": 590,
+      "abstentions": 6953,
+      "earlyCorrectForBit0": 590,
+      "earlyCorrectForBit1": 649,
+      "signedCounterfactualTrials": 2478,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.14831873669318796,
+      "markovOrder64Probability": 0.14831873669318762,
+      "iidProbability": 0.31102018076992033,
+      "deviationFromIid": -0.16270144407673237,
+      "monteCarloMinusMarkov": 0.002926380494312042,
+      "tolerance": 0.019634126640922858,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 3.3306690738754696E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 7,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 17,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 23,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 58,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 59,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 62,
+          "tick": 2,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "ad4641464d66c1bc26851a0e26c50592094138619fb1ef1440f8396f0eac1362",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": -0.9,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 35,
+      "fraction": 0.0042724609375,
+      "wilson95": [
+        0.0030737397445313,
+        0.005935885342984636
+      ],
+      "positiveAlarms": 16,
+      "negativeAlarms": 19,
+      "abstentions": 8157,
+      "earlyCorrectForBit0": 19,
+      "earlyCorrectForBit1": 16,
+      "signedCounterfactualTrials": 70,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.00574934664265514,
+      "markovOrder64Probability": 0.005749346642655251,
+      "iidProbability": 0.01000000000000445,
+      "deviationFromIid": -0.00425065335734931,
+      "monteCarloMinusMarkov": -0.0014768857051551398,
+      "tolerance": 0.004176689804047142,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.1102230246251565E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "98cfee986be304adc0bf1c198885e882f92a1d6a8cabc2b8c8c574eded199a1a",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": -0.5,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 2266,
+      "fraction": 0.276611328125,
+      "wilson95": [
+        0.26703107895571454,
+        0.2864009855382904
+      ],
+      "positiveAlarms": 1122,
+      "negativeAlarms": 1144,
+      "abstentions": 5926,
+      "earlyCorrectForBit0": 1144,
+      "earlyCorrectForBit1": 1122,
+      "signedCounterfactualTrials": 4532,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.27576037441785317,
+      "markovOrder64Probability": 0.2757603744178534,
+      "iidProbability": 0.31102018076992033,
+      "deviationFromIid": -0.03525980635206716,
+      "monteCarloMinusMarkov": 0.0008509537071468287,
+      "tolerance": 0.024687783715659745,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 0,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 7,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 11,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 14,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 17,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 19,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 23,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 35,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 43,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 62,
+          "tick": 2,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "a7afa78968d7327f0bc2b205a1319192c323774f9bd1853650e74cc144ffe14f",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": -0.5,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 73,
+      "fraction": 0.0089111328125,
+      "wilson95": [
+        0.007093754587292658,
+        0.011188865882314979
+      ],
+      "positiveAlarms": 34,
+      "negativeAlarms": 39,
+      "abstentions": 8119,
+      "earlyCorrectForBit0": 39,
+      "earlyCorrectForBit1": 34,
+      "signedCounterfactualTrials": 146,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.00957515377511653,
+      "markovOrder64Probability": 0.009575153775116751,
+      "iidProbability": 0.01000000000000445,
+      "deviationFromIid": -0.00042484622488792034,
+      "monteCarloMinusMarkov": -0.0006640209626165294,
+      "tolerance": 0.005379707639698781,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "f52e5c0c8384f4b7d74672ae2f1c47582a82976a521e6a76ed4e2c24731fdfb2",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": 0,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 2582,
+      "fraction": 0.315185546875,
+      "wilson95": [
+        0.3052135827494878,
+        0.32533075913243764
+      ],
+      "positiveAlarms": 1273,
+      "negativeAlarms": 1309,
+      "abstentions": 5610,
+      "earlyCorrectForBit0": 1309,
+      "earlyCorrectForBit1": 1273,
+      "signedCounterfactualTrials": 5164,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.31102018076981996,
+      "markovOrder64Probability": 0.3110201807698202,
+      "iidProbability": 0.31102018076992033,
+      "deviationFromIid": -1.0036416142611415E-13,
+      "monteCarloMinusMarkov": 0.004165366105180035,
+      "tolerance": 0.02557246352779722,
+      "whiteNoiseInterpretation": "same within numerical tolerance",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 0,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 2,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 7,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 11,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 12,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 13,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 14,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 17,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 23,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 35,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 36,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 47,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 48,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 62,
+          "tick": 3,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "9567e3a01e1ade70c2597ab3869dc87d5e8c080de92bc1be5838383603d06b3a",
+      "p12ZeroControl": {
+        "delay": 8,
+        "thresholdRule": "fixed",
+        "p12EarlyCount": 2582,
+        "correlatedEarlyCount": 2582,
+        "passed": true,
+        "detail": "P-0012 count and exact first-64 list match"
+      },
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": 0,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 87,
+      "fraction": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "positiveAlarms": 51,
+      "negativeAlarms": 36,
+      "abstentions": 8105,
+      "earlyCorrectForBit0": 36,
+      "earlyCorrectForBit1": 51,
+      "signedCounterfactualTrials": 174,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009999999999550702,
+      "markovOrder64Probability": 0.009999999999549813,
+      "iidProbability": 0.01000000000000445,
+      "deviationFromIid": -4.537481501643015E-13,
+      "monteCarloMinusMarkov": 0.0006201171879492984,
+      "tolerance": 0.005496580968420849,
+      "whiteNoiseInterpretation": "same within numerical tolerance",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 8.881784197001252E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 1,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "4028c395b28343402b7975586d15d031558409267fd22a3ccdfb3f90e363fdb7",
+      "p12ZeroControl": {
+        "delay": 8,
+        "thresholdRule": "multiple-look",
+        "p12EarlyCount": 87,
+        "correlatedEarlyCount": 87,
+        "passed": true,
+        "detail": "P-0012 count and exact first-64 list match"
+      },
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": 0.5,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 2285,
+      "fraction": 0.2789306640625,
+      "wilson95": [
+        0.26932442730760076,
+        0.2887441348774501
+      ],
+      "positiveAlarms": 1153,
+      "negativeAlarms": 1132,
+      "abstentions": 5907,
+      "earlyCorrectForBit0": 1132,
+      "earlyCorrectForBit1": 1153,
+      "signedCounterfactualTrials": 4570,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.27576037441785317,
+      "markovOrder64Probability": 0.2757603744178534,
+      "iidProbability": 0.31102018076992033,
+      "deviationFromIid": -0.03525980635206716,
+      "monteCarloMinusMarkov": 0.0031702896446468287,
+      "tolerance": 0.024687783715659745,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 0,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 1,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 2,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 5,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 10,
+          "tick": 7,
+          "sign": 1
+        },
+        {
+          "history": 11,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 12,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 13,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 14,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 17,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 23,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 33,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 34,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 35,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 47,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 54,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 55,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 62,
+          "tick": 3,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "80624f463b1d37647c34ea213d6d5a35fe92b41645bbd2626862e2dd1643ae1b",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": 0.5,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 77,
+      "fraction": 0.0093994140625,
+      "wilson95": [
+        0.007527684790090537,
+        0.01173104045657938
+      ],
+      "positiveAlarms": 32,
+      "negativeAlarms": 45,
+      "abstentions": 8115,
+      "earlyCorrectForBit0": 45,
+      "earlyCorrectForBit1": 32,
+      "signedCounterfactualTrials": 154,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.00957515377511653,
+      "markovOrder64Probability": 0.009575153775116751,
+      "iidProbability": 0.01000000000000445,
+      "deviationFromIid": -0.00042484622488792034,
+      "monteCarloMinusMarkov": -0.00017573971261652943,
+      "tolerance": 0.005379707639698781,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 1,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "4db46efd509e54c7eb09d34d5159099dd7307f7c75785595ee2fb86a73dea30d",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": 0.9,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 1186,
+      "fraction": 0.144775390625,
+      "wilson95": [
+        0.13732210641579,
+        0.15256166827139822
+      ],
+      "positiveAlarms": 559,
+      "negativeAlarms": 627,
+      "abstentions": 7006,
+      "earlyCorrectForBit0": 627,
+      "earlyCorrectForBit1": 559,
+      "signedCounterfactualTrials": 2372,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.14831873669318796,
+      "markovOrder64Probability": 0.14831873669318762,
+      "iidProbability": 0.31102018076992033,
+      "deviationFromIid": -0.16270144407673237,
+      "monteCarloMinusMarkov": -0.003543346068187958,
+      "tolerance": 0.019634126640922858,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 3.3306690738754696E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 5,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 10,
+          "tick": 7,
+          "sign": 1
+        },
+        {
+          "history": 20,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 23,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 54,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 62,
+          "tick": 2,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "5dc3c31bed6f6b5df99e2f11d0de0b1d971cd23e5897e596141689a847c6d6b1",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 8,
+      "rho": 0.9,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "alarmCount": 49,
+      "fraction": 0.0059814453125,
+      "wilson95": [
+        0.0045276474616488555,
+        0.007898344345585074
+      ],
+      "positiveAlarms": 24,
+      "negativeAlarms": 25,
+      "abstentions": 8143,
+      "earlyCorrectForBit0": 25,
+      "earlyCorrectForBit1": 24,
+      "signedCounterfactualTrials": 98,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.00574934664265514,
+      "markovOrder64Probability": 0.005749346642655251,
+      "iidProbability": 0.01000000000000445,
+      "deviationFromIid": -0.00425065335734931,
+      "monteCarloMinusMarkov": 0.00023209866984486016,
+      "tolerance": 0.004176689804047142,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.1102230246251565E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "a50c97da6a117bec5d71c1dda71cdd8e15f51a6f642b9f58bdf622d5971b3d65",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": -0.9,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 1993,
+      "fraction": 0.2432861328125,
+      "wilson95": [
+        0.23411653036904378,
+        0.2526963830904603
+      ],
+      "positiveAlarms": 1002,
+      "negativeAlarms": 991,
+      "abstentions": 6199,
+      "earlyCorrectForBit0": 991,
+      "earlyCorrectForBit1": 1002,
+      "signedCounterfactualTrials": 3986,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.242669167173033,
+      "markovOrder64Probability": 0.24266916717303377,
+      "iidProbability": 0.5253068086936867,
+      "deviationFromIid": -0.28263764152065374,
+      "monteCarloMinusMarkov": 0.0006169656394670042,
+      "tolerance": 0.023682369429931065,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 7.771561172376096E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 2,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 4,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 8,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 19,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 21,
+          "tick": 7,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 31,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 34,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 35,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 45,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 47,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 57,
+          "tick": 15,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 0,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "968bd957aed673b83c549bf33fa8dc54b08403ef10776aa10fc5c8370b9761c6",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": -0.9,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 51,
+      "fraction": 0.0062255859375,
+      "wilson95": [
+        0.00473848194245755,
+        0.008175562253307523
+      ],
+      "positiveAlarms": 24,
+      "negativeAlarms": 27,
+      "abstentions": 8141,
+      "earlyCorrectForBit0": 27,
+      "earlyCorrectForBit1": 24,
+      "signedCounterfactualTrials": 102,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.005572695582114595,
+      "markovOrder64Probability": 0.0055726955821161495,
+      "iidProbability": 0.009999999999994236,
+      "deviationFromIid": -0.004427304417879641,
+      "monteCarloMinusMarkov": 0.0006528903553854049,
+      "tolerance": 0.004112389224732062,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.5543122344752192E-15,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 59,
+          "tick": 10,
+          "sign": -1
+        }
+      ],
+      "decisionsSha256": "af9897a0044abd338d93bb77af0d587f4d98a8bfda71532d69d04eeaaec41456",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": -0.5,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 3880,
+      "fraction": 0.4736328125,
+      "wilson95": [
+        0.4628353900135741,
+        0.4844549520250625
+      ],
+      "positiveAlarms": 1990,
+      "negativeAlarms": 1890,
+      "abstentions": 4312,
+      "earlyCorrectForBit0": 1890,
+      "earlyCorrectForBit1": 1990,
+      "signedCounterfactualTrials": 7760,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.4712961446106707,
+      "markovOrder64Probability": 0.4712961446106707,
+      "iidProbability": 0.5253068086936867,
+      "deviationFromIid": -0.054010664083016025,
+      "monteCarloMinusMarkov": 0.0023366678893292914,
+      "tolerance": 0.027575805977977288,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 0,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 2,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 4,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 5,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 7,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 8,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 13,
+          "tick": 15,
+          "sign": 1
+        },
+        {
+          "history": 14,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 17,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 18,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 19,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 20,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 21,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 24,
+          "tick": 11,
+          "sign": -1
+        },
+        {
+          "history": 27,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 31,
+          "tick": 12,
+          "sign": -1
+        },
+        {
+          "history": 32,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 33,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 37,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 40,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 41,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 44,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 45,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 47,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 50,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 51,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 52,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 54,
+          "tick": 10,
+          "sign": 1
+        },
+        {
+          "history": 59,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 61,
+          "tick": 0,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "a14457b64236c33db9add1d5984d0824131c91517928264bb7a7853211f0520f",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": -0.5,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 71,
+      "fraction": 0.0086669921875,
+      "wilson95": [
+        0.00687735395144682,
+        0.010917214129629673
+      ],
+      "positiveAlarms": 26,
+      "negativeAlarms": 45,
+      "abstentions": 8121,
+      "earlyCorrectForBit0": 45,
+      "earlyCorrectForBit1": 26,
+      "signedCounterfactualTrials": 142,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009643604778920456,
+      "markovOrder64Probability": 0.009643604778922121,
+      "iidProbability": 0.009999999999994236,
+      "deviationFromIid": -0.00035639522107377974,
+      "monteCarloMinusMarkov": -0.000976612591420456,
+      "tolerance": 0.005398716093172212,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.6653345369377348E-15,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "a6423942b02be7dbb4f9918d8d4590777dc0c4b8ca84bb53ba6253e1a4ce3496",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": 0,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 4354,
+      "fraction": 0.531494140625,
+      "wilson95": [
+        0.5206760283224912,
+        0.5422827297980262
+      ],
+      "positiveAlarms": 2160,
+      "negativeAlarms": 2194,
+      "abstentions": 3838,
+      "earlyCorrectForBit0": 2194,
+      "earlyCorrectForBit1": 2160,
+      "signedCounterfactualTrials": 8708,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.5253068086935482,
+      "markovOrder64Probability": 0.5253068086935491,
+      "iidProbability": 0.5253068086936867,
+      "deviationFromIid": -1.3855583347321954E-13,
+      "monteCarloMinusMarkov": 0.006187331931451823,
+      "tolerance": 0.027585956607195008,
+      "whiteNoiseInterpretation": "same within numerical tolerance",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 8.881784197001252E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 2,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 3,
+          "tick": 11,
+          "sign": -1
+        },
+        {
+          "history": 4,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 5,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 6,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 8,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 14,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 15,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 16,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 17,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 18,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 19,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 11,
+          "sign": -1
+        },
+        {
+          "history": 24,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 30,
+          "tick": 14,
+          "sign": -1
+        },
+        {
+          "history": 31,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 32,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 33,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 35,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 37,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 40,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 41,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 45,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 47,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 50,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 51,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 52,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 53,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 54,
+          "tick": 10,
+          "sign": 1
+        },
+        {
+          "history": 59,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 63,
+          "tick": 9,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "c7d045dcfd265131020309d05e243157b8f8a3b3b28eba217dd5248925bc28ff",
+      "p12ZeroControl": {
+        "delay": 16,
+        "thresholdRule": "fixed",
+        "p12EarlyCount": 4354,
+        "correlatedEarlyCount": 4354,
+        "passed": true,
+        "detail": "P-0012 count and exact first-64 list match"
+      },
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": 0,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 80,
+      "fraction": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "positiveAlarms": 41,
+      "negativeAlarms": 39,
+      "abstentions": 8112,
+      "earlyCorrectForBit0": 39,
+      "earlyCorrectForBit1": 41,
+      "signedCounterfactualTrials": 160,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009999999999255493,
+      "markovOrder64Probability": 0.009999999999256048,
+      "iidProbability": 0.009999999999994236,
+      "deviationFromIid": -7.387424005855792E-13,
+      "monteCarloMinusMarkov": -0.00023437499925549332,
+      "tolerance": 0.005496580968340536,
+      "whiteNoiseInterpretation": "same within numerical tolerance",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 5.551115123125783E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "a61e83e14c1685f1736590bea5e1f696aae4d402f58d6311487b22d55077ef80",
+      "p12ZeroControl": {
+        "delay": 16,
+        "thresholdRule": "multiple-look",
+        "p12EarlyCount": 80,
+        "correlatedEarlyCount": 80,
+        "passed": true,
+        "detail": "P-0012 count and exact first-64 list match"
+      },
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": 0.5,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 3840,
+      "fraction": 0.46875,
+      "wilson95": [
+        0.45796096425935456,
+        0.4795683300086592
+      ],
+      "positiveAlarms": 1920,
+      "negativeAlarms": 1920,
+      "abstentions": 4352,
+      "earlyCorrectForBit0": 1920,
+      "earlyCorrectForBit1": 1920,
+      "signedCounterfactualTrials": 7680,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.4712961446106707,
+      "markovOrder64Probability": 0.4712961446106707,
+      "iidProbability": 0.5253068086936867,
+      "deviationFromIid": -0.054010664083016025,
+      "monteCarloMinusMarkov": -0.0025461446106707086,
+      "tolerance": 0.027575805977977288,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 0,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 3,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 4,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 6,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 8,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 13,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 14,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 15,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 17,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 18,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 19,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 12,
+          "sign": -1
+        },
+        {
+          "history": 24,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 26,
+          "tick": 15,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 29,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 14,
+          "sign": -1
+        },
+        {
+          "history": 32,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 40,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 47,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 50,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 51,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 52,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 53,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 54,
+          "tick": 10,
+          "sign": 1
+        },
+        {
+          "history": 60,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 63,
+          "tick": 9,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "ae97f94b7e7f163ed2437b56ea077ac832a7d51157cf61fd157f894999b417b3",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": 0.5,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 87,
+      "fraction": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "positiveAlarms": 38,
+      "negativeAlarms": 49,
+      "abstentions": 8105,
+      "earlyCorrectForBit0": 49,
+      "earlyCorrectForBit1": 38,
+      "signedCounterfactualTrials": 174,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009643604778920456,
+      "markovOrder64Probability": 0.009643604778922121,
+      "iidProbability": 0.009999999999994236,
+      "deviationFromIid": -0.00035639522107377974,
+      "monteCarloMinusMarkov": 0.000976512408579544,
+      "tolerance": 0.005398716093172212,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.6653345369377348E-15,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "d4cac9cd47f665f2e674f20612bb61619c146a1aa460510c4da5548bbe198c4f",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": 0.9,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 1996,
+      "fraction": 0.24365234375,
+      "wilson95": [
+        0.23447783327735044,
+        0.25306715876495034
+      ],
+      "positiveAlarms": 1022,
+      "negativeAlarms": 974,
+      "abstentions": 6196,
+      "earlyCorrectForBit0": 974,
+      "earlyCorrectForBit1": 1022,
+      "signedCounterfactualTrials": 3992,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.242669167173033,
+      "markovOrder64Probability": 0.24266916717303377,
+      "iidProbability": 0.5253068086936867,
+      "deviationFromIid": -0.28263764152065374,
+      "monteCarloMinusMarkov": 0.0009831765769670042,
+      "tolerance": 0.023682369429931065,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 7.771561172376096E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 3,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 4,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 8,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 14,
+          "tick": 11,
+          "sign": -1
+        },
+        {
+          "history": 19,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 24,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 29,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 40,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 52,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 61,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 63,
+          "tick": 10,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "f1d058b4d8237010aa789aa6e42a9d09409683dfbc518235cbf35e3958469742",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 16,
+      "rho": 0.9,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "alarmCount": 49,
+      "fraction": 0.0059814453125,
+      "wilson95": [
+        0.0045276474616488555,
+        0.007898344345585074
+      ],
+      "positiveAlarms": 21,
+      "negativeAlarms": 28,
+      "abstentions": 8143,
+      "earlyCorrectForBit0": 28,
+      "earlyCorrectForBit1": 21,
+      "signedCounterfactualTrials": 98,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.005572695582114595,
+      "markovOrder64Probability": 0.0055726955821161495,
+      "iidProbability": 0.009999999999994236,
+      "deviationFromIid": -0.004427304417879641,
+      "monteCarloMinusMarkov": 0.00040874973038540485,
+      "tolerance": 0.004112389224732062,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.5543122344752192E-15,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "91f16f0d4733b7d221d7d6b158716a886ef9d3c5d58691602f19a9b05a6e5c78",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": -0.9,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 3393,
+      "fraction": 0.4141845703125,
+      "wilson95": [
+        0.4035605071283553,
+        0.42488907830294825
+      ],
+      "positiveAlarms": 1711,
+      "negativeAlarms": 1682,
+      "abstentions": 4799,
+      "earlyCorrectForBit0": 1682,
+      "earlyCorrectForBit1": 1711,
+      "signedCounterfactualTrials": 6786,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.4006263545570302,
+      "markovOrder64Probability": 0.40062635455703044,
+      "iidProbability": 0.774666374127428,
+      "deviationFromIid": -0.3740400195703978,
+      "monteCarloMinusMarkov": 0.013558215755469782,
+      "tolerance": 0.027070333840143946,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 2,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 4,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 7,
+          "tick": 18,
+          "sign": -1
+        },
+        {
+          "history": 14,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 21,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 22,
+          "tick": 15,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 25,
+          "tick": 10,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 15,
+          "sign": -1
+        },
+        {
+          "history": 28,
+          "tick": 31,
+          "sign": -1
+        },
+        {
+          "history": 31,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 32,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 33,
+          "tick": 21,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 46,
+          "tick": 31,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 16,
+          "sign": 1
+        },
+        {
+          "history": 50,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 51,
+          "tick": 17,
+          "sign": -1
+        },
+        {
+          "history": 52,
+          "tick": 24,
+          "sign": -1
+        },
+        {
+          "history": 54,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 57,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 21,
+          "sign": 1
+        },
+        {
+          "history": 60,
+          "tick": 22,
+          "sign": 1
+        },
+        {
+          "history": 62,
+          "tick": 20,
+          "sign": -1
+        }
+      ],
+      "decisionsSha256": "4ad9a8f3024e4ca78993a565a639a5ed530355c39cdbecbcec55fd3aa7838b2a",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": -0.9,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 53,
+      "fraction": 0.0064697265625,
+      "wilson95": [
+        0.0049499613975084724,
+        0.008452135186787743
+      ],
+      "positiveAlarms": 33,
+      "negativeAlarms": 20,
+      "abstentions": 8139,
+      "earlyCorrectForBit0": 20,
+      "earlyCorrectForBit1": 33,
+      "signedCounterfactualTrials": 106,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.005628874111484383,
+      "markovOrder64Probability": 0.005628874111485271,
+      "iidProbability": 0.00999999999999901,
+      "deviationFromIid": -0.0043711258885146265,
+      "monteCarloMinusMarkov": 0.0008408524510156168,
+      "tolerance": 0.004132949064276006,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 8.881784197001252E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "26381883768ba924f000225dd60910bc34ae468831167e18538ce3660ad3f47e",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": -0.5,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 5900,
+      "fraction": 0.72021484375,
+      "wilson95": [
+        0.7103926810222757,
+        0.7298305734328144
+      ],
+      "positiveAlarms": 2947,
+      "negativeAlarms": 2953,
+      "abstentions": 2292,
+      "earlyCorrectForBit0": 2953,
+      "earlyCorrectForBit1": 2947,
+      "signedCounterfactualTrials": 11800,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.7182441988220007,
+      "markovOrder64Probability": 0.7182441988220014,
+      "iidProbability": 0.774666374127428,
+      "deviationFromIid": -0.05642217530542726,
+      "monteCarloMinusMarkov": 0.0019706449279992544,
+      "tolerance": 0.024851209429504213,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 6.661338147750939E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 9,
+          "sign": -1
+        },
+        {
+          "history": 2,
+          "tick": 1,
+          "sign": -1
+        },
+        {
+          "history": 3,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 4,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 6,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 18,
+          "sign": -1
+        },
+        {
+          "history": 8,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 9,
+          "tick": 17,
+          "sign": 1
+        },
+        {
+          "history": 13,
+          "tick": 25,
+          "sign": -1
+        },
+        {
+          "history": 14,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 15,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 16,
+          "tick": 17,
+          "sign": 1
+        },
+        {
+          "history": 18,
+          "tick": 26,
+          "sign": 1
+        },
+        {
+          "history": 19,
+          "tick": 26,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 22,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 25,
+          "tick": 10,
+          "sign": 1
+        },
+        {
+          "history": 26,
+          "tick": 10,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 15,
+          "sign": -1
+        },
+        {
+          "history": 28,
+          "tick": 31,
+          "sign": -1
+        },
+        {
+          "history": 29,
+          "tick": 25,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 31,
+          "tick": 12,
+          "sign": 1
+        },
+        {
+          "history": 33,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 34,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 37,
+          "tick": 30,
+          "sign": -1
+        },
+        {
+          "history": 38,
+          "tick": 20,
+          "sign": 1
+        },
+        {
+          "history": 39,
+          "tick": 5,
+          "sign": 1
+        },
+        {
+          "history": 40,
+          "tick": 29,
+          "sign": -1
+        },
+        {
+          "history": 41,
+          "tick": 23,
+          "sign": 1
+        },
+        {
+          "history": 42,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 43,
+          "tick": 12,
+          "sign": -1
+        },
+        {
+          "history": 46,
+          "tick": 28,
+          "sign": -1
+        },
+        {
+          "history": 47,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 50,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 51,
+          "tick": 14,
+          "sign": 1
+        },
+        {
+          "history": 52,
+          "tick": 20,
+          "sign": -1
+        },
+        {
+          "history": 53,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 54,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 56,
+          "tick": 31,
+          "sign": -1
+        },
+        {
+          "history": 58,
+          "tick": 28,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 20,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 21,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 62,
+          "tick": 15,
+          "sign": 1
+        },
+        {
+          "history": 63,
+          "tick": 15,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "bf10fa65e2642bcf60b9f3df2811da665a5ac4b5d56b3cac5b4fdfe3e3603365",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": -0.5,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 79,
+      "fraction": 0.0096435546875,
+      "wilson95": [
+        0.007745185647081057,
+        0.012001591988120005
+      ],
+      "positiveAlarms": 39,
+      "negativeAlarms": 40,
+      "abstentions": 8113,
+      "earlyCorrectForBit0": 40,
+      "earlyCorrectForBit1": 39,
+      "signedCounterfactualTrials": 158,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009714232850638216,
+      "markovOrder64Probability": 0.009714232850638771,
+      "iidProbability": 0.00999999999999901,
+      "deviationFromIid": -0.00028576714936079384,
+      "monteCarloMinusMarkov": -7.067816313821584E-05,
+      "tolerance": 0.00541825643915638,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 5.551115123125783E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "0b58cc54109728034a9605df0e67b8b5209b816477109513e01abd1786b23bd2",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": 0,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 6341,
+      "fraction": 0.7740478515625,
+      "wilson95": [
+        0.7648644300771581,
+        0.7829743760490488
+      ],
+      "positiveAlarms": 3216,
+      "negativeAlarms": 3125,
+      "abstentions": 1851,
+      "earlyCorrectForBit0": 3125,
+      "earlyCorrectForBit1": 3216,
+      "signedCounterfactualTrials": 12682,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.7746663741272963,
+      "markovOrder64Probability": 0.774666374127297,
+      "iidProbability": 0.774666374127428,
+      "deviationFromIid": -1.3167245072054357E-13,
+      "monteCarloMinusMarkov": -0.000618522564796331,
+      "tolerance": 0.02308050928434994,
+      "whiteNoiseInterpretation": "same within numerical tolerance",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 6.661338147750939E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 9,
+          "sign": -1
+        },
+        {
+          "history": 2,
+          "tick": 25,
+          "sign": 1
+        },
+        {
+          "history": 3,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 4,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 6,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 18,
+          "sign": -1
+        },
+        {
+          "history": 9,
+          "tick": 17,
+          "sign": 1
+        },
+        {
+          "history": 13,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 15,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 16,
+          "tick": 17,
+          "sign": 1
+        },
+        {
+          "history": 19,
+          "tick": 26,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 22,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 18,
+          "sign": 1
+        },
+        {
+          "history": 28,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 29,
+          "tick": 25,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 31,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 32,
+          "tick": 26,
+          "sign": 1
+        },
+        {
+          "history": 33,
+          "tick": 21,
+          "sign": -1
+        },
+        {
+          "history": 34,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 37,
+          "tick": 22,
+          "sign": -1
+        },
+        {
+          "history": 40,
+          "tick": 29,
+          "sign": -1
+        },
+        {
+          "history": 41,
+          "tick": 23,
+          "sign": 1
+        },
+        {
+          "history": 42,
+          "tick": 13,
+          "sign": -1
+        },
+        {
+          "history": 43,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 45,
+          "tick": 8,
+          "sign": 1
+        },
+        {
+          "history": 46,
+          "tick": 28,
+          "sign": -1
+        },
+        {
+          "history": 47,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 50,
+          "tick": 19,
+          "sign": -1
+        },
+        {
+          "history": 51,
+          "tick": 17,
+          "sign": -1
+        },
+        {
+          "history": 52,
+          "tick": 24,
+          "sign": -1
+        },
+        {
+          "history": 53,
+          "tick": 23,
+          "sign": 1
+        },
+        {
+          "history": 54,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 55,
+          "tick": 29,
+          "sign": 1
+        },
+        {
+          "history": 57,
+          "tick": 11,
+          "sign": -1
+        },
+        {
+          "history": 58,
+          "tick": 28,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 20,
+          "sign": -1
+        },
+        {
+          "history": 61,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 62,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 63,
+          "tick": 15,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "b644fdeb7b24ec4f118ebd1737d7cf4963a06dd9d1bf57da4de8349c8bb3e8e5",
+      "p12ZeroControl": {
+        "delay": 32,
+        "thresholdRule": "fixed",
+        "p12EarlyCount": 6341,
+        "correlatedEarlyCount": 6341,
+        "passed": true,
+        "detail": "P-0012 count and exact first-64 list match"
+      },
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": 0,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 82,
+      "fraction": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "positiveAlarms": 39,
+      "negativeAlarms": 43,
+      "abstentions": 8110,
+      "earlyCorrectForBit0": 43,
+      "earlyCorrectForBit1": 39,
+      "signedCounterfactualTrials": 164,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009999999998841935,
+      "markovOrder64Probability": 0.009999999998843045,
+      "iidProbability": 0.00999999999999901,
+      "deviationFromIid": -1.1570744362643381E-12,
+      "monteCarloMinusMarkov": 9.765626158064755E-06,
+      "tolerance": 0.0054965809682280264,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 1.1102230246251565E-15,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "91959affa6c4fc5f756fe7e79eb64f08341e84cd648de78a2c2cc97f9a2058b0",
+      "p12ZeroControl": {
+        "delay": 32,
+        "thresholdRule": "multiple-look",
+        "p12EarlyCount": 82,
+        "correlatedEarlyCount": 82,
+        "passed": true,
+        "detail": "P-0012 count and exact first-64 list match"
+      },
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": 0.5,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 5893,
+      "fraction": 0.7193603515625,
+      "wilson95": [
+        0.7095295405837572,
+        0.7289855305114741
+      ],
+      "positiveAlarms": 2952,
+      "negativeAlarms": 2941,
+      "abstentions": 2299,
+      "earlyCorrectForBit0": 2941,
+      "earlyCorrectForBit1": 2952,
+      "signedCounterfactualTrials": 11786,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.7182441988220007,
+      "markovOrder64Probability": 0.7182441988220014,
+      "iidProbability": 0.774666374127428,
+      "deviationFromIid": -0.05642217530542726,
+      "monteCarloMinusMarkov": 0.0011161527404992544,
+      "tolerance": 0.024851209429504213,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 6.661338147750939E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 9,
+          "sign": -1
+        },
+        {
+          "history": 2,
+          "tick": 25,
+          "sign": 1
+        },
+        {
+          "history": 3,
+          "tick": 3,
+          "sign": 1
+        },
+        {
+          "history": 4,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 6,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 15,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 16,
+          "tick": 22,
+          "sign": 1
+        },
+        {
+          "history": 17,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 22,
+          "tick": 8,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 12,
+          "sign": 1
+        },
+        {
+          "history": 25,
+          "tick": 29,
+          "sign": -1
+        },
+        {
+          "history": 26,
+          "tick": 20,
+          "sign": 1
+        },
+        {
+          "history": 27,
+          "tick": 18,
+          "sign": 1
+        },
+        {
+          "history": 28,
+          "tick": 13,
+          "sign": 1
+        },
+        {
+          "history": 29,
+          "tick": 25,
+          "sign": -1
+        },
+        {
+          "history": 31,
+          "tick": 4,
+          "sign": -1
+        },
+        {
+          "history": 32,
+          "tick": 26,
+          "sign": 1
+        },
+        {
+          "history": 33,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 34,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 35,
+          "tick": 18,
+          "sign": 1
+        },
+        {
+          "history": 36,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 37,
+          "tick": 19,
+          "sign": 1
+        },
+        {
+          "history": 38,
+          "tick": 7,
+          "sign": -1
+        },
+        {
+          "history": 40,
+          "tick": 29,
+          "sign": -1
+        },
+        {
+          "history": 41,
+          "tick": 23,
+          "sign": 1
+        },
+        {
+          "history": 43,
+          "tick": 12,
+          "sign": -1
+        },
+        {
+          "history": 45,
+          "tick": 17,
+          "sign": -1
+        },
+        {
+          "history": 46,
+          "tick": 28,
+          "sign": -1
+        },
+        {
+          "history": 47,
+          "tick": 4,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 49,
+          "tick": 26,
+          "sign": 1
+        },
+        {
+          "history": 50,
+          "tick": 7,
+          "sign": 1
+        },
+        {
+          "history": 51,
+          "tick": 17,
+          "sign": -1
+        },
+        {
+          "history": 52,
+          "tick": 24,
+          "sign": -1
+        },
+        {
+          "history": 53,
+          "tick": 23,
+          "sign": 1
+        },
+        {
+          "history": 54,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 55,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 57,
+          "tick": 23,
+          "sign": -1
+        },
+        {
+          "history": 58,
+          "tick": 29,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 24,
+          "sign": 1
+        },
+        {
+          "history": 61,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 62,
+          "tick": 5,
+          "sign": -1
+        },
+        {
+          "history": 63,
+          "tick": 4,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "f0636dcc9f88bb34b7921629f2353e45a252d0009b79046cccca3014986576ff",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": 0.5,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 75,
+      "fraction": 0.0091552734375,
+      "wilson95": [
+        0.0073105364757486985,
+        0.011460136382390079
+      ],
+      "positiveAlarms": 37,
+      "negativeAlarms": 38,
+      "abstentions": 8117,
+      "earlyCorrectForBit0": 38,
+      "earlyCorrectForBit1": 37,
+      "signedCounterfactualTrials": 150,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.009714232850638216,
+      "markovOrder64Probability": 0.009714232850638771,
+      "iidProbability": 0.00999999999999901,
+      "deviationFromIid": -0.00028576714936079384,
+      "monteCarloMinusMarkov": -0.0005589594131382158,
+      "tolerance": 0.00541825643915638,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 5.551115123125783E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "d3aacce3d1cce336d79c6d81e357a333cc01591a02da50612d66d2295a231461",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": 0.9,
+      "sigma": 0.25,
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 3300,
+      "fraction": 0.40283203125,
+      "wilson95": [
+        0.39225901623716974,
+        0.4134961331274357
+      ],
+      "positiveAlarms": 1657,
+      "negativeAlarms": 1643,
+      "abstentions": 4892,
+      "earlyCorrectForBit0": 1643,
+      "earlyCorrectForBit1": 1657,
+      "signedCounterfactualTrials": 6600,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.4006263545570302,
+      "markovOrder64Probability": 0.40062635455703044,
+      "iidProbability": 0.774666374127428,
+      "deviationFromIid": -0.3740400195703978,
+      "monteCarloMinusMarkov": 0.0022056766929697824,
+      "tolerance": 0.027070333840143946,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 2.220446049250313E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [
+        {
+          "history": 1,
+          "tick": 11,
+          "sign": -1
+        },
+        {
+          "history": 6,
+          "tick": 6,
+          "sign": -1
+        },
+        {
+          "history": 7,
+          "tick": 11,
+          "sign": 1
+        },
+        {
+          "history": 16,
+          "tick": 21,
+          "sign": 1
+        },
+        {
+          "history": 17,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 20,
+          "tick": 0,
+          "sign": 1
+        },
+        {
+          "history": 22,
+          "tick": 27,
+          "sign": 1
+        },
+        {
+          "history": 23,
+          "tick": 2,
+          "sign": 1
+        },
+        {
+          "history": 28,
+          "tick": 9,
+          "sign": 1
+        },
+        {
+          "history": 29,
+          "tick": 25,
+          "sign": -1
+        },
+        {
+          "history": 30,
+          "tick": 29,
+          "sign": 1
+        },
+        {
+          "history": 31,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 33,
+          "tick": 1,
+          "sign": 1
+        },
+        {
+          "history": 34,
+          "tick": 2,
+          "sign": -1
+        },
+        {
+          "history": 36,
+          "tick": 8,
+          "sign": -1
+        },
+        {
+          "history": 40,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 41,
+          "tick": 3,
+          "sign": -1
+        },
+        {
+          "history": 42,
+          "tick": 21,
+          "sign": 1
+        },
+        {
+          "history": 48,
+          "tick": 0,
+          "sign": -1
+        },
+        {
+          "history": 50,
+          "tick": 6,
+          "sign": 1
+        },
+        {
+          "history": 53,
+          "tick": 25,
+          "sign": 1
+        },
+        {
+          "history": 57,
+          "tick": 23,
+          "sign": -1
+        },
+        {
+          "history": 59,
+          "tick": 10,
+          "sign": -1
+        },
+        {
+          "history": 60,
+          "tick": 27,
+          "sign": 1
+        },
+        {
+          "history": 61,
+          "tick": 4,
+          "sign": 1
+        }
+      ],
+      "decisionsSha256": "9a154c95ee006ddd24ea04877f4198e88475f70cdd5c1cac3b97e7db4d02a495",
+      "p12ZeroControl": null,
+      "passed": true
+    },
+    {
+      "delay": 32,
+      "rho": 0.9,
+      "sigma": 0.25,
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "alarmCount": 46,
+      "fraction": 0.005615234375,
+      "wilson95": [
+        0.00421269123810207,
+        0.007481221986335147
+      ],
+      "positiveAlarms": 20,
+      "negativeAlarms": 26,
+      "abstentions": 8146,
+      "earlyCorrectForBit0": 26,
+      "earlyCorrectForBit1": 20,
+      "signedCounterfactualTrials": 92,
+      "signedCounterfactualDenominator": 16384,
+      "markovProbability": 0.005628874111484383,
+      "markovOrder64Probability": 0.005628874111485271,
+      "iidProbability": 0.00999999999999901,
+      "deviationFromIid": -0.0043711258885146265,
+      "monteCarloMinusMarkov": -1.3639736484383214E-05,
+      "tolerance": 0.004132949064276006,
+      "whiteNoiseInterpretation": "white-noise estimate conservative (iid overestimates crossings)",
+      "quadratureConverged": true,
+      "quadratureAbsChange": 8.881784197001252E-16,
+      "rhoSymmetryPassed": true,
+      "iidLimitPassed": true,
+      "first64": [],
+      "decisionsSha256": "1201d68828387457b0513bbf2bca88633a22a451f003ad7870bf28468df432e9",
+      "p12ZeroControl": null,
+      "passed": true
+    }
+  ],
+  "p12RhoZeroControls": [
+    {
+      "delay": 8,
+      "thresholdRule": "fixed",
+      "p12EarlyCount": 2582,
+      "correlatedEarlyCount": 2582,
+      "passed": true,
+      "detail": "P-0012 count and exact first-64 list match"
+    },
+    {
+      "delay": 8,
+      "thresholdRule": "multiple-look",
+      "p12EarlyCount": 87,
+      "correlatedEarlyCount": 87,
+      "passed": true,
+      "detail": "P-0012 count and exact first-64 list match"
+    },
+    {
+      "delay": 16,
+      "thresholdRule": "fixed",
+      "p12EarlyCount": 4354,
+      "correlatedEarlyCount": 4354,
+      "passed": true,
+      "detail": "P-0012 count and exact first-64 list match"
+    },
+    {
+      "delay": 16,
+      "thresholdRule": "multiple-look",
+      "p12EarlyCount": 80,
+      "correlatedEarlyCount": 80,
+      "passed": true,
+      "detail": "P-0012 count and exact first-64 list match"
+    },
+    {
+      "delay": 32,
+      "thresholdRule": "fixed",
+      "p12EarlyCount": 6341,
+      "correlatedEarlyCount": 6341,
+      "passed": true,
+      "detail": "P-0012 count and exact first-64 list match"
+    },
+    {
+      "delay": 32,
+      "thresholdRule": "multiple-look",
+      "p12EarlyCount": 82,
+      "correlatedEarlyCount": 82,
+      "passed": true,
+      "detail": "P-0012 count and exact first-64 list match"
+    }
+  ],
+  "allControlsPassed": true,
+  "symmetryNote": "For each delay, rho=0 exactly reproduces the P-0012 standard-normal first-alarm process. A two-sided threshold is invariant under rho sign via x[t] -\u003E (-1)^t x[t]; only the finite Monte Carlo sign-specific history changes."
+}
