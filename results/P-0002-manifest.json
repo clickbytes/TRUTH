@@ -1,0 +1,12 @@
+{
+  "schema": "truth-p0002-manifest-v1",
+  "protocol": "protocols/P-0002.md at preregistration f66a056",
+  "command": "dotnet run analysis/P-0002.cs -- sources/P-0002-klapper-2003-table6-v1.json",
+  "environment": { "sdk": "10.0.403", "sdkCommit": "5a2162bea6", "runtime": "10.0.14", "rid": "win-x64", "osVersion": "10.0.19044", "externalPackages": [] },
+  "rawSourceSha256": "cb83ccf9fa822cda3fd9aace74f2d2de405b450476171996999b6598417fe101",
+  "inputSha256": "8c05bdb15e3ac562a51e55e0481eba4333a1a62df00ec0f62bbc1636863a2f12",
+  "scriptSha256": "1340385ecfc9c58c57f94f14d61331a0eaa28f22fa1327080ec7e7adb757e99c",
+  "resultSha256": "84775bf81b37cd93bf4d8b0e0bc238b934740584a0249d7956c4f722e7dac094",
+  "status": "fit-derived catalogue check; measured centroid gate open",
+  "note": "Result JSON preserves script numerical values; formatting differs from console output."
+}

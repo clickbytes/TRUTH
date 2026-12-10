@@ -1,0 +1,13 @@
+{
+  "schema": "truth-p0002-observed-v1",
+  "unit": "MHz",
+  "transition": "neutral CO X 1Sigma+, v=0, J=1<-0",
+  "c12o16_observed": 115271.202,
+  "c12o16_quoted_uncertainty_type_unknown": 0.002,
+  "c13o16_components": [
+    { "upperF": 0.5, "lowerF": 0.5, "frequency": 110201.32180, "standardUncertainty": 0.00070, "relativeStrength": 2 },
+    { "upperF": 1.5, "lowerF": 0.5, "frequency": 110201.37039, "standardUncertainty": 0.00066, "relativeStrength": 4 }
+  ],
+  "covariance": null,
+  "c13_paper_sha256": "1b1d8dacba5ff356780f72e648ee50f05a7fb841a782472fa5ac45b677f9a872"
+}

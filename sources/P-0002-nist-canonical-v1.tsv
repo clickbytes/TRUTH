@@ -1,0 +1,3 @@
+species	frequency_MHz	estimated_uncertainty_MHz	J_upper	J_lower	v	NIST_reference
+12C16O	115271.202	0.002	1	0	0	96000
+13C16O	110201.370	0.01	1	0	0	58008
