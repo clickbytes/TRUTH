@@ -58,6 +58,8 @@ For execution with a worker limit and single-trial replay, see the [pilot CLI](s
 
 The [calibrated centroid comparison](iterations/I-0006.md) uses disjoint training and evaluation scenes. The [checkpoint benchmark](iterations/I-0008.md) measures the final runner at 12 and 16 workers.
 
+The [native ESO input inventory](iterations/I-0007.md) identifies the NGC 628 PHANGS-MUSE cube, its native wavelength and spatial sampling, variance and quality extensions, and the remaining inputs needed to design a small observational cutout.
+
 ## Research documents
 
 - [Master research plan](docs/MASTER-RESEARCH.md)
