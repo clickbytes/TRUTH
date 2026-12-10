@@ -31,6 +31,7 @@ function Start-Catalogue {
     }
     $start.UseShellExecute = $false
     $start.Environment['TRUTH_CATALOGUE_URL'] = $base
+    $start.Environment['Logging__LogLevel__Default'] = 'Warning'
     $script:server = [Diagnostics.Process]::Start($start)
     $deadline = [DateTime]::UtcNow.AddSeconds(25)
     while ([DateTime]::UtcNow -lt $deadline) {
@@ -97,8 +98,15 @@ try {
         $decisions += @{ path = $path; body = $decision }
         $pending += Send-Json $path $decision
     }
-    $codes = @($pending | ForEach-Object { [int]$_.GetAwaiter().GetResult().StatusCode })
-    Assert-Equal (($codes | Sort-Object) -join ',') '200,409' 'Concurrent decisions'
+    $responses = @($pending | ForEach-Object { $_.GetAwaiter().GetResult() })
+    $codes = @($responses | ForEach-Object { [int]$_.StatusCode })
+    if (($codes | Sort-Object) -join ',' -ne '200,409') {
+        $details = ($responses | ForEach-Object {
+            $body = $_.Content.ReadAsStringAsync().GetAwaiter().GetResult() | ConvertFrom-Json
+            $body.message
+        }) -join ' | '
+        throw "Unexpected concurrent decision responses $($codes -join ','): $details"
+    }
     $winner = [Array]::IndexOf($codes, 200)
     Assert-Equal ([int](Send-Json $decisions[$winner].path $decisions[$winner].body).GetAwaiter().GetResult().StatusCode) 200 'Decision retry'
     $published = Invoke-RestMethod "$base/api/catalogue"
