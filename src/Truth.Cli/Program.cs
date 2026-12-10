@@ -1,3 +1,4 @@
+using System.Buffers;
 using System.Buffers.Binary;
 using System.Diagnostics;
 using System.Globalization;
@@ -105,10 +106,13 @@ internal static class Program
         var computeTicks = 0L;
         var wall = System.Diagnostics.Stopwatch.StartNew();
         const int batchSize = 64;
+        var buffer = new ArrayBufferWriter<byte>(65536);
+        await using var stream = new FileStream(recordsPath, FileMode.Append, FileAccess.Write, FileShare.Read,
+            65536, FileOptions.Asynchronous | FileOptions.WriteThrough);
         for (var start = recovered; start < configs.Length; start += batchSize)
         {
             int count = Math.Min(batchSize, configs.Length - start);
-            var completed = new TrialRecord[count];
+            var completed = new byte[count][];
             var trialTicks = new long[count];
             await Parallel.ForAsync(0, count, new ParallelOptions
             {
@@ -120,19 +124,18 @@ internal static class Program
                 var item = configs[start + index];
                 var result = Spectrograph.Run(item.Scene, item.Arm, item.Seed);
                 trialTicks[index] = Stopwatch.GetTimestamp() - begin;
-                completed[index] = CreateRecord(item, result);
+                completed[index] = JsonSerializer.SerializeToUtf8Bytes(CreateRecord(item, result), JsonOptions);
                 return ValueTask.CompletedTask;
             });
             computeTicks += trialTicks.Sum();
 
-            await using var stream = new FileStream(recordsPath, FileMode.Append, FileAccess.Write, FileShare.Read,
-                65536, FileOptions.Asynchronous | FileOptions.WriteThrough);
-            foreach (var record in completed)
+            buffer.ResetWrittenCount();
+            foreach (var row in completed)
             {
-                var line = JsonSerializer.SerializeToUtf8Bytes(record, JsonOptions);
-                await stream.WriteAsync(line);
-                await stream.WriteAsync("\n"u8.ToArray());
+                buffer.Write(row);
+                buffer.Write("\n"u8);
             }
+            await stream.WriteAsync(buffer.WrittenMemory);
             await stream.FlushAsync();
             stream.Flush(flushToDisk: true); // durable checkpoint; a crash before newline is repaired on resume
             Console.WriteLine($"checkpoint={start + count}/{configs.Length}");
