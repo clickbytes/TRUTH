@@ -1,0 +1,57 @@
+{
+  "catalog_decompressed_sha256": "07362c128769bba950cff584e6ddd546008d87a455b4bcc145d773f455e355c9",
+  "mask_sha256": "49cecc076970bb2bcc764386c65822355769e11be4a0fb2c18841827484baace",
+  "mask_shape": [
+    1426,
+    1412
+  ],
+  "cube_frame": "FK5",
+  "mask_frame": "ICRS",
+  "numpy": "2.5.4",
+  "astropy": "8.0.3",
+  "wcslib": "8.6",
+  "centroid_convention": "H-alpha-intensity-weighted centroid",
+  "catalog_ngc0628_rows": 2855,
+  "nonfinite_coordinates": 0,
+  "fk5": {
+    "closest": {
+      "region_id": 580,
+      "source_id": "NGC0628_580",
+      "ra_deg": 24.190923741883726,
+      "dec_deg": 15.787759342886128,
+      "separation_arcsec": 4.52568252192819,
+      "region_area": 36.0,
+      "flag_edge": 0,
+      "flag_star": 0
+    },
+    "inside": []
+  },
+  "icrs_sensitivity": {
+    "closest": {
+      "region_id": 580,
+      "source_id": "NGC0628_580",
+      "ra_deg": 24.190923741883726,
+      "dec_deg": 15.787759342886128,
+      "separation_arcsec": 4.520645932078412,
+      "region_area": 36.0,
+      "flag_edge": 0,
+      "flag_star": 0
+    },
+    "inside": []
+  },
+  "aperture_count": 705,
+  "grid": {
+    "max_abs_dx_pixel": 0.13995024829438307,
+    "max_abs_dy_pixel": 0.00073202013993523,
+    "min_dx_pixel": 0.1399481638846396,
+    "max_dx_pixel": 0.13995024829438307,
+    "min_dy_pixel": -0.00073202013993523,
+    "max_dy_pixel": -0.0007299353741245795,
+    "exact_grid_equivalence": false,
+    "outside_mask": 0
+  },
+  "label_counts": {
+    "-1": 705
+  },
+  "regions": []
+}
