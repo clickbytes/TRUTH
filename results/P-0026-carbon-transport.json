@@ -1,0 +1,272 @@
+{
+  "protocol": "P-0026",
+  "seeds": 8192,
+  "sigma": 0.08,
+  "conversion": [
+    {
+      "index": 1,
+      "neutral": 0.85,
+      "co": 0.35,
+      "conversion": 0.15,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 2,
+      "neutral": 0.7224999999999999,
+      "co": 0.4775,
+      "conversion": 0.1275,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 3,
+      "neutral": 0.6141249999999999,
+      "co": 0.5858749999999999,
+      "conversion": 0.10837499999999999,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 4,
+      "neutral": 0.5220062499999999,
+      "co": 0.67799375,
+      "conversion": 0.09211874999999999,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 5,
+      "neutral": 0.4437053124999999,
+      "co": 0.7562946875,
+      "conversion": 0.07830093749999999,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 6,
+      "neutral": 0.37714951562499993,
+      "co": 0.822850484375,
+      "conversion": 0.06655579687499998,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 7,
+      "neutral": 0.3205770882812499,
+      "co": 0.87942291171875,
+      "conversion": 0.05657242734374999,
+      "importCo": 0,
+      "exportNeutral": 0
+    },
+    {
+      "index": 8,
+      "neutral": 0.27249052503906246,
+      "co": 0.9275094749609375,
+      "conversion": 0.048086563242187484,
+      "importCo": 0,
+      "exportNeutral": 0
+    }
+  ],
+  "exchange": [
+    {
+      "index": 1,
+      "neutral": 0.85,
+      "co": 0.35,
+      "conversion": 0,
+      "importCo": 0.15,
+      "exportNeutral": 0.15
+    },
+    {
+      "index": 2,
+      "neutral": 0.7224999999999999,
+      "co": 0.4775,
+      "conversion": 0,
+      "importCo": 0.1275,
+      "exportNeutral": 0.1275
+    },
+    {
+      "index": 3,
+      "neutral": 0.6141249999999999,
+      "co": 0.5858749999999999,
+      "conversion": 0,
+      "importCo": 0.10837499999999999,
+      "exportNeutral": 0.10837499999999999
+    },
+    {
+      "index": 4,
+      "neutral": 0.5220062499999999,
+      "co": 0.67799375,
+      "conversion": 0,
+      "importCo": 0.09211874999999999,
+      "exportNeutral": 0.09211874999999999
+    },
+    {
+      "index": 5,
+      "neutral": 0.4437053124999999,
+      "co": 0.7562946875,
+      "conversion": 0,
+      "importCo": 0.07830093749999999,
+      "exportNeutral": 0.07830093749999999
+    },
+    {
+      "index": 6,
+      "neutral": 0.37714951562499993,
+      "co": 0.822850484375,
+      "conversion": 0,
+      "importCo": 0.06655579687499998,
+      "exportNeutral": 0.06655579687499998
+    },
+    {
+      "index": 7,
+      "neutral": 0.3205770882812499,
+      "co": 0.87942291171875,
+      "conversion": 0,
+      "importCo": 0.05657242734374999,
+      "exportNeutral": 0.05657242734374999
+    },
+    {
+      "index": 8,
+      "neutral": 0.27249052503906246,
+      "co": 0.9275094749609375,
+      "conversion": 0,
+      "importCo": 0.048086563242187484,
+      "exportNeutral": 0.048086563242187484
+    }
+  ],
+  "imports": [
+    {
+      "index": 1,
+      "neutral": 1,
+      "co": 0.35,
+      "conversion": 0,
+      "importCo": 0.15,
+      "exportNeutral": 0
+    },
+    {
+      "index": 2,
+      "neutral": 1,
+      "co": 0.4775,
+      "conversion": 0,
+      "importCo": 0.1275,
+      "exportNeutral": 0
+    },
+    {
+      "index": 3,
+      "neutral": 1,
+      "co": 0.5858749999999999,
+      "conversion": 0,
+      "importCo": 0.10837499999999999,
+      "exportNeutral": 0
+    },
+    {
+      "index": 4,
+      "neutral": 1,
+      "co": 0.67799375,
+      "conversion": 0,
+      "importCo": 0.09211874999999999,
+      "exportNeutral": 0
+    },
+    {
+      "index": 5,
+      "neutral": 1,
+      "co": 0.7562946875,
+      "conversion": 0,
+      "importCo": 0.07830093749999999,
+      "exportNeutral": 0
+    },
+    {
+      "index": 6,
+      "neutral": 1,
+      "co": 0.822850484375,
+      "conversion": 0,
+      "importCo": 0.06655579687499998,
+      "exportNeutral": 0
+    },
+    {
+      "index": 7,
+      "neutral": 1,
+      "co": 0.87942291171875,
+      "conversion": 0,
+      "importCo": 0.05657242734374999,
+      "exportNeutral": 0
+    },
+    {
+      "index": 8,
+      "neutral": 1,
+      "co": 0.9275094749609375,
+      "conversion": 0,
+      "importCo": 0.048086563242187484,
+      "exportNeutral": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "pair": "conversion-exchange",
+      "channels": [
+        1
+      ],
+      "separation": 0,
+      "accuracy": 0.5,
+      "lower95": 0.5,
+      "upper95": 0.5
+    },
+    {
+      "pair": "conversion-exchange",
+      "channels": [
+        0,
+        1
+      ],
+      "separation": 0,
+      "accuracy": 0.5,
+      "lower95": 0.5,
+      "upper95": 0.5
+    },
+    {
+      "pair": "conversion-exchange",
+      "channels": [
+        0,
+        1,
+        2
+      ],
+      "separation": 3.4246515045698542,
+      "accuracy": 0.95562744140625,
+      "lower95": 0.9525481571569737,
+      "upper95": 0.9587067256555263
+    },
+    {
+      "pair": "conversion-import",
+      "channels": [
+        1
+      ],
+      "separation": 0,
+      "accuracy": 0.5,
+      "lower95": 0.5,
+      "upper95": 0.5
+    },
+    {
+      "pair": "conversion-import",
+      "channels": [
+        0,
+        1
+      ],
+      "separation": 18.393170543953268,
+      "accuracy": 1,
+      "lower95": 1,
+      "upper95": 1
+    },
+    {
+      "pair": "conversion-import",
+      "channels": [
+        0,
+        1,
+        2
+      ],
+      "separation": 18.709274721022798,
+      "accuracy": 1,
+      "lower95": 1,
+      "upper95": 1
+    }
+  ],
+  "passed": true
+}
