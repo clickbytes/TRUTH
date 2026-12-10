@@ -1,0 +1,79 @@
+D:\Git\physics\truth-run-region\analysis\SolarRegion.cs(136,24): warning IL2026: Using member 'System.Text.Json.Serialization.Metadata.DefaultJsonTypeInfoResolver.DefaultJsonTypeInfoResolver()' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.
+D:\Git\physics\truth-run-region\analysis\SolarRegion.cs(136,24): warning IL3050: Using member 'System.Text.Json.Serialization.Metadata.DefaultJsonTypeInfoResolver.DefaultJsonTypeInfoResolver()' which has 'RequiresDynamicCodeAttribute' can break functionality when AOT compiling. JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.
+D:\Git\physics\truth-run-region\analysis\SolarRegion.cs(133,19): warning IL2026: Using member 'System.Text.Json.JsonSerializer.Serialize<TValue>(TValue, JsonSerializerOptions)' which has 'RequiresUnreferencedCodeAttribute' can break functionality when trimming application code. JSON serialization and deserialization might require types that cannot be statically analyzed. Use the overload that takes a JsonTypeInfo or JsonSerializerContext, or make sure all of the required types are preserved.
+D:\Git\physics\truth-run-region\analysis\SolarRegion.cs(133,19): warning IL3050: Using member 'System.Text.Json.JsonSerializer.Serialize<TValue>(TValue, JsonSerializerOptions)' which has 'RequiresDynamicCodeAttribute' can break functionality when AOT compiling. JSON serialization and deserialization might require types that cannot be statically analyzed and might need runtime code generation. Use System.Text.Json source generation for native AOT applications.
+{
+  "protocol": "P-0018",
+  "protocol_revision": 2,
+  "status": "pass",
+  "evidence_class": "deterministic_synthetic_geometry",
+  "run_utc": "2026-12-10T23:06:51.5188376+00:00",
+  "runtime": "10.0.14",
+  "source_sha256": "c38fa57691832e808b78639a519ebdc9a3f09cc1275d2d3adb20271a81f4d088",
+  "implementation_sha256": "1a575a9ba1e9bce61ec998832ed974be7d8e795b12096305cff85007dbac3e17",
+  "command": "dotnet run --file analysis/SolarRegion.cs",
+  "assumptions": {
+    "solar_nominal_radius_m": 695700000,
+    "light_year_m": 9460730472580800,
+    "spatial_pitch_mas": 0.1,
+    "cube_size": [
+      320,
+      320,
+      33
+    ],
+    "seed": null,
+    "split": "none; deterministic geometry"
+  },
+  "distances": [
+    {
+      "distance_ly": 1,
+      "angular_diameter_mas": 30.335591130514395,
+      "projected_disk_area_continuous_px": 72276.11591573349,
+      "diameter_pixels": 303.35591130514393,
+      "physical_transverse_pixel_pitch_m": 4586691.566397058,
+      "cube_projection_sphere_pixels": 72292,
+      "cube_projection_disk_pixels": 72292,
+      "projection_dice": 1,
+      "sphere_occupied_voxels": 1540004,
+      "disk_occupied_voxels": 72292,
+      "volume_dice": 0.08967584116068017,
+      "cube_contains_footprint": true,
+      "adequately_sampled_at_declared_5_pixel_threshold": true,
+      "decision_pass": true
+    },
+    {
+      "distance_ly": 4,
+      "angular_diameter_mas": 7.58389778262861,
+      "projected_disk_area_continuous_px": 4517.257244733357,
+      "diameter_pixels": 75.8389778262861,
+      "physical_transverse_pixel_pitch_m": 18346766.26558823,
+      "cube_projection_sphere_pixels": 4532,
+      "cube_projection_disk_pixels": 4532,
+      "projection_dice": 1,
+      "sphere_occupied_voxels": 96188,
+      "disk_occupied_voxels": 4532,
+      "volume_dice": 0.08999205718824464,
+      "cube_contains_footprint": true,
+      "adequately_sampled_at_declared_5_pixel_threshold": true,
+      "decision_pass": true
+    },
+    {
+      "distance_ly": 16,
+      "angular_diameter_mas": 1.895974445657153,
+      "projected_disk_area_continuous_px": 282.32857779583486,
+      "diameter_pixels": 18.959744456571528,
+      "physical_transverse_pixel_pitch_m": 73387065.06235293,
+      "cube_projection_sphere_pixels": 276,
+      "cube_projection_disk_pixels": 276,
+      "projection_dice": 1,
+      "sphere_occupied_voxels": 5988,
+      "disk_occupied_voxels": 276,
+      "volume_dice": 0.08812260536398467,
+      "cube_contains_footprint": true,
+      "adequately_sampled_at_declared_5_pixel_threshold": true,
+      "decision_pass": true
+    }
+  ],
+  "distance_order_strictly_decreasing": true,
+  "interpretation": "A binary projected footprint is identical for the stipulated sphere and same-radius disk. The 3D occupancy differs only because depth coordinates are supplied by this synthetic cube."
+}
