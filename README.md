@@ -33,7 +33,27 @@ flowchart TD
 | F (within M) | Field-sensitive matter, causality and signal speed | Separate prompt detection, prediction, fast group velocity and new information |
 | X | Integration | Independent demonstration at equal resources |
 
-H and M are the primary tracks. F is a gated research subtrack. The first H implementation runs a public synthetic pilot in C# on .NET 10. Its 414 configurations cover an integrated spectrograph, a simultaneous reference and two spatial channels. The [development report](iterations/I-0002.md) includes the complete trial archive, missing endpoints and measured CPU scaling.
+H and M are the primary tracks. F is a gated research subtrack. The reference scientific implementations use C# on .NET 10.
+
+| Track | Available today | What remains open |
+|---|---|---|
+| H | [414 configurations and 13,248 synthetic trials](iterations/I-0002.md). The [CPU/GPU comparison](iterations/I-0005.md) includes paired end-to-end CPU timings and an isolated GPU pixel benchmark. | Stronger calibrated estimators, real detector effects, independent spectra and a final evaluation split. |
+| M | [CO rotational isotope shift](iterations/I-0003.md) from two measured ¹³CO hyperfine components and a ¹²CO line. The fit-derived catalogue comparison is recorded separately. | Empirical uncertainty of the ¹²CO input, independent replication and response of a usable material. |
+| F | [36 deterministic receiver traces](iterations/I-0004.md) with a sham, a delayed signal and a causal reshaping filter. | Independent physical timing, source choices and detector calibration. |
+
+## Run the reference checks
+
+From the repository root with .NET 10, these checks build the scientific programs, test deterministic scheduling and interrupted-run recovery, replay the timing controls and reproduce the archived H and M calculations.
+
+```powershell
+dotnet build TRUTH.slnx -c Release
+dotnet run --no-build -c Release --project tests/Truth.Checks
+dotnet run --no-build -c Release --project tests/Truth.CliChecks
+dotnet run --no-build -c Release --project tests/Truth.CausalChecks
+dotnet run --no-build -c Release --project tests/Truth.ArchiveChecks
+```
+
+For execution with a worker limit and single-trial replay, see the [pilot CLI](src/Truth.Cli/README.md). Local sibling checkouts are needed only to repeat the [source inventory](docs/SIBLING-CONTEXT.md). The [GPU experiment](analysis/Truth.Acceleration/README.md) has its own package lock and CUDA device requirements.
 
 ## Research documents
 

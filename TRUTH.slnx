@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Truth.Causal/Truth.Causal.csproj" />
+    <Project Path="src/Truth.Cli/Truth.Cli.csproj" />
+    <Project Path="src/Truth.Core/Truth.Core.csproj" />
+  </Folder>
+  <Folder Name="/analysis/">
+    <Project Path="analysis/Truth.PilotReport/Truth.PilotReport.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Truth.ArchiveChecks/Truth.ArchiveChecks.csproj" />
+    <Project Path="tests/Truth.CausalChecks/Truth.CausalChecks.csproj" />
+    <Project Path="tests/Truth.Checks/Truth.Checks.csproj" />
+    <Project Path="tests/Truth.CliChecks/Truth.CliChecks.csproj" />
+  </Folder>
+</Solution>
