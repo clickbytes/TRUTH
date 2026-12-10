@@ -1,0 +1,17 @@
+{
+  "dateUtc": "2026-12-10",
+  "protocolCommit": "9319e276688c1d059f0e4034d10d9943f2a376e7",
+  "sourceId": "ivo://eso.org/ID?ADP.2021-07-16T10:20:56.339",
+  "endpoint": "https://dataportal.eso.org/dataPortal/soda/sync",
+  "registeredCircleDegrees": [24.191156017145, 15.788996447671, 0.000888888888888889],
+  "registeredBandMetres": [6.548e-7, 6.625e-7],
+  "sodaAttempts": [
+    {"method": "GET", "registeredParametersSent": true, "status": 502, "bodyBytes": 419, "elapsedSeconds": 60.384695, "outcome": "upstream proxy read error"},
+    {"method": "POST", "registeredParametersSent": true, "status": 502, "bodyBytes": 420, "elapsedSeconds": 60.192097, "outcome": "upstream proxy read error"},
+    {"method": "GET", "registeredParametersSent": false, "status": 400, "outcome": "client serialized CIRCLE and BAND incorrectly; service rejected POS as circle definition"}
+  ],
+  "rangeProbe": {"firstByte": 0, "lastByte": 2879, "status": 416, "contentRange": "bytes */-1", "bodyBytesRetained": 2880, "validatedRanges": 0},
+  "sciencePixelsAccepted": false,
+  "sourceOutcome": "no ESO cutout acquired in the registered budget",
+  "recoveryProtocol": "P-0009"
+}
