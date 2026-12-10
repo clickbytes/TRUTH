@@ -19,9 +19,9 @@
     "spatial_pitch_milliarcseconds": 0.1,
     "spatial_cube_pixels_per_axis": 320,
     "line_of_sight_range_solar_radii": [-1, 1],
-    "line_of_sight_slices": 32,
+    "line_of_sight_slices": 33,
     "truth": "sphere: voxel-center radius <= nominal solar radius",
-    "control": "single central-slice disk: same voxel-center projected radius <= nominal solar radius"
+    "control": "single z=0 disk slice: same voxel-center projected radius <= nominal solar radius"
   },
   "limitations": [
     "Nominal radius is a conversion constant, not an instantaneous measured photospheric radius.",
