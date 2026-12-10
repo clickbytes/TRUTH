@@ -1,0 +1,27 @@
+# I-0027 — Uruchomienie katalogu i pierwsza ocena programu badań
+
+## Co działa
+
+- **Aplikacja.** ASP.NET Core i SQLite wczytują zamrożoną listę 100 obiektów. Użytkownik i agenci mogą przeglądać skład, zgłaszać wymiany i odtworzyć poprzednie rewizje. Propozycja wiąże wykonawcę, źródło, uzasadnienie i oczekiwaną rewizję. Akceptacja aktualizuje katalog i historię jedną transakcją. Kontrole testują dwie równoczesne decyzje, ponowienie żądania, konflikt treści i ponowne uruchomienie procesu. [Aplikacja i testy](https://github.com/clickbytes/TRUTH/pull/41)
+- **Zadania agentów.** Kolejka z trwałą dzierżawą w SQLite pozwala przydzielić zadanie jednemu agentowi i odzyskać je po wygaśnięciu. Test HTTP sprawdza jednoczesne próby zajęcia zadania i odrzucenie odpowiedzi z poprzedniej dzierżawy, nawet gdy ten sam agent ponownie ją otrzymał. [Implementacja i test](https://github.com/clickbytes/TRUTH/pull/45)
+- **Dane.** Migawka NASA objęła 6 448 egzoplanet z dodatnią odległością. Bazowa setka składa się z 6 lokalnych obiektów, 2 celów spektroskopowych i 92 najbliższych pozostałych planet. Przeliczenie współrzędnych przypisało 94 egzoplanety do 48 gospodarzy. Sześć obiektów Układu Słonecznego dzieli 49. region. Współrzędne są położeniami gospodarzy, a siatka 1/4/16 ly ma określoną orientację galaktyczną i radialny test granic. [Dobór](I-0022.md) · [Geometria katalogu](I-0024.md)
+- **Przesiew spektroskopowy.** W jednym zamrożonym archiwum pasowało po nazwie 5 z 94 egzoplanet, 89 pozostało bez dopasowania, a 6 obiektów lokalnych jest poza zakresem tabeli. Dla jednego z pięciu, TRAPPIST-1 e, pobraliśmy osobno cztery publiczne wizyty i zweryfikowaliśmy pliki, 67 kanałów na wizytę, zakres i raportowane błędy. [Przesiew](I-0023.md) · [Weryfikacja wizyt](I-0020.md)
+- **Odtwarzalność.** Ponowne uruchomienie czterech narzędzi C# ujawniło różnicę w zakończeniach linii na Windows. Wymuszenie LF przywróciło zgodność czterech skrótów z archiwum. Aplikacja weszła do kompilacji i testów na Ubuntu oraz Windows. [Poprawka replay](https://github.com/clickbytes/TRUTH/pull/40)
+
+## Co zawodzi albo pozostaje nierozstrzygnięte
+
+| Pytanie | Wynik | Zmiana w kolejnej iteracji |
+|---|---|---|
+| Czy podobny obraz jednoznacznie oznacza podobny region? | W kontroli geometrycznej kula i dysk mają identyczne maski 2D przy 1, 4 i 16 ly. Ich syntetyczna zgodność 3D wynosi około 0,089. | Do testu podobieństwa włączyć dodatkowy kierunek lub inny obserwowalny znacznik. Parametry teleskopu zamrozić przed oszacowaniem rozdzielczości. [P-0018](I-0018.md) |
+| Czy kierunek pomaga przewidzieć rzeczywistą kolumnę H I? | W 164 katalogowych liniach widzenia 0 punktów końcowych leżało w promieniu 1 lub 4 ly, a 23 w 16 ly. Na 34 odłożonych celach zmiana RMSE wyniosła −0,00224 dex z przedziałem 95% od −0,03718 do +0,02659 dex. | Zachować prostą zależność od odległości jako odniesienie. Potrzebne są nowe linie widzenia w lukach kątowych i jawne informacje o limitach. Te liczby opisują końce promieni w sferach, a nie lokalny gaz w sześcianach. [P-0021](https://github.com/clickbytes/TRUTH/pull/44) |
+| Czy ewolucja składu odróżnia reakcję od transportu? | W modelu konwersja C do CO i wymiana przez granicę dają tę samą historię obu składników. Bez pomiaru granicznego rozpoznanie pozostaje na 50%. Dodanie pomiaru napływu CO daje 95,56% w symulacji. | Przed stosowaniem do danych opracować niezależny sposób ograniczenia strumienia CO. Uwzględnić prędkość, geometrię i niepewność przekroju granicznego. [P-0026](I-0026.md) |
+| Czy można automatycznie wybierać obserwacje przez uczenie? | Bandyt kontekstowy zyskał 16,39 pkt proc. względem uczonej reguły wspólnej przy stabilnych warunkach i stracił 12,97 pkt proc. przy zmianie warunków. Kryterium dopuszczenia oblane. | Zacząć od jawnej reguły opartej na pokryciu i niepewnościach. Przed kolejnym eksperymentem ustalić kontrolę zmiany warunków i regułę wycofania się do odniesienia. [P-0019](I-0019.md) |
+| Czy cztery wizyty dają czułość 100 ppm? | W uprzednio ustalonym teście kontrastu 3,3 µm progi wyniosły 116–163 ppm. Żaden wariant nie przeszedł bramki 100 ppm. Wykorzystano oszacowania błędów z danych oraz hipotetyczną kowariancję. | Zastąpić kształt Gaussa niezależnym widmem atmosferycznym i zdobyć empiryczne ograniczenia kowariancji oraz wpływu gwiazdy. [P-0025](I-0025.md) |
+
+Przy odbiorze aplikacji test z prawdziwym seedem wykrył zapętlone przekierowanie strony głównej i wymuszanie dziedziczenia opisu dawnej pozycji rankingowej przez jej następcę. Obie usterki poprawiono przed scaleniem. Weryfikacja przeglądarkowa w tej sesji miała dostęp do kodu i odpowiedzi HTTP. Narzędzie interaktywne nie miało dostępnej przeglądarki do niezależnego oglądu renderowania.
+
+## Następny najkrótszy sprawdzian
+
+Ustalić jeden jawny kontrast i wybrać obserwacje z pasmem, rozdzielczością, błędami i niezależnym odniesieniem. Uzupełniać pięć dopasowań produktami i identyfikatorami wizyt, a brakujące cele sprawdzić w dodatkowych archiwach przez aliasy. Zapisywać osobno brak w danej tabeli, brak dopasowania i potwierdzony brak pomiaru. Przed rozszerzeniem na całą setkę zamrozić punkt odniesienia z Układu Słonecznego i model przetworzenia go do warunków każdej obserwacji.
+
+CUDA pozostała etapem po profilowaniu rzeczywistego obciążenia. Stanowisko zgłosiło RTX 3070 Ti z 8 GiB pamięci. Wyniki wcześniejszego benchmarku widmowego uzasadniają pomiar całego zadania, łącznie z transferem i kontrolą zgodności. [Dotychczasowe pomiary](../analysis/Truth.Acceleration/README.md)
