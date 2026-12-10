@@ -1,0 +1,61 @@
+{
+  "schema": "truth-p0013-mass-sensitivity-result-v1",
+  "observedInputSha256": "138e3e8c10721ab3b4ca9e55be9e138774b34d7ac1bade6b9c5ebd60447ef85b",
+  "massCanonicalInputSha256": "e21bf907ea8ff199efb566dca25f38d76cc805619951e47d7e9c1a1e973c791a",
+  "nistDatasetVersion": "4.1 (July 2015 numerical presentation); relative masses from AME2012; isotopic compositions 2009; atomic weights 2013",
+  "nistResponseSha256": "02e8b460644fe0a314c95219bc5ef49a37b9abb01e719ef29d92da2e0ddba416",
+  "observedInputFile": "P-0002-observed-v1.json",
+  "massInputFile": "P-0013-mass-inputs.json",
+  "units": {
+    "mass": "u (relative atomic mass on 12C/12 scale)",
+    "frequency": "MHz",
+    "ratio": "dimensionless",
+    "ppm": "10^-6 relative to R_obs"
+  },
+  "centroidMHz": 110201.35419333333333333333333,
+  "observedRatio": 0.9560180884843495718326363364,
+  "integerMassRatio": 0.956043956043956043956043956,
+  "neutralAtomMassRatio": 0.9559138764928867673818122053,
+  "integerMassSignedRatioDifference": 0.0000258675596064721234076196,
+  "neutralAtomMassSignedRatioDifference": -0.0001042119914628044508241311,
+  "integerMassSignedDiscrepancyPpm": 27.057604785995204009891200000,
+  "neutralAtomMassSignedDiscrepancyPpm": -109.00629676162288015263760000,
+  "neutralMinusIntegerDiscrepancyPpm": -136.06390154761808416252880000,
+  "absoluteDiscrepancyMagnitudeChangePpm": 81.94869197562767614274640000,
+  "massInputs": [
+    {
+      "isotope": "12C",
+      "reported": "12.0000000(00)",
+      "massU": 12.0000000,
+      "displayedUncertaintyMagnitudeU": 0
+    },
+    {
+      "isotope": "13C",
+      "reported": "13.00335483507(23)",
+      "massU": 13.00335483507,
+      "displayedUncertaintyMagnitudeU": 0.00000000023
+    },
+    {
+      "isotope": "16O",
+      "reported": "15.99491461957(17)",
+      "massU": 15.99491461957,
+      "displayedUncertaintyMagnitudeU": 0.00000000017
+    }
+  ],
+  "rectangularPerturbation": {
+    "minimumRatio": 0.9559138764833597970301395149,
+    "maximumRatio": 0.9559138765024137377337322742,
+    "minimumInputs": "12C lower, 13C upper, 16O upper",
+    "maximumInputs": "12C upper, 13C lower, 16O lower",
+    "uncertaintyMeaning": "Deterministic independent endpoint perturbation by displayed parenthetical magnitudes; no statistical coverage assigned."
+  },
+  "independentAlgebraCheck": {
+    "neutralAtomSimplifiedRatio": 0.9559138764928867673818122053,
+    "integerMassExactRatio": 0.956043956043956043956043956,
+    "neutralAtomAbsoluteDifference": 0.0000000000000000000000000000,
+    "integerMassAbsoluteDifference": 0.000000000000000000000000000,
+    "tolerance": 0.000000000001,
+    "formulas": "R=[a b/(a\u002Bb)]/[c b/(c\u002Bb)]=a(c\u002Bb)/[c(a\u002Bb)]; for integer masses R=87/91."
+  },
+  "interpretationLimits": "One fixed CO transition and fixed measured inputs. The NIST parenthetical mass-uncertainty coverage factor is not specified in the retrieved NIST data/notes; this is a rectangular sensitivity only. The 12CO quoted uncertainty type remains unknown and measurement covariance is unavailable. No significance claim or fitted mass correction. Vibrational averaging, centrifugal distortion, electron-mass convention, isotope-dependent effective bond properties, and Born-Oppenheimer corrections are outside the fixed-bond rigid-rotor model."
+}

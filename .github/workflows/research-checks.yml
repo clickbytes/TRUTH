@@ -32,3 +32,5 @@ jobs:
       - run: dotnet run --no-build -c Release --project analysis/NativeDownload -- self-test
       - run: dotnet run --no-build -c Release --project analysis/NativeCutout -- --selftest
       - run: dotnet run --no-build -c Release --project analysis/Truth.CentroidBaseline -- audit --run results/P-0005-development-001
+      - run: dotnet run --file analysis/CoMassSensitivity.cs -- sources/P-0002-observed-v1.json sources/P-0013-mass-inputs.json results/P-0013-mass-sensitivity.json
+      - run: git diff --exit-code -- results/P-0013-mass-sensitivity.json

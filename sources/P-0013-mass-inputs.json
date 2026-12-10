@@ -1,0 +1,44 @@
+{
+  "schema": "truth-p0013-mass-inputs-v1",
+  "retrievedUtc": "2026-12-10",
+  "database": {
+    "title": "NIST Atomic Weights and Isotopic Compositions with Relative Atomic Masses",
+    "version": "4.1 (July 2015 numerical presentation); relative masses from AME2012; isotopic compositions 2009; atomic weights 2013",
+    "url": "https://pml.nist.gov/cgi-bin/Compositions/stand_alone.pl?ascii=ascii",
+    "responseFile": "P-0013-nist-v4.1-all-ascii.html",
+    "responseBytes": 30156,
+    "responseSha256": "02e8b460644fe0a314c95219bc5ef49a37b9abb01e719ef29d92da2e0ddba416",
+    "versionHistoryUrl": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-version-history",
+    "versionHistoryStorage": "local-only; original HTML hash recorded",
+    "versionHistoryBytes": 95345,
+    "versionHistorySha256": "ef638f054f78b8e12de65e332d2441d57cc1dc77f3400af2dcf1744f46c6f64c",
+    "columnNotesUrl": "https://physics.nist.gov/PhysRefData/Compositions/notes.html",
+    "columnNotesFile": "P-0013-nist-column-notes.html",
+    "columnNotesBytes": 9635,
+    "columnNotesSha256": "6e8c947ccd9371733131ea26667508f47694fee1843b89b4a3edca079c490d28",
+    "databaseDescriptionUrl": "https://www.nist.gov/pml/atomic-weights-and-isotopic-compositions-relative-atomic-masses",
+    "databaseDescriptionStorage": "local-only; original HTML hash recorded",
+    "databaseDescriptionBytes": 92517,
+    "databaseDescriptionSha256": "28a6db9f97771cb9bdb676d1cd39644385f4d2d4e3b6f5754ec484161f010a43",
+    "relativeMassDefinition": "A_r(X)=m(X)/(m(12C)/12); 12C is a neutral atom in its nuclear and electronic ground state.",
+    "uncertaintyDefinition": "The NIST table displays parentheses after isotope relative masses, and its version history traces these data to AME2012. The retrieved NIST data/notes pages do not state a coverage factor or identify these parenthetical uncertainties as standard uncertainties. Use their displayed magnitudes only for the protocol's rectangular perturbation; assign no statistical coverage."
+  },
+  "massUnit": {
+    "symbol": "u",
+    "definition": "1 u = m(12C)/12; the 12C relative atomic mass is exactly 12 by the unit definition.",
+    "nistBasisUrl": "https://physics.nist.gov/PhysRefData/Compositions/notes.html"
+  },
+  "isotopes": [
+    { "symbol": "12C", "reportedRelativeAtomicMass": "12.0000000(00)", "relativeAtomicMassInU": "12.0000000", "displayedUncertaintyInU": "0", "status": "exact by definition" },
+    { "symbol": "13C", "reportedRelativeAtomicMass": "13.00335483507(23)", "relativeAtomicMassInU": "13.00335483507", "displayedUncertaintyInU": "0.00000000023", "status": "NIST AME2012 value" },
+    { "symbol": "16O", "reportedRelativeAtomicMass": "15.99491461957(17)", "relativeAtomicMassInU": "15.99491461957", "displayedUncertaintyInU": "0.00000000017", "status": "NIST AME2012 value" }
+  ],
+  "observedInput": {
+    "file": "P-0002-observed-v1.json",
+    "sha256": "138e3e8c10721ab3b4ca9e55be9e138774b34d7ac1bade6b9c5ebd60447ef85b",
+    "transition": "neutral CO X 1Sigma+, v=0, J=1<-0",
+    "unit": "MHz",
+    "covariance": null,
+    "c12o16QuotedUncertaintyType": "unknown"
+  }
+}
