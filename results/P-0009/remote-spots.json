@@ -1,0 +1,40 @@
+{
+  "protocol": "P-0009",
+  "source": "https://www.canfar.net/storage/vault/file/phangs/RELEASES/PHANGS-MUSE/DR1.0/DATACUBES/NGC0628_PHANGS_DATACUBE_native.fits",
+  "retrievedUtc": "2026-12-10T21:31:52.1515543+00:00",
+  "spots": [
+    {
+      "sourceSlab": "DATA-1481.bin",
+      "first": 11924824872,
+      "last": 11924824967,
+      "bytes": 96,
+      "httpStatus": 206,
+      "totalSize": 68155401600,
+      "lastModified": "2021-08-17T12:14:25Z",
+      "sha256": "ca9ac45a4a39fb9cf3faa9ae0c1dc6fccb9af682c2480b213e0700b77b9f0769",
+      "matched": true
+    },
+    {
+      "sourceSlab": "STAT-1509.bin",
+      "first": 42441619496,
+      "last": 42441619591,
+      "bytes": 96,
+      "httpStatus": 206,
+      "totalSize": 68155401600,
+      "lastModified": "2021-08-17T12:14:25Z",
+      "sha256": "b9f5467a9dfb99d6b4dcd1e314c266f63aa5d8be89d56c0968104a0fc11ff8c7",
+      "matched": true
+    },
+    {
+      "sourceSlab": "DQ-1537.bin",
+      "first": 63676540570,
+      "last": 63676540593,
+      "bytes": 24,
+      "httpStatus": 206,
+      "totalSize": 68155401600,
+      "lastModified": "2021-08-17T12:14:25Z",
+      "sha256": "9d908ecfb6b256def8b49a7c504e6c889c4b0e41fe6ce3e01863dd7b61a20aa0",
+      "matched": true
+    }
+  ]
+}
