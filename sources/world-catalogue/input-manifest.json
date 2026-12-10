@@ -1,0 +1,22 @@
+{
+  "byteCount": 256159,
+  "format": "csv",
+  "httpStatus": 200,
+  "inputPath": "sources/world-catalogue/nasa-pscomppars.csv",
+  "query": "SELECT pl_name,hostname,sy_dist FROM pscomppars WHERE sy_dist IS NOT NULL AND sy_dist > 0 ORDER BY sy_dist,pl_name",
+  "requestUrl": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Chostname%2Csy_dist+FROM+pscomppars+WHERE+sy_dist+IS+NOT+NULL+AND+sy_dist+%3E+0+ORDER+BY+sy_dist%2Cpl_name&format=csv",
+  "responseHeaders": {
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a67fe41cefcbbfe6-WAW",
+    "connection": "close",
+    "content-type": "text/plain",
+    "date": "Thu, 10 Dec 2026 23:04:53 GMT",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "vary": "accept-encoding"
+  },
+  "retrievedUtc": "2026-12-10T23:04:52.134593Z",
+  "selectionRun": false,
+  "sha256": "f33ffcaed191df1782701e2bd617167bb6a41969350ec94445e27e8c9ca6bc05",
+  "source": "NASA Exoplanet Archive TAP"
+}
