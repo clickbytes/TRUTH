@@ -1,0 +1,70 @@
+{
+  "protocol": "P-0019",
+  "evidence": "synthetic",
+  "seeds": 512,
+  "explorationPerCell": 12,
+  "visitsPerSeed": 90,
+  "stationary": {
+    "hitsFixedPooledContextual": [
+      23097,
+      23628,
+      31182
+    ],
+    "evaluationVisitsPerPolicy": 46080,
+    "picksByContextAndRecipe": [
+      474,
+      37,
+      1,
+      19,
+      472,
+      21,
+      55,
+      45,
+      412
+    ],
+    "versusPooled": {
+      "mean": 0.16393229166666692,
+      "standardError": 0.003004873575792634,
+      "lower": 0.15804273945811337,
+      "upper": 0.16982184387522048
+    },
+    "versusFixed": {
+      "mean": 0.17545572916666677,
+      "standardError": 0.0028321687810492846,
+      "lower": 0.16990467835581016,
+      "upper": 0.18100677997752337
+    }
+  },
+  "shifted": {
+    "hitsFixedPooledContextual": [
+      22589,
+      21829,
+      15852
+    ],
+    "evaluationVisitsPerPolicy": 46080,
+    "picksByContextAndRecipe": [
+      474,
+      37,
+      1,
+      19,
+      472,
+      21,
+      55,
+      45,
+      412
+    ],
+    "versusPooled": {
+      "mean": -0.12970920138888908,
+      "standardError": 0.0030492644632751334,
+      "lower": -0.13568575973690836,
+      "upper": -0.12373264304086982
+    },
+    "versusFixed": {
+      "mean": -0.14620225694444466,
+      "standardError": 0.0025592322264888618,
+      "lower": -0.15121835210836282,
+      "upper": -0.1411861617805265
+    }
+  },
+  "advance": false
+}
