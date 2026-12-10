@@ -1,1 +1,4 @@
 /sources/checkouts/
+**/bin/
+**/obj/
+/runs/

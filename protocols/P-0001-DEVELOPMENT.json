@@ -1,0 +1,13 @@
+{
+  "version": "pilot-v1",
+  "seeds": [20261210],
+  "repetitions": 32,
+  "grids": {
+    "photons": [1000, 10000, 100000],
+    "driftFwhm": [0, 0.25, 1],
+    "separationFwhm": [0, 1, 2],
+    "heterogeneous": [false, true],
+    "referenceFraction": [0.05, 0.15],
+    "driftCorrelation": [0, 0.9]
+  }
+}

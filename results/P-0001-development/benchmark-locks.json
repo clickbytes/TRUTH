@@ -1,0 +1,202 @@
+[
+  {
+    "round": 0,
+    "workers": 1,
+    "runLockSha256": "b86d5576fcf95c3b9d7f9e16a17e4987ccc6f3e09ce9e0eb1f4627045527f32c",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 1,
+    "runLockSha256": "1cc5d4d9d3f01ee74c4b68b1fb2cb92b1684c19e1d6642012bf75c5ea2370e21",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 2,
+    "runLockSha256": "bde5b6c85ef725117993e681f62c987364de7c86749c71215ba4312a63e8956b",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 4,
+    "runLockSha256": "b1f3d8919d78a317b6422e0206e8eb87d6beab47fd01ff34a263ab185879155e",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 6,
+    "runLockSha256": "8db1f1586e0ead6bc027fe0637c66c3a12663e86782fabf3851d0bb25651c99c",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 8,
+    "runLockSha256": "4a223328eb6ba812129399884927dcb582935eca05480031f97bcddfbf0e58f7",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 10,
+    "runLockSha256": "fbcfd6f9f0e28599667c26b1fc5bbb8a9a26cf46c70e42349027794cf5688c6f",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 12,
+    "runLockSha256": "f65a35aeef399ede43fc3e814ee4b5ae6e3fd487aa5725783c46bf537415a79b",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 1,
+    "workers": 16,
+    "runLockSha256": "fcb6969cc92fa14179351ec5a39a49647c431433c2f7d5ef456d64e58b00f093",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 16,
+    "runLockSha256": "96de1cc7d78b2328f8ab0fd584fb6586a9bfe59535784910e871f3488eccdcaa",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 12,
+    "runLockSha256": "349228158d4dd45d45c268057ac090901301ec4509acd18a406539a74b2774b3",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 10,
+    "runLockSha256": "c2a67610a6ef4c7f4a1460b4196965cd786e4c445c1dff47469d2b3a6507ace5",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 8,
+    "runLockSha256": "00cbf33f58fcf71f28e4d53faffd02d37388900a47b39a50c51e0ce67aad6118",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 6,
+    "runLockSha256": "573ecfc747efc9118cbb83c07fa5280f7c6f1fc9780b29a5da1b0f65ccc597ce",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 4,
+    "runLockSha256": "a23f83516e90e40c630aa4e37c88389c1c5c5cc3ba461c966822d296e878c53b",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 2,
+    "runLockSha256": "c5743dc78ef41213cc3078f4a040df55773dd22452314df59d89d30d1feef2ea",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 2,
+    "workers": 1,
+    "runLockSha256": "8fd10b9a2f29205c329e73bc8384007ac8bc33b44bbaf1886877e310322e17b1",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 2,
+    "runLockSha256": "41d7921cbdfe6ce5f2872488ab280df2d8d6e474dbf5af908e3140b7209a65de",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 4,
+    "runLockSha256": "7f3952f9e2b5dba51be8466bac05ee9b52e75dee389deb5408fa7f4d58762de4",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 6,
+    "runLockSha256": "60a1e48af8729ed3e931e701084ecd04be4f30d96c22bcbfc8ec54c5a464299c",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 8,
+    "runLockSha256": "f37028f04f70efdc3bef63932d0286cee7e4819bbdb0a53cbaed6174974e9a2d",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 10,
+    "runLockSha256": "4821c1c6ab598bafd3c8af6e3b4e9511832c5fb18bcaa79c150e42bb48e538c2",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 12,
+    "runLockSha256": "2855b564f19bc140a0eda2db343e6d79a3a02feeb480f50b8bafb810857e4c48",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 16,
+    "runLockSha256": "f974e7e21e0f1e7646c012a3463a3f6995128cec9597a49b0da6d30ba2971127",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  },
+  {
+    "round": 3,
+    "workers": 1,
+    "runLockSha256": "97a89b257f8ed30929f5523f6cad64988029f7d5868caa636b219aac1466ed86",
+    "cliHash": "660fde72f9800524cf6fdea6c1bf3039ad87607a7d4527012107532504ad56c1",
+    "modelHash": "9ffb22113cffa6237144f0fc99b0103da9623b6d1bac7695e1a44d7e70d8aca2",
+    "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89"
+  }
+]

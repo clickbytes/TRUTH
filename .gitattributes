@@ -1,0 +1,11 @@
+# Source bytes feed .NET deterministic builds and research input hashes.
+*.cs text eol=lf
+*.csproj text eol=lf
+*.props text eol=lf
+*.slnx text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv text eol=lf
+*.tsv text eol=lf
+protocols/*.md text eol=lf
+*.gz binary
