@@ -29,3 +29,4 @@ jobs:
       - run: dotnet run --no-build -c Release --project tests/Truth.CliChecks
       - run: dotnet run --no-build -c Release --project tests/Truth.CausalChecks
       - run: dotnet run --no-build -c Release --project tests/Truth.ArchiveChecks
+      - run: dotnet run --no-build -c Release --project analysis/Truth.CentroidBaseline -- audit --run results/P-0005-development-001

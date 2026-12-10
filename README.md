@@ -51,9 +51,12 @@ dotnet run --no-build -c Release --project tests/Truth.Checks
 dotnet run --no-build -c Release --project tests/Truth.CliChecks
 dotnet run --no-build -c Release --project tests/Truth.CausalChecks
 dotnet run --no-build -c Release --project tests/Truth.ArchiveChecks
+dotnet run --no-build -c Release --project analysis/Truth.CentroidBaseline -- audit --run results/P-0005-development-001
 ```
 
 For execution with a worker limit and single-trial replay, see the [pilot CLI](src/Truth.Cli/README.md). Local sibling checkouts are needed only to repeat the [source inventory](docs/SIBLING-CONTEXT.md). The [GPU experiment](analysis/Truth.Acceleration/README.md) has its own package lock and CUDA device requirements.
+
+The [calibrated centroid comparison](iterations/I-0006.md) uses disjoint training and evaluation scenes. The [checkpoint benchmark](iterations/I-0008.md) measures the final runner at 12 and 16 workers.
 
 ## Research documents
 
@@ -66,6 +69,8 @@ For execution with a worker limit and single-trial replay, see the [pilot CLI](s
 - [Sibling repository audit](docs/DEPENDENCIES.md)
 - [Sources and evidence ledger](sources/README.md)
 - [Hypotheses and falsifiers](HYPOTHESIS.md)
+- [Development evidence and falsifiers](claims/development.md)
+- [C# and parallel execution decision](decisions/D-0002.md)
 - [Agent operating instructions](AGENTS.md)
 
 ## Principles
