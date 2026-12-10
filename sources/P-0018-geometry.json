@@ -1,0 +1,31 @@
+{
+  "record_id": "SRC-P-0018-01",
+  "status": "frozen-before-run",
+  "evidence_class": "standard-definition-and-synthetic-assumptions",
+  "source": {
+    "title": "IAU 2015 Resolution B3: Nominal Values for Selected Solar and Planetary Quantities",
+    "url": "https://www.iau.org/static/resolutions/IAU2015_English.pdf",
+    "doi": "10.3847/0004-6256/152/2/41",
+    "used_value": "nominal solar radius = 6.957e8 m (exact conversion constant by IAU definition)"
+  },
+  "derived_constants": {
+    "speed_of_light_m_per_s": 299792458,
+    "julian_year_s": 31557600,
+    "light_year_m": 9460730472580800,
+    "derivation": "299792458 * 31557600"
+  },
+  "experiment_parameters": {
+    "distances_light_years": [1, 4, 16],
+    "spatial_pitch_milliarcseconds": 0.1,
+    "spatial_cube_pixels_per_axis": 320,
+    "line_of_sight_range_solar_radii": [-1, 1],
+    "line_of_sight_slices": 32,
+    "truth": "sphere: voxel-center radius <= nominal solar radius",
+    "control": "single central-slice disk: same voxel-center projected radius <= nominal solar radius"
+  },
+  "limitations": [
+    "Nominal radius is a conversion constant, not an instantaneous measured photospheric radius.",
+    "All cube content is synthetic; there is no astronomical input file or measured spectrum.",
+    "Constant occupancy is used only to compare binary masks; no physical radiance model is asserted."
+  ]
+}
