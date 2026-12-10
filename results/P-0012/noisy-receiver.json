@@ -1,0 +1,5899 @@
+{
+  "protocol": "P-0012",
+  "evidence": "synthetic receiver noise",
+  "workers": 16,
+  "conditions": [
+    {
+      "delay": 8,
+      "sigma": 0,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 0,
+      "wrong": 0,
+      "erased": 16384,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    },
+    {
+      "delay": 8,
+      "sigma": 0,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 0,
+      "wrong": 0,
+      "erased": 16384,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    },
+    {
+      "delay": 8,
+      "sigma": 0,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "1afd5bf3bb0e4e000c9643100378b6685d8e22e24a42245b9388949adeb1466e"
+    },
+    {
+      "delay": 8,
+      "sigma": 0,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "1afd5bf3bb0e4e000c9643100378b6685d8e22e24a42245b9388949adeb1466e"
+    },
+    {
+      "delay": 8,
+      "sigma": 0,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "1afd5bf3bb0e4e000c9643100378b6685d8e22e24a42245b9388949adeb1466e"
+    },
+    {
+      "delay": 8,
+      "sigma": 0,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "1afd5bf3bb0e4e000c9643100378b6685d8e22e24a42245b9388949adeb1466e"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.25,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 2582,
+      "earlyDecisions": 5164,
+      "earlyCorrect": 2582,
+      "correct": 3739,
+      "wrong": 3739,
+      "erased": 8906,
+      "rate": 0.315185546875,
+      "wilson95": [
+        0.3052135827494878,
+        0.32533075913243764
+      ],
+      "analyticProbability": 0.31102018076992033,
+      "difference": 0.004165366105079671,
+      "tolerance": 0.025572463527799485,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          7,
+          0,
+          -1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          12,
+          3,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          5,
+          1
+        ],
+        [
+          17,
+          7,
+          -1
+        ],
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          23,
+          0,
+          -1
+        ],
+        [
+          30,
+          2,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ],
+        [
+          35,
+          5,
+          1
+        ],
+        [
+          36,
+          6,
+          1
+        ],
+        [
+          47,
+          3,
+          -1
+        ],
+        [
+          48,
+          3,
+          -1
+        ],
+        [
+          59,
+          5,
+          -1
+        ],
+        [
+          61,
+          5,
+          1
+        ],
+        [
+          62,
+          3,
+          1
+        ]
+      ],
+      "decisionSha256": "7d6e32df220eb0a1d5529f9f7886d4c035923a462d4c0da928672a662b034746"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.25,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 87,
+      "earlyDecisions": 174,
+      "earlyCorrect": 87,
+      "correct": 142,
+      "wrong": 142,
+      "erased": 16100,
+      "rate": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "analyticProbability": 0.01000000000000445,
+      "difference": 0.0006201171874955502,
+      "tolerance": 0.005496580968544292,
+      "pass": true,
+      "first64Early": [
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "decisionSha256": "7136fcfbc9bea842c5327db019a7d830bcd4d405ba90d28a3a5952a0a3ea00cf"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.25,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 2582,
+      "earlyDecisions": 5164,
+      "earlyCorrect": 2582,
+      "correct": 13764,
+      "wrong": 2620,
+      "erased": 0,
+      "rate": 0.315185546875,
+      "wilson95": [
+        0.3052135827494878,
+        0.32533075913243764
+      ],
+      "analyticProbability": 0.31102018076992033,
+      "difference": 0.004165366105079671,
+      "tolerance": 0.025572463527799485,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          7,
+          0,
+          -1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          12,
+          3,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          5,
+          1
+        ],
+        [
+          17,
+          7,
+          -1
+        ],
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          23,
+          0,
+          -1
+        ],
+        [
+          30,
+          2,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ],
+        [
+          35,
+          5,
+          1
+        ],
+        [
+          36,
+          6,
+          1
+        ],
+        [
+          47,
+          3,
+          -1
+        ],
+        [
+          48,
+          3,
+          -1
+        ],
+        [
+          59,
+          5,
+          -1
+        ],
+        [
+          61,
+          5,
+          1
+        ],
+        [
+          62,
+          3,
+          1
+        ]
+      ],
+      "decisionSha256": "9d423f366df7d64c311a99cbe8ae629c0a745fcea4bf1baa925aed13c765e9fb"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.25,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 87,
+      "earlyDecisions": 174,
+      "earlyCorrect": 87,
+      "correct": 15800,
+      "wrong": 87,
+      "erased": 497,
+      "rate": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "analyticProbability": 0.01000000000000445,
+      "difference": 0.0006201171874955502,
+      "tolerance": 0.005496580968544292,
+      "pass": true,
+      "first64Early": [
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "decisionSha256": "208e83b07dbf4b754978aa8fc927d829bd62d81297cdc274b0e7e3212113faf2"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.25,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 2582,
+      "earlyDecisions": 5164,
+      "earlyCorrect": 2582,
+      "correct": 13320,
+      "wrong": 2754,
+      "erased": 310,
+      "rate": 0.315185546875,
+      "wilson95": [
+        0.3052135827494878,
+        0.32533075913243764
+      ],
+      "analyticProbability": 0.31102018076992033,
+      "difference": 0.004165366105079671,
+      "tolerance": 0.025572463527799485,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          7,
+          0,
+          -1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          12,
+          3,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          5,
+          1
+        ],
+        [
+          17,
+          7,
+          -1
+        ],
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          23,
+          0,
+          -1
+        ],
+        [
+          30,
+          2,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ],
+        [
+          35,
+          5,
+          1
+        ],
+        [
+          36,
+          6,
+          1
+        ],
+        [
+          47,
+          3,
+          -1
+        ],
+        [
+          48,
+          3,
+          -1
+        ],
+        [
+          59,
+          5,
+          -1
+        ],
+        [
+          61,
+          5,
+          1
+        ],
+        [
+          62,
+          3,
+          1
+        ]
+      ],
+      "decisionSha256": "f981fb3755396a54654238da3e67377cdafdbdba546d2d428cbb6590fc2134ac"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.25,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.8064903331567972,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 87,
+      "earlyDecisions": 174,
+      "earlyCorrect": 87,
+      "correct": 8433,
+      "wrong": 430,
+      "erased": 7521,
+      "rate": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "analyticProbability": 0.01000000000000445,
+      "difference": 0.0006201171874955502,
+      "tolerance": 0.005496580968544292,
+      "pass": true,
+      "first64Early": [
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "decisionSha256": "728daae9e72f0286fd97e3ee0972e28c44293cf715860f0b4cd00055c1d544ab"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.5,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 7805,
+      "earlyDecisions": 15610,
+      "earlyCorrect": 7805,
+      "correct": 8125,
+      "wrong": 8125,
+      "erased": 134,
+      "rate": 0.9527587890625,
+      "wilson95": [
+        0.9479486049223684,
+        0.9571445496086346
+      ],
+      "analyticProbability": 0.9528169787515177,
+      "difference": -5.818968901771804E-05,
+      "tolerance": 0.011713121533016005,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          -1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          6,
+          1,
+          -1
+        ],
+        [
+          7,
+          0,
+          -1
+        ],
+        [
+          8,
+          4,
+          -1
+        ],
+        [
+          10,
+          6,
+          1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          12,
+          2,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          1,
+          -1
+        ],
+        [
+          15,
+          2,
+          1
+        ],
+        [
+          16,
+          2,
+          -1
+        ],
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          18,
+          1,
+          -1
+        ],
+        [
+          19,
+          1,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          4,
+          -1
+        ],
+        [
+          22,
+          3,
+          1
+        ],
+        [
+          23,
+          0,
+          -1
+        ],
+        [
+          24,
+          0,
+          1
+        ],
+        [
+          25,
+          3,
+          -1
+        ],
+        [
+          26,
+          0,
+          -1
+        ],
+        [
+          27,
+          0,
+          -1
+        ],
+        [
+          28,
+          0,
+          -1
+        ],
+        [
+          29,
+          1,
+          -1
+        ],
+        [
+          30,
+          2,
+          -1
+        ],
+        [
+          31,
+          5,
+          -1
+        ],
+        [
+          32,
+          3,
+          1
+        ],
+        [
+          33,
+          1,
+          1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          36,
+          2,
+          -1
+        ],
+        [
+          37,
+          2,
+          1
+        ],
+        [
+          38,
+          2,
+          -1
+        ],
+        [
+          39,
+          6,
+          -1
+        ],
+        [
+          40,
+          3,
+          -1
+        ],
+        [
+          42,
+          0,
+          -1
+        ],
+        [
+          43,
+          4,
+          1
+        ],
+        [
+          44,
+          5,
+          -1
+        ],
+        [
+          45,
+          3,
+          -1
+        ],
+        [
+          46,
+          0,
+          1
+        ],
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          48,
+          3,
+          -1
+        ],
+        [
+          49,
+          4,
+          -1
+        ],
+        [
+          50,
+          1,
+          -1
+        ],
+        [
+          51,
+          2,
+          1
+        ],
+        [
+          52,
+          0,
+          -1
+        ],
+        [
+          54,
+          0,
+          -1
+        ],
+        [
+          55,
+          1,
+          -1
+        ],
+        [
+          56,
+          2,
+          1
+        ],
+        [
+          57,
+          3,
+          1
+        ],
+        [
+          58,
+          0,
+          1
+        ],
+        [
+          59,
+          3,
+          -1
+        ],
+        [
+          60,
+          2,
+          -1
+        ],
+        [
+          61,
+          5,
+          1
+        ],
+        [
+          62,
+          0,
+          1
+        ],
+        [
+          63,
+          0,
+          -1
+        ]
+      ],
+      "decisionSha256": "8322b7ff8ba335b4f02123b5710c595b7ef15eeb47d2507edfc3341728e6c66b"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.5,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.6129806663135944,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 87,
+      "earlyDecisions": 174,
+      "earlyCorrect": 87,
+      "correct": 142,
+      "wrong": 142,
+      "erased": 16100,
+      "rate": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "analyticProbability": 0.01000000000000445,
+      "difference": 0.0006201171874955502,
+      "tolerance": 0.005496580968544292,
+      "pass": true,
+      "first64Early": [
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "decisionSha256": "7136fcfbc9bea842c5327db019a7d830bcd4d405ba90d28a3a5952a0a3ea00cf"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.5,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 7805,
+      "earlyDecisions": 15610,
+      "earlyCorrect": 7805,
+      "correct": 8512,
+      "wrong": 7872,
+      "erased": 0,
+      "rate": 0.9527587890625,
+      "wilson95": [
+        0.9479486049223684,
+        0.9571445496086346
+      ],
+      "analyticProbability": 0.9528169787515177,
+      "difference": -5.818968901771804E-05,
+      "tolerance": 0.011713121533016005,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          -1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          6,
+          1,
+          -1
+        ],
+        [
+          7,
+          0,
+          -1
+        ],
+        [
+          8,
+          4,
+          -1
+        ],
+        [
+          10,
+          6,
+          1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          12,
+          2,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          1,
+          -1
+        ],
+        [
+          15,
+          2,
+          1
+        ],
+        [
+          16,
+          2,
+          -1
+        ],
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          18,
+          1,
+          -1
+        ],
+        [
+          19,
+          1,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          4,
+          -1
+        ],
+        [
+          22,
+          3,
+          1
+        ],
+        [
+          23,
+          0,
+          -1
+        ],
+        [
+          24,
+          0,
+          1
+        ],
+        [
+          25,
+          3,
+          -1
+        ],
+        [
+          26,
+          0,
+          -1
+        ],
+        [
+          27,
+          0,
+          -1
+        ],
+        [
+          28,
+          0,
+          -1
+        ],
+        [
+          29,
+          1,
+          -1
+        ],
+        [
+          30,
+          2,
+          -1
+        ],
+        [
+          31,
+          5,
+          -1
+        ],
+        [
+          32,
+          3,
+          1
+        ],
+        [
+          33,
+          1,
+          1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          36,
+          2,
+          -1
+        ],
+        [
+          37,
+          2,
+          1
+        ],
+        [
+          38,
+          2,
+          -1
+        ],
+        [
+          39,
+          6,
+          -1
+        ],
+        [
+          40,
+          3,
+          -1
+        ],
+        [
+          42,
+          0,
+          -1
+        ],
+        [
+          43,
+          4,
+          1
+        ],
+        [
+          44,
+          5,
+          -1
+        ],
+        [
+          45,
+          3,
+          -1
+        ],
+        [
+          46,
+          0,
+          1
+        ],
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          48,
+          3,
+          -1
+        ],
+        [
+          49,
+          4,
+          -1
+        ],
+        [
+          50,
+          1,
+          -1
+        ],
+        [
+          51,
+          2,
+          1
+        ],
+        [
+          52,
+          0,
+          -1
+        ],
+        [
+          54,
+          0,
+          -1
+        ],
+        [
+          55,
+          1,
+          -1
+        ],
+        [
+          56,
+          2,
+          1
+        ],
+        [
+          57,
+          3,
+          1
+        ],
+        [
+          58,
+          0,
+          1
+        ],
+        [
+          59,
+          3,
+          -1
+        ],
+        [
+          60,
+          2,
+          -1
+        ],
+        [
+          61,
+          5,
+          1
+        ],
+        [
+          62,
+          0,
+          1
+        ],
+        [
+          63,
+          0,
+          -1
+        ]
+      ],
+      "decisionSha256": "ae2498d8da38e3473d6d691f3c136958d64212bc923cc118c1a6ed7cefb5b5ff"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.5,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.6129806663135944,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 87,
+      "earlyDecisions": 174,
+      "earlyCorrect": 87,
+      "correct": 3972,
+      "wrong": 90,
+      "erased": 12322,
+      "rate": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "analyticProbability": 0.01000000000000445,
+      "difference": 0.0006201171874955502,
+      "tolerance": 0.005496580968544292,
+      "pass": true,
+      "first64Early": [
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "decisionSha256": "97cae21391a423c0b3d83c75db7d038e722034c0ee14d5a0a53d5ae600e54eb4"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.5,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 7805,
+      "earlyDecisions": 15610,
+      "earlyCorrect": 7805,
+      "correct": 8475,
+      "wrong": 7889,
+      "erased": 20,
+      "rate": 0.9527587890625,
+      "wilson95": [
+        0.9479486049223684,
+        0.9571445496086346
+      ],
+      "analyticProbability": 0.9528169787515177,
+      "difference": -5.818968901771804E-05,
+      "tolerance": 0.011713121533016005,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          5,
+          1
+        ],
+        [
+          2,
+          2,
+          1
+        ],
+        [
+          3,
+          1,
+          -1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          5,
+          0,
+          -1
+        ],
+        [
+          6,
+          1,
+          -1
+        ],
+        [
+          7,
+          0,
+          -1
+        ],
+        [
+          8,
+          4,
+          -1
+        ],
+        [
+          10,
+          6,
+          1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          12,
+          2,
+          -1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          14,
+          1,
+          -1
+        ],
+        [
+          15,
+          2,
+          1
+        ],
+        [
+          16,
+          2,
+          -1
+        ],
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          18,
+          1,
+          -1
+        ],
+        [
+          19,
+          1,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          4,
+          -1
+        ],
+        [
+          22,
+          3,
+          1
+        ],
+        [
+          23,
+          0,
+          -1
+        ],
+        [
+          24,
+          0,
+          1
+        ],
+        [
+          25,
+          3,
+          -1
+        ],
+        [
+          26,
+          0,
+          -1
+        ],
+        [
+          27,
+          0,
+          -1
+        ],
+        [
+          28,
+          0,
+          -1
+        ],
+        [
+          29,
+          1,
+          -1
+        ],
+        [
+          30,
+          2,
+          -1
+        ],
+        [
+          31,
+          5,
+          -1
+        ],
+        [
+          32,
+          3,
+          1
+        ],
+        [
+          33,
+          1,
+          1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          36,
+          2,
+          -1
+        ],
+        [
+          37,
+          2,
+          1
+        ],
+        [
+          38,
+          2,
+          -1
+        ],
+        [
+          39,
+          6,
+          -1
+        ],
+        [
+          40,
+          3,
+          -1
+        ],
+        [
+          42,
+          0,
+          -1
+        ],
+        [
+          43,
+          4,
+          1
+        ],
+        [
+          44,
+          5,
+          -1
+        ],
+        [
+          45,
+          3,
+          -1
+        ],
+        [
+          46,
+          0,
+          1
+        ],
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          48,
+          3,
+          -1
+        ],
+        [
+          49,
+          4,
+          -1
+        ],
+        [
+          50,
+          1,
+          -1
+        ],
+        [
+          51,
+          2,
+          1
+        ],
+        [
+          52,
+          0,
+          -1
+        ],
+        [
+          54,
+          0,
+          -1
+        ],
+        [
+          55,
+          1,
+          -1
+        ],
+        [
+          56,
+          2,
+          1
+        ],
+        [
+          57,
+          3,
+          1
+        ],
+        [
+          58,
+          0,
+          1
+        ],
+        [
+          59,
+          3,
+          -1
+        ],
+        [
+          60,
+          2,
+          -1
+        ],
+        [
+          61,
+          5,
+          1
+        ],
+        [
+          62,
+          0,
+          1
+        ],
+        [
+          63,
+          0,
+          -1
+        ]
+      ],
+      "decisionSha256": "cc79a6b18fe840dbb17c042e185b5cba426a8acee5cde88a86c23801148cae07"
+    },
+    {
+      "delay": 8,
+      "sigma": 0.5,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.6129806663135944,
+      "k": 3.2259613326271888,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 87,
+      "earlyDecisions": 174,
+      "earlyCorrect": 87,
+      "correct": 1193,
+      "wrong": 190,
+      "erased": 15001,
+      "rate": 0.0106201171875,
+      "wilson95": [
+        0.008618465505617491,
+        0.01308052168370814
+      ],
+      "analyticProbability": 0.01000000000000445,
+      "difference": 0.0006201171874955502,
+      "tolerance": 0.005496580968544292,
+      "pass": true,
+      "first64Early": [
+        [
+          20,
+          3,
+          -1
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "decisionSha256": "a79ceb033b6adcad5fc91494e0c3289c380cecf93c096e67b3db7cf89493dcd0"
+    },
+    {
+      "delay": 16,
+      "sigma": 0,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 0,
+      "wrong": 0,
+      "erased": 16384,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    },
+    {
+      "delay": 16,
+      "sigma": 0,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 0,
+      "wrong": 0,
+      "erased": 16384,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    },
+    {
+      "delay": 16,
+      "sigma": 0,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "f65097ec172166666145e03b997c26d6399999bc0c7e8164d9d38eca5d3287c2"
+    },
+    {
+      "delay": 16,
+      "sigma": 0,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "f65097ec172166666145e03b997c26d6399999bc0c7e8164d9d38eca5d3287c2"
+    },
+    {
+      "delay": 16,
+      "sigma": 0,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "f65097ec172166666145e03b997c26d6399999bc0c7e8164d9d38eca5d3287c2"
+    },
+    {
+      "delay": 16,
+      "sigma": 0,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "f65097ec172166666145e03b997c26d6399999bc0c7e8164d9d38eca5d3287c2"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.25,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 4354,
+      "earlyDecisions": 8708,
+      "earlyCorrect": 4354,
+      "correct": 5169,
+      "wrong": 5169,
+      "erased": 6046,
+      "rate": 0.531494140625,
+      "wilson95": [
+        0.5206760283224912,
+        0.5422827297980262
+      ],
+      "analyticProbability": 0.5253068086936867,
+      "difference": 0.006187331931313267,
+      "tolerance": 0.027585956607194616,
+      "pass": true,
+      "first64Early": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          11,
+          -1
+        ],
+        [
+          4,
+          0,
+          -1
+        ],
+        [
+          5,
+          11,
+          1
+        ],
+        [
+          6,
+          4,
+          -1
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          8,
+          13,
+          1
+        ],
+        [
+          14,
+          5,
+          -1
+        ],
+        [
+          15,
+          1,
+          -1
+        ],
+        [
+          16,
+          10,
+          -1
+        ],
+        [
+          17,
+          10,
+          -1
+        ],
+        [
+          18,
+          8,
+          -1
+        ],
+        [
+          19,
+          11,
+          1
+        ],
+        [
+          23,
+          11,
+          -1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          27,
+          0,
+          1
+        ],
+        [
+          30,
+          14,
+          -1
+        ],
+        [
+          31,
+          10,
+          -1
+        ],
+        [
+          32,
+          1,
+          -1
+        ],
+        [
+          33,
+          6,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          37,
+          6,
+          1
+        ],
+        [
+          40,
+          6,
+          1
+        ],
+        [
+          41,
+          10,
+          -1
+        ],
+        [
+          45,
+          2,
+          -1
+        ],
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          48,
+          1,
+          -1
+        ],
+        [
+          49,
+          4,
+          -1
+        ],
+        [
+          50,
+          5,
+          -1
+        ],
+        [
+          51,
+          14,
+          1
+        ],
+        [
+          52,
+          1,
+          1
+        ],
+        [
+          53,
+          4,
+          1
+        ],
+        [
+          54,
+          10,
+          1
+        ],
+        [
+          59,
+          4,
+          -1
+        ],
+        [
+          60,
+          4,
+          -1
+        ],
+        [
+          61,
+          0,
+          1
+        ],
+        [
+          63,
+          9,
+          1
+        ]
+      ],
+      "decisionSha256": "0b9145a8e62d2942feff4955a967d64ac4aa09bed9c72459d5a2e77c1de163ba"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.25,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 80,
+      "earlyDecisions": 160,
+      "earlyCorrect": 80,
+      "correct": 110,
+      "wrong": 110,
+      "erased": 16164,
+      "rate": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "analyticProbability": 0.009999999999994236,
+      "difference": -0.00023437499999423572,
+      "tolerance": 0.005496580968541513,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "59ad89acf48555839482932ddf08e128ef953b5e6da269dfb43b4a04d3651e03"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.25,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 4354,
+      "earlyDecisions": 8708,
+      "earlyCorrect": 4354,
+      "correct": 12001,
+      "wrong": 4383,
+      "erased": 0,
+      "rate": 0.531494140625,
+      "wilson95": [
+        0.5206760283224912,
+        0.5422827297980262
+      ],
+      "analyticProbability": 0.5253068086936867,
+      "difference": 0.006187331931313267,
+      "tolerance": 0.027585956607194616,
+      "pass": true,
+      "first64Early": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          11,
+          -1
+        ],
+        [
+          4,
+          0,
+          -1
+        ],
+        [
+          5,
+          11,
+          1
+        ],
+        [
+          6,
+          4,
+          -1
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          8,
+          13,
+          1
+        ],
+        [
+          14,
+          5,
+          -1
+        ],
+        [
+          15,
+          1,
+          -1
+        ],
+        [
+          16,
+          10,
+          -1
+        ],
+        [
+          17,
+          10,
+          -1
+        ],
+        [
+          18,
+          8,
+          -1
+        ],
+        [
+          19,
+          11,
+          1
+        ],
+        [
+          23,
+          11,
+          -1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          27,
+          0,
+          1
+        ],
+        [
+          30,
+          14,
+          -1
+        ],
+        [
+          31,
+          10,
+          -1
+        ],
+        [
+          32,
+          1,
+          -1
+        ],
+        [
+          33,
+          6,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          37,
+          6,
+          1
+        ],
+        [
+          40,
+          6,
+          1
+        ],
+        [
+          41,
+          10,
+          -1
+        ],
+        [
+          45,
+          2,
+          -1
+        ],
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          48,
+          1,
+          -1
+        ],
+        [
+          49,
+          4,
+          -1
+        ],
+        [
+          50,
+          5,
+          -1
+        ],
+        [
+          51,
+          14,
+          1
+        ],
+        [
+          52,
+          1,
+          1
+        ],
+        [
+          53,
+          4,
+          1
+        ],
+        [
+          54,
+          10,
+          1
+        ],
+        [
+          59,
+          4,
+          -1
+        ],
+        [
+          60,
+          4,
+          -1
+        ],
+        [
+          61,
+          0,
+          1
+        ],
+        [
+          63,
+          9,
+          1
+        ]
+      ],
+      "decisionSha256": "430d8dc88dc4c39e843d04b6b0eb44d1e9e833d6625b80980fd3b5cd9ba989de"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.25,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 80,
+      "earlyDecisions": 160,
+      "earlyCorrect": 80,
+      "correct": 15335,
+      "wrong": 81,
+      "erased": 968,
+      "rate": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "analyticProbability": 0.009999999999994236,
+      "difference": -0.00023437499999423572,
+      "tolerance": 0.005496580968541513,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "5c356fbcb09383f12ca249b541fef681acd10adffcd7106d137e9351b8f9920f"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.25,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 4354,
+      "earlyDecisions": 8708,
+      "earlyCorrect": 4354,
+      "correct": 11691,
+      "wrong": 4485,
+      "erased": 208,
+      "rate": 0.531494140625,
+      "wilson95": [
+        0.5206760283224912,
+        0.5422827297980262
+      ],
+      "analyticProbability": 0.5253068086936867,
+      "difference": 0.006187331931313267,
+      "tolerance": 0.027585956607194616,
+      "pass": true,
+      "first64Early": [
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          11,
+          -1
+        ],
+        [
+          4,
+          0,
+          -1
+        ],
+        [
+          5,
+          11,
+          1
+        ],
+        [
+          6,
+          4,
+          -1
+        ],
+        [
+          7,
+          9,
+          1
+        ],
+        [
+          8,
+          13,
+          1
+        ],
+        [
+          14,
+          5,
+          -1
+        ],
+        [
+          15,
+          1,
+          -1
+        ],
+        [
+          16,
+          10,
+          -1
+        ],
+        [
+          17,
+          10,
+          -1
+        ],
+        [
+          18,
+          8,
+          -1
+        ],
+        [
+          19,
+          11,
+          1
+        ],
+        [
+          23,
+          11,
+          -1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          27,
+          0,
+          1
+        ],
+        [
+          30,
+          14,
+          -1
+        ],
+        [
+          31,
+          10,
+          -1
+        ],
+        [
+          32,
+          1,
+          -1
+        ],
+        [
+          33,
+          6,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          37,
+          6,
+          1
+        ],
+        [
+          40,
+          6,
+          1
+        ],
+        [
+          41,
+          10,
+          -1
+        ],
+        [
+          45,
+          2,
+          -1
+        ],
+        [
+          47,
+          1,
+          1
+        ],
+        [
+          48,
+          1,
+          -1
+        ],
+        [
+          49,
+          4,
+          -1
+        ],
+        [
+          50,
+          5,
+          -1
+        ],
+        [
+          51,
+          14,
+          1
+        ],
+        [
+          52,
+          1,
+          1
+        ],
+        [
+          53,
+          4,
+          1
+        ],
+        [
+          54,
+          10,
+          1
+        ],
+        [
+          59,
+          4,
+          -1
+        ],
+        [
+          60,
+          4,
+          -1
+        ],
+        [
+          61,
+          0,
+          1
+        ],
+        [
+          63,
+          9,
+          1
+        ]
+      ],
+      "decisionSha256": "c9459c23692575dd7831f977bb9d4db67afbb86c5a48a45db5951acb2f431a37"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.25,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.85481155756691,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 80,
+      "earlyDecisions": 160,
+      "earlyCorrect": 80,
+      "correct": 6841,
+      "wrong": 349,
+      "erased": 9194,
+      "rate": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "analyticProbability": 0.009999999999994236,
+      "difference": -0.00023437499999423572,
+      "tolerance": 0.005496580968541513,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "b1a0f7038f29187469d8212f62b4e4e165508322db1cb942c9625d1eef603bf6"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.5,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 8177,
+      "earlyDecisions": 16354,
+      "earlyCorrect": 8177,
+      "correct": 8191,
+      "wrong": 8191,
+      "erased": 2,
+      "rate": 0.9981689453125,
+      "wilson95": [
+        0.9969808922330398,
+        0.9988900065647558
+      ],
+      "analyticProbability": 0.9977737625058652,
+      "difference": 0.0003951828066347529,
+      "tolerance": 0.00260361532228612,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          -1
+        ],
+        [
+          3,
+          0,
+          -1
+        ],
+        [
+          4,
+          0,
+          -1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          4,
+          -1
+        ],
+        [
+          7,
+          4,
+          -1
+        ],
+        [
+          8,
+          0,
+          -1
+        ],
+        [
+          9,
+          1,
+          -1
+        ],
+        [
+          10,
+          7,
+          1
+        ],
+        [
+          11,
+          2,
+          -1
+        ],
+        [
+          12,
+          3,
+          1
+        ],
+        [
+          13,
+          0,
+          -1
+        ],
+        [
+          14,
+          2,
+          1
+        ],
+        [
+          15,
+          1,
+          -1
+        ],
+        [
+          16,
+          0,
+          -1
+        ],
+        [
+          17,
+          0,
+          -1
+        ],
+        [
+          18,
+          0,
+          1
+        ],
+        [
+          19,
+          0,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          1,
+          1
+        ],
+        [
+          22,
+          15,
+          -1
+        ],
+        [
+          23,
+          0,
+          1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          25,
+          8,
+          1
+        ],
+        [
+          26,
+          3,
+          -1
+        ],
+        [
+          27,
+          0,
+          1
+        ],
+        [
+          28,
+          8,
+          -1
+        ],
+        [
+          29,
+          4,
+          -1
+        ],
+        [
+          30,
+          3,
+          1
+        ],
+        [
+          31,
+          8,
+          1
+        ],
+        [
+          32,
+          1,
+          -1
+        ],
+        [
+          33,
+          0,
+          -1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          36,
+          1,
+          -1
+        ],
+        [
+          37,
+          0,
+          -1
+        ],
+        [
+          38,
+          0,
+          -1
+        ],
+        [
+          39,
+          1,
+          -1
+        ],
+        [
+          40,
+          0,
+          1
+        ],
+        [
+          41,
+          3,
+          -1
+        ],
+        [
+          42,
+          6,
+          1
+        ],
+        [
+          43,
+          4,
+          -1
+        ],
+        [
+          44,
+          4,
+          1
+        ],
+        [
+          45,
+          1,
+          1
+        ],
+        [
+          46,
+          3,
+          -1
+        ],
+        [
+          47,
+          0,
+          -1
+        ],
+        [
+          48,
+          1,
+          -1
+        ],
+        [
+          49,
+          1,
+          -1
+        ],
+        [
+          50,
+          4,
+          -1
+        ],
+        [
+          51,
+          5,
+          -1
+        ],
+        [
+          52,
+          1,
+          1
+        ],
+        [
+          53,
+          3,
+          1
+        ],
+        [
+          54,
+          3,
+          1
+        ],
+        [
+          55,
+          4,
+          -1
+        ],
+        [
+          56,
+          1,
+          -1
+        ],
+        [
+          57,
+          8,
+          1
+        ],
+        [
+          58,
+          2,
+          1
+        ],
+        [
+          59,
+          0,
+          -1
+        ],
+        [
+          60,
+          1,
+          1
+        ],
+        [
+          61,
+          0,
+          1
+        ],
+        [
+          62,
+          3,
+          -1
+        ],
+        [
+          63,
+          0,
+          1
+        ]
+      ],
+      "decisionSha256": "c23bd7b35632736ddbc16daee9d3d9b6e7ee322166101a8c9cb0f113280376ea"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.5,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.70962311513382,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 80,
+      "earlyDecisions": 160,
+      "earlyCorrect": 80,
+      "correct": 110,
+      "wrong": 110,
+      "erased": 16164,
+      "rate": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "analyticProbability": 0.009999999999994236,
+      "difference": -0.00023437499999423572,
+      "tolerance": 0.005496580968541513,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "59ad89acf48555839482932ddf08e128ef953b5e6da269dfb43b4a04d3651e03"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.5,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 8177,
+      "earlyDecisions": 16354,
+      "earlyCorrect": 8177,
+      "correct": 8202,
+      "wrong": 8182,
+      "erased": 0,
+      "rate": 0.9981689453125,
+      "wilson95": [
+        0.9969808922330398,
+        0.9988900065647558
+      ],
+      "analyticProbability": 0.9977737625058652,
+      "difference": 0.0003951828066347529,
+      "tolerance": 0.00260361532228612,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          -1
+        ],
+        [
+          3,
+          0,
+          -1
+        ],
+        [
+          4,
+          0,
+          -1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          4,
+          -1
+        ],
+        [
+          7,
+          4,
+          -1
+        ],
+        [
+          8,
+          0,
+          -1
+        ],
+        [
+          9,
+          1,
+          -1
+        ],
+        [
+          10,
+          7,
+          1
+        ],
+        [
+          11,
+          2,
+          -1
+        ],
+        [
+          12,
+          3,
+          1
+        ],
+        [
+          13,
+          0,
+          -1
+        ],
+        [
+          14,
+          2,
+          1
+        ],
+        [
+          15,
+          1,
+          -1
+        ],
+        [
+          16,
+          0,
+          -1
+        ],
+        [
+          17,
+          0,
+          -1
+        ],
+        [
+          18,
+          0,
+          1
+        ],
+        [
+          19,
+          0,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          1,
+          1
+        ],
+        [
+          22,
+          15,
+          -1
+        ],
+        [
+          23,
+          0,
+          1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          25,
+          8,
+          1
+        ],
+        [
+          26,
+          3,
+          -1
+        ],
+        [
+          27,
+          0,
+          1
+        ],
+        [
+          28,
+          8,
+          -1
+        ],
+        [
+          29,
+          4,
+          -1
+        ],
+        [
+          30,
+          3,
+          1
+        ],
+        [
+          31,
+          8,
+          1
+        ],
+        [
+          32,
+          1,
+          -1
+        ],
+        [
+          33,
+          0,
+          -1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          36,
+          1,
+          -1
+        ],
+        [
+          37,
+          0,
+          -1
+        ],
+        [
+          38,
+          0,
+          -1
+        ],
+        [
+          39,
+          1,
+          -1
+        ],
+        [
+          40,
+          0,
+          1
+        ],
+        [
+          41,
+          3,
+          -1
+        ],
+        [
+          42,
+          6,
+          1
+        ],
+        [
+          43,
+          4,
+          -1
+        ],
+        [
+          44,
+          4,
+          1
+        ],
+        [
+          45,
+          1,
+          1
+        ],
+        [
+          46,
+          3,
+          -1
+        ],
+        [
+          47,
+          0,
+          -1
+        ],
+        [
+          48,
+          1,
+          -1
+        ],
+        [
+          49,
+          1,
+          -1
+        ],
+        [
+          50,
+          4,
+          -1
+        ],
+        [
+          51,
+          5,
+          -1
+        ],
+        [
+          52,
+          1,
+          1
+        ],
+        [
+          53,
+          3,
+          1
+        ],
+        [
+          54,
+          3,
+          1
+        ],
+        [
+          55,
+          4,
+          -1
+        ],
+        [
+          56,
+          1,
+          -1
+        ],
+        [
+          57,
+          8,
+          1
+        ],
+        [
+          58,
+          2,
+          1
+        ],
+        [
+          59,
+          0,
+          -1
+        ],
+        [
+          60,
+          1,
+          1
+        ],
+        [
+          61,
+          0,
+          1
+        ],
+        [
+          62,
+          3,
+          -1
+        ],
+        [
+          63,
+          0,
+          1
+        ]
+      ],
+      "decisionSha256": "562c0aa65397d647dd826ddb8fef5d4efd0b8f89fe9c385d01f40c7896cee22a"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.5,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.70962311513382,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 80,
+      "earlyDecisions": 160,
+      "earlyCorrect": 80,
+      "correct": 2821,
+      "wrong": 85,
+      "erased": 13478,
+      "rate": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "analyticProbability": 0.009999999999994236,
+      "difference": -0.00023437499999423572,
+      "tolerance": 0.005496580968541513,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "cf70b9ba116203bbd6a238d8faab40cf640dc1c5089a88ec3e444d35ee142faa"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.5,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 8177,
+      "earlyDecisions": 16354,
+      "earlyCorrect": 8177,
+      "correct": 8201,
+      "wrong": 8182,
+      "erased": 1,
+      "rate": 0.9981689453125,
+      "wilson95": [
+        0.9969808922330398,
+        0.9988900065647558
+      ],
+      "analyticProbability": 0.9977737625058652,
+      "difference": 0.0003951828066347529,
+      "tolerance": 0.00260361532228612,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          -1
+        ],
+        [
+          3,
+          0,
+          -1
+        ],
+        [
+          4,
+          0,
+          -1
+        ],
+        [
+          5,
+          1,
+          1
+        ],
+        [
+          6,
+          4,
+          -1
+        ],
+        [
+          7,
+          4,
+          -1
+        ],
+        [
+          8,
+          0,
+          -1
+        ],
+        [
+          9,
+          1,
+          -1
+        ],
+        [
+          10,
+          7,
+          1
+        ],
+        [
+          11,
+          2,
+          -1
+        ],
+        [
+          12,
+          3,
+          1
+        ],
+        [
+          13,
+          0,
+          -1
+        ],
+        [
+          14,
+          2,
+          1
+        ],
+        [
+          15,
+          1,
+          -1
+        ],
+        [
+          16,
+          0,
+          -1
+        ],
+        [
+          17,
+          0,
+          -1
+        ],
+        [
+          18,
+          0,
+          1
+        ],
+        [
+          19,
+          0,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          1,
+          1
+        ],
+        [
+          22,
+          15,
+          -1
+        ],
+        [
+          23,
+          0,
+          1
+        ],
+        [
+          24,
+          1,
+          1
+        ],
+        [
+          25,
+          8,
+          1
+        ],
+        [
+          26,
+          3,
+          -1
+        ],
+        [
+          27,
+          0,
+          1
+        ],
+        [
+          28,
+          8,
+          -1
+        ],
+        [
+          29,
+          4,
+          -1
+        ],
+        [
+          30,
+          3,
+          1
+        ],
+        [
+          31,
+          8,
+          1
+        ],
+        [
+          32,
+          1,
+          -1
+        ],
+        [
+          33,
+          0,
+          -1
+        ],
+        [
+          34,
+          0,
+          1
+        ],
+        [
+          35,
+          0,
+          -1
+        ],
+        [
+          36,
+          1,
+          -1
+        ],
+        [
+          37,
+          0,
+          -1
+        ],
+        [
+          38,
+          0,
+          -1
+        ],
+        [
+          39,
+          1,
+          -1
+        ],
+        [
+          40,
+          0,
+          1
+        ],
+        [
+          41,
+          3,
+          -1
+        ],
+        [
+          42,
+          6,
+          1
+        ],
+        [
+          43,
+          4,
+          -1
+        ],
+        [
+          44,
+          4,
+          1
+        ],
+        [
+          45,
+          1,
+          1
+        ],
+        [
+          46,
+          3,
+          -1
+        ],
+        [
+          47,
+          0,
+          -1
+        ],
+        [
+          48,
+          1,
+          -1
+        ],
+        [
+          49,
+          1,
+          -1
+        ],
+        [
+          50,
+          4,
+          -1
+        ],
+        [
+          51,
+          5,
+          -1
+        ],
+        [
+          52,
+          1,
+          1
+        ],
+        [
+          53,
+          3,
+          1
+        ],
+        [
+          54,
+          3,
+          1
+        ],
+        [
+          55,
+          4,
+          -1
+        ],
+        [
+          56,
+          1,
+          -1
+        ],
+        [
+          57,
+          8,
+          1
+        ],
+        [
+          58,
+          2,
+          1
+        ],
+        [
+          59,
+          0,
+          -1
+        ],
+        [
+          60,
+          1,
+          1
+        ],
+        [
+          61,
+          0,
+          1
+        ],
+        [
+          62,
+          3,
+          -1
+        ],
+        [
+          63,
+          0,
+          1
+        ]
+      ],
+      "decisionSha256": "23f38b54322c6c6f77e00bb30117f75244b9ae1a0d64127fdf93c5a271154dca"
+    },
+    {
+      "delay": 16,
+      "sigma": 0.5,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.70962311513382,
+      "k": 3.41924623026764,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 80,
+      "earlyDecisions": 160,
+      "earlyCorrect": 80,
+      "correct": 765,
+      "wrong": 142,
+      "erased": 15477,
+      "rate": 0.009765625,
+      "wilson95": [
+        0.007854064178161677,
+        0.012136739651304955
+      ],
+      "analyticProbability": 0.009999999999994236,
+      "difference": -0.00023437499999423572,
+      "tolerance": 0.005496580968541513,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "8d29a69eed927af401841860f327c4cb95dbf64fb570cc736fc5fd0eeab0f85a"
+    },
+    {
+      "delay": 32,
+      "sigma": 0,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 0,
+      "wrong": 0,
+      "erased": 16384,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    },
+    {
+      "delay": 32,
+      "sigma": 0,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 0,
+      "wrong": 0,
+      "erased": 16384,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4fe7b59af6de3b665b67788cc2f99892ab827efae3a467342b3bb4e3bc8e5bfe"
+    },
+    {
+      "delay": 32,
+      "sigma": 0,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "8a9c81d56bda81ae3000bdd7b4e773b14bb935b73111f25160a6a5706ef9865b"
+    },
+    {
+      "delay": 32,
+      "sigma": 0,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "8a9c81d56bda81ae3000bdd7b4e773b14bb935b73111f25160a6a5706ef9865b"
+    },
+    {
+      "delay": 32,
+      "sigma": 0,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "8a9c81d56bda81ae3000bdd7b4e773b14bb935b73111f25160a6a5706ef9865b"
+    },
+    {
+      "delay": 32,
+      "sigma": 0,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 0,
+      "earlyDecisions": 0,
+      "earlyCorrect": 0,
+      "correct": 16384,
+      "wrong": 0,
+      "erased": 0,
+      "rate": 0,
+      "wilson95": [
+        0,
+        0.00046870828822094806
+      ],
+      "analyticProbability": 0,
+      "difference": 0,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "8a9c81d56bda81ae3000bdd7b4e773b14bb935b73111f25160a6a5706ef9865b"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.25,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 6341,
+      "earlyDecisions": 12682,
+      "earlyCorrect": 6341,
+      "correct": 6757,
+      "wrong": 6757,
+      "erased": 2870,
+      "rate": 0.7740478515625,
+      "wilson95": [
+        0.7648644300771581,
+        0.7829743760490488
+      ],
+      "analyticProbability": 0.774666374127428,
+      "difference": -0.0006185225649280035,
+      "tolerance": 0.023080509284345154,
+      "pass": true,
+      "first64Early": [
+        [
+          1,
+          9,
+          -1
+        ],
+        [
+          2,
+          25,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          6,
+          6,
+          -1
+        ],
+        [
+          7,
+          18,
+          -1
+        ],
+        [
+          9,
+          17,
+          1
+        ],
+        [
+          13,
+          6,
+          1
+        ],
+        [
+          15,
+          13,
+          1
+        ],
+        [
+          16,
+          17,
+          1
+        ],
+        [
+          19,
+          26,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          22,
+          13,
+          1
+        ],
+        [
+          23,
+          2,
+          1
+        ],
+        [
+          27,
+          18,
+          1
+        ],
+        [
+          28,
+          13,
+          1
+        ],
+        [
+          29,
+          25,
+          -1
+        ],
+        [
+          30,
+          1,
+          1
+        ],
+        [
+          31,
+          4,
+          -1
+        ],
+        [
+          32,
+          26,
+          1
+        ],
+        [
+          33,
+          21,
+          -1
+        ],
+        [
+          34,
+          2,
+          -1
+        ],
+        [
+          35,
+          3,
+          1
+        ],
+        [
+          37,
+          22,
+          -1
+        ],
+        [
+          40,
+          29,
+          -1
+        ],
+        [
+          41,
+          23,
+          1
+        ],
+        [
+          42,
+          13,
+          -1
+        ],
+        [
+          43,
+          6,
+          1
+        ],
+        [
+          45,
+          8,
+          1
+        ],
+        [
+          46,
+          28,
+          -1
+        ],
+        [
+          47,
+          4,
+          1
+        ],
+        [
+          48,
+          0,
+          -1
+        ],
+        [
+          49,
+          7,
+          -1
+        ],
+        [
+          50,
+          19,
+          -1
+        ],
+        [
+          51,
+          17,
+          -1
+        ],
+        [
+          52,
+          24,
+          -1
+        ],
+        [
+          53,
+          23,
+          1
+        ],
+        [
+          54,
+          3,
+          -1
+        ],
+        [
+          55,
+          29,
+          1
+        ],
+        [
+          57,
+          11,
+          -1
+        ],
+        [
+          58,
+          28,
+          -1
+        ],
+        [
+          59,
+          20,
+          -1
+        ],
+        [
+          61,
+          1,
+          1
+        ],
+        [
+          62,
+          5,
+          -1
+        ],
+        [
+          63,
+          15,
+          1
+        ]
+      ],
+      "decisionSha256": "c4ceaccf561056a2b48c9822308fd6ceb8d23ce0a8d6380328d8754963e55cce"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.25,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 82,
+      "earlyDecisions": 164,
+      "earlyCorrect": 82,
+      "correct": 91,
+      "wrong": 91,
+      "erased": 16202,
+      "rate": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "analyticProbability": 0.00999999999999901,
+      "difference": 9.765625000990319E-06,
+      "tolerance": 0.005496580968542812,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "154fd00e490fa1233c9ce789f9c4414a9128482fc147b0efb89356855f42c816"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.25,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 6341,
+      "earlyDecisions": 12682,
+      "earlyCorrect": 6341,
+      "correct": 10034,
+      "wrong": 6350,
+      "erased": 0,
+      "rate": 0.7740478515625,
+      "wilson95": [
+        0.7648644300771581,
+        0.7829743760490488
+      ],
+      "analyticProbability": 0.774666374127428,
+      "difference": -0.0006185225649280035,
+      "tolerance": 0.023080509284345154,
+      "pass": true,
+      "first64Early": [
+        [
+          1,
+          9,
+          -1
+        ],
+        [
+          2,
+          25,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          6,
+          6,
+          -1
+        ],
+        [
+          7,
+          18,
+          -1
+        ],
+        [
+          9,
+          17,
+          1
+        ],
+        [
+          13,
+          6,
+          1
+        ],
+        [
+          15,
+          13,
+          1
+        ],
+        [
+          16,
+          17,
+          1
+        ],
+        [
+          19,
+          26,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          22,
+          13,
+          1
+        ],
+        [
+          23,
+          2,
+          1
+        ],
+        [
+          27,
+          18,
+          1
+        ],
+        [
+          28,
+          13,
+          1
+        ],
+        [
+          29,
+          25,
+          -1
+        ],
+        [
+          30,
+          1,
+          1
+        ],
+        [
+          31,
+          4,
+          -1
+        ],
+        [
+          32,
+          26,
+          1
+        ],
+        [
+          33,
+          21,
+          -1
+        ],
+        [
+          34,
+          2,
+          -1
+        ],
+        [
+          35,
+          3,
+          1
+        ],
+        [
+          37,
+          22,
+          -1
+        ],
+        [
+          40,
+          29,
+          -1
+        ],
+        [
+          41,
+          23,
+          1
+        ],
+        [
+          42,
+          13,
+          -1
+        ],
+        [
+          43,
+          6,
+          1
+        ],
+        [
+          45,
+          8,
+          1
+        ],
+        [
+          46,
+          28,
+          -1
+        ],
+        [
+          47,
+          4,
+          1
+        ],
+        [
+          48,
+          0,
+          -1
+        ],
+        [
+          49,
+          7,
+          -1
+        ],
+        [
+          50,
+          19,
+          -1
+        ],
+        [
+          51,
+          17,
+          -1
+        ],
+        [
+          52,
+          24,
+          -1
+        ],
+        [
+          53,
+          23,
+          1
+        ],
+        [
+          54,
+          3,
+          -1
+        ],
+        [
+          55,
+          29,
+          1
+        ],
+        [
+          57,
+          11,
+          -1
+        ],
+        [
+          58,
+          28,
+          -1
+        ],
+        [
+          59,
+          20,
+          -1
+        ],
+        [
+          61,
+          1,
+          1
+        ],
+        [
+          62,
+          5,
+          -1
+        ],
+        [
+          63,
+          15,
+          1
+        ]
+      ],
+      "decisionSha256": "57dd4deb01dad1189d0e51f73d950d09dbf17fe23f314e28187b5523531f3d63"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.25,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 82,
+      "earlyDecisions": 164,
+      "earlyCorrect": 82,
+      "correct": 14762,
+      "wrong": 82,
+      "erased": 1540,
+      "rate": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "analyticProbability": 0.00999999999999901,
+      "difference": 9.765625000990319E-06,
+      "tolerance": 0.005496580968542812,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "8402997915aa1fb84984bb4140ba065fa3a1e1dbed3715903253ce0615135246"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.25,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 6341,
+      "earlyDecisions": 12682,
+      "earlyCorrect": 6341,
+      "correct": 9889,
+      "wrong": 6392,
+      "erased": 103,
+      "rate": 0.7740478515625,
+      "wilson95": [
+        0.7648644300771581,
+        0.7829743760490488
+      ],
+      "analyticProbability": 0.774666374127428,
+      "difference": -0.0006185225649280035,
+      "tolerance": 0.023080509284345154,
+      "pass": true,
+      "first64Early": [
+        [
+          1,
+          9,
+          -1
+        ],
+        [
+          2,
+          25,
+          1
+        ],
+        [
+          3,
+          3,
+          1
+        ],
+        [
+          4,
+          9,
+          1
+        ],
+        [
+          6,
+          6,
+          -1
+        ],
+        [
+          7,
+          18,
+          -1
+        ],
+        [
+          9,
+          17,
+          1
+        ],
+        [
+          13,
+          6,
+          1
+        ],
+        [
+          15,
+          13,
+          1
+        ],
+        [
+          16,
+          17,
+          1
+        ],
+        [
+          19,
+          26,
+          -1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          22,
+          13,
+          1
+        ],
+        [
+          23,
+          2,
+          1
+        ],
+        [
+          27,
+          18,
+          1
+        ],
+        [
+          28,
+          13,
+          1
+        ],
+        [
+          29,
+          25,
+          -1
+        ],
+        [
+          30,
+          1,
+          1
+        ],
+        [
+          31,
+          4,
+          -1
+        ],
+        [
+          32,
+          26,
+          1
+        ],
+        [
+          33,
+          21,
+          -1
+        ],
+        [
+          34,
+          2,
+          -1
+        ],
+        [
+          35,
+          3,
+          1
+        ],
+        [
+          37,
+          22,
+          -1
+        ],
+        [
+          40,
+          29,
+          -1
+        ],
+        [
+          41,
+          23,
+          1
+        ],
+        [
+          42,
+          13,
+          -1
+        ],
+        [
+          43,
+          6,
+          1
+        ],
+        [
+          45,
+          8,
+          1
+        ],
+        [
+          46,
+          28,
+          -1
+        ],
+        [
+          47,
+          4,
+          1
+        ],
+        [
+          48,
+          0,
+          -1
+        ],
+        [
+          49,
+          7,
+          -1
+        ],
+        [
+          50,
+          19,
+          -1
+        ],
+        [
+          51,
+          17,
+          -1
+        ],
+        [
+          52,
+          24,
+          -1
+        ],
+        [
+          53,
+          23,
+          1
+        ],
+        [
+          54,
+          3,
+          -1
+        ],
+        [
+          55,
+          29,
+          1
+        ],
+        [
+          57,
+          11,
+          -1
+        ],
+        [
+          58,
+          28,
+          -1
+        ],
+        [
+          59,
+          20,
+          -1
+        ],
+        [
+          61,
+          1,
+          1
+        ],
+        [
+          62,
+          5,
+          -1
+        ],
+        [
+          63,
+          15,
+          1
+        ]
+      ],
+      "decisionSha256": "36e955c10ca06526f088822bf09e3edffb3b67640419572d968f24e1dd4d2d3a"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.25,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 0.9008619822608173,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 82,
+      "earlyDecisions": 164,
+      "earlyCorrect": 82,
+      "correct": 5373,
+      "wrong": 269,
+      "erased": 10742,
+      "rate": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "analyticProbability": 0.00999999999999901,
+      "difference": 9.765625000990319E-06,
+      "tolerance": 0.005496580968542812,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "4c8f55b8a9a518bc755931e7c8284a2109cb582a203283e25c1e317b9df1f740"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.5,
+      "arm": "Sham",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 8192,
+      "earlyDecisions": 16384,
+      "earlyCorrect": 8192,
+      "correct": 8192,
+      "wrong": 8192,
+      "erased": 0,
+      "rate": 1,
+      "wilson95": [
+        0.9995312917117791,
+        1
+      ],
+      "analyticProbability": 0.9999950438666197,
+      "difference": 4.956133380251693E-06,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          -1
+        ],
+        [
+          5,
+          4,
+          -1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          11,
+          2,
+          -1
+        ],
+        [
+          12,
+          1,
+          -1
+        ],
+        [
+          13,
+          0,
+          -1
+        ],
+        [
+          14,
+          0,
+          -1
+        ],
+        [
+          15,
+          0,
+          -1
+        ],
+        [
+          16,
+          1,
+          -1
+        ],
+        [
+          17,
+          0,
+          -1
+        ],
+        [
+          18,
+          4,
+          -1
+        ],
+        [
+          19,
+          2,
+          1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          0,
+          -1
+        ],
+        [
+          22,
+          1,
+          -1
+        ],
+        [
+          23,
+          0,
+          1
+        ],
+        [
+          24,
+          9,
+          1
+        ],
+        [
+          25,
+          4,
+          1
+        ],
+        [
+          26,
+          0,
+          -1
+        ],
+        [
+          27,
+          2,
+          -1
+        ],
+        [
+          28,
+          0,
+          1
+        ],
+        [
+          29,
+          2,
+          -1
+        ],
+        [
+          30,
+          1,
+          1
+        ],
+        [
+          31,
+          0,
+          1
+        ],
+        [
+          32,
+          0,
+          -1
+        ],
+        [
+          33,
+          0,
+          1
+        ],
+        [
+          34,
+          2,
+          -1
+        ],
+        [
+          35,
+          2,
+          -1
+        ],
+        [
+          36,
+          1,
+          1
+        ],
+        [
+          37,
+          3,
+          -1
+        ],
+        [
+          38,
+          0,
+          -1
+        ],
+        [
+          39,
+          4,
+          -1
+        ],
+        [
+          40,
+          0,
+          -1
+        ],
+        [
+          41,
+          0,
+          -1
+        ],
+        [
+          42,
+          1,
+          1
+        ],
+        [
+          43,
+          4,
+          -1
+        ],
+        [
+          44,
+          1,
+          -1
+        ],
+        [
+          45,
+          1,
+          1
+        ],
+        [
+          46,
+          4,
+          1
+        ],
+        [
+          47,
+          4,
+          1
+        ],
+        [
+          48,
+          0,
+          -1
+        ],
+        [
+          49,
+          1,
+          1
+        ],
+        [
+          50,
+          0,
+          1
+        ],
+        [
+          51,
+          0,
+          1
+        ],
+        [
+          52,
+          3,
+          -1
+        ],
+        [
+          53,
+          1,
+          -1
+        ],
+        [
+          54,
+          3,
+          -1
+        ],
+        [
+          55,
+          1,
+          -1
+        ],
+        [
+          56,
+          1,
+          -1
+        ],
+        [
+          57,
+          0,
+          -1
+        ],
+        [
+          58,
+          4,
+          1
+        ],
+        [
+          59,
+          3,
+          -1
+        ],
+        [
+          60,
+          6,
+          -1
+        ],
+        [
+          61,
+          1,
+          1
+        ],
+        [
+          62,
+          4,
+          -1
+        ],
+        [
+          63,
+          3,
+          1
+        ]
+      ],
+      "decisionSha256": "cae42b499bb5b2845945ee17e5dcc8a051f86f80e2db20567316fc1064da87cd"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.5,
+      "arm": "Sham",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.8017239645216345,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 82,
+      "earlyDecisions": 164,
+      "earlyCorrect": 82,
+      "correct": 91,
+      "wrong": 91,
+      "erased": 16202,
+      "rate": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "analyticProbability": 0.00999999999999901,
+      "difference": 9.765625000990319E-06,
+      "tolerance": 0.005496580968542812,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "154fd00e490fa1233c9ce789f9c4414a9128482fc147b0efb89356855f42c816"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.5,
+      "arm": "Ordinary",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 8192,
+      "earlyDecisions": 16384,
+      "earlyCorrect": 8192,
+      "correct": 8192,
+      "wrong": 8192,
+      "erased": 0,
+      "rate": 1,
+      "wilson95": [
+        0.9995312917117791,
+        1
+      ],
+      "analyticProbability": 0.9999950438666197,
+      "difference": 4.956133380251693E-06,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          -1
+        ],
+        [
+          5,
+          4,
+          -1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          11,
+          2,
+          -1
+        ],
+        [
+          12,
+          1,
+          -1
+        ],
+        [
+          13,
+          0,
+          -1
+        ],
+        [
+          14,
+          0,
+          -1
+        ],
+        [
+          15,
+          0,
+          -1
+        ],
+        [
+          16,
+          1,
+          -1
+        ],
+        [
+          17,
+          0,
+          -1
+        ],
+        [
+          18,
+          4,
+          -1
+        ],
+        [
+          19,
+          2,
+          1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          0,
+          -1
+        ],
+        [
+          22,
+          1,
+          -1
+        ],
+        [
+          23,
+          0,
+          1
+        ],
+        [
+          24,
+          9,
+          1
+        ],
+        [
+          25,
+          4,
+          1
+        ],
+        [
+          26,
+          0,
+          -1
+        ],
+        [
+          27,
+          2,
+          -1
+        ],
+        [
+          28,
+          0,
+          1
+        ],
+        [
+          29,
+          2,
+          -1
+        ],
+        [
+          30,
+          1,
+          1
+        ],
+        [
+          31,
+          0,
+          1
+        ],
+        [
+          32,
+          0,
+          -1
+        ],
+        [
+          33,
+          0,
+          1
+        ],
+        [
+          34,
+          2,
+          -1
+        ],
+        [
+          35,
+          2,
+          -1
+        ],
+        [
+          36,
+          1,
+          1
+        ],
+        [
+          37,
+          3,
+          -1
+        ],
+        [
+          38,
+          0,
+          -1
+        ],
+        [
+          39,
+          4,
+          -1
+        ],
+        [
+          40,
+          0,
+          -1
+        ],
+        [
+          41,
+          0,
+          -1
+        ],
+        [
+          42,
+          1,
+          1
+        ],
+        [
+          43,
+          4,
+          -1
+        ],
+        [
+          44,
+          1,
+          -1
+        ],
+        [
+          45,
+          1,
+          1
+        ],
+        [
+          46,
+          4,
+          1
+        ],
+        [
+          47,
+          4,
+          1
+        ],
+        [
+          48,
+          0,
+          -1
+        ],
+        [
+          49,
+          1,
+          1
+        ],
+        [
+          50,
+          0,
+          1
+        ],
+        [
+          51,
+          0,
+          1
+        ],
+        [
+          52,
+          3,
+          -1
+        ],
+        [
+          53,
+          1,
+          -1
+        ],
+        [
+          54,
+          3,
+          -1
+        ],
+        [
+          55,
+          1,
+          -1
+        ],
+        [
+          56,
+          1,
+          -1
+        ],
+        [
+          57,
+          0,
+          -1
+        ],
+        [
+          58,
+          4,
+          1
+        ],
+        [
+          59,
+          3,
+          -1
+        ],
+        [
+          60,
+          6,
+          -1
+        ],
+        [
+          61,
+          1,
+          1
+        ],
+        [
+          62,
+          4,
+          -1
+        ],
+        [
+          63,
+          3,
+          1
+        ]
+      ],
+      "decisionSha256": "cae42b499bb5b2845945ee17e5dcc8a051f86f80e2db20567316fc1064da87cd"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.5,
+      "arm": "Ordinary",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.8017239645216345,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 82,
+      "earlyDecisions": 164,
+      "earlyCorrect": 82,
+      "correct": 1937,
+      "wrong": 85,
+      "erased": 14362,
+      "rate": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "analyticProbability": 0.00999999999999901,
+      "difference": 9.765625000990319E-06,
+      "tolerance": 0.005496580968542812,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "3d8ca4c061a74f44190a9c95c663f1cb585dce52f07296a2ab1ff85208ede263"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.5,
+      "arm": "Reshaped",
+      "thresholdRule": "fixed",
+      "threshold": 0.5,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 8192,
+      "earlyDecisions": 16384,
+      "earlyCorrect": 8192,
+      "correct": 8192,
+      "wrong": 8192,
+      "erased": 0,
+      "rate": 1,
+      "wilson95": [
+        0.9995312917117791,
+        1
+      ],
+      "analyticProbability": 0.9999950438666197,
+      "difference": 4.956133380251693E-06,
+      "tolerance": 0.002,
+      "pass": true,
+      "first64Early": [
+        [
+          0,
+          3,
+          -1
+        ],
+        [
+          1,
+          0,
+          -1
+        ],
+        [
+          2,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          4,
+          4,
+          -1
+        ],
+        [
+          5,
+          4,
+          -1
+        ],
+        [
+          6,
+          1,
+          1
+        ],
+        [
+          7,
+          2,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          9,
+          0,
+          1
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          11,
+          2,
+          -1
+        ],
+        [
+          12,
+          1,
+          -1
+        ],
+        [
+          13,
+          0,
+          -1
+        ],
+        [
+          14,
+          0,
+          -1
+        ],
+        [
+          15,
+          0,
+          -1
+        ],
+        [
+          16,
+          1,
+          -1
+        ],
+        [
+          17,
+          0,
+          -1
+        ],
+        [
+          18,
+          4,
+          -1
+        ],
+        [
+          19,
+          2,
+          1
+        ],
+        [
+          20,
+          0,
+          1
+        ],
+        [
+          21,
+          0,
+          -1
+        ],
+        [
+          22,
+          1,
+          -1
+        ],
+        [
+          23,
+          0,
+          1
+        ],
+        [
+          24,
+          9,
+          1
+        ],
+        [
+          25,
+          4,
+          1
+        ],
+        [
+          26,
+          0,
+          -1
+        ],
+        [
+          27,
+          2,
+          -1
+        ],
+        [
+          28,
+          0,
+          1
+        ],
+        [
+          29,
+          2,
+          -1
+        ],
+        [
+          30,
+          1,
+          1
+        ],
+        [
+          31,
+          0,
+          1
+        ],
+        [
+          32,
+          0,
+          -1
+        ],
+        [
+          33,
+          0,
+          1
+        ],
+        [
+          34,
+          2,
+          -1
+        ],
+        [
+          35,
+          2,
+          -1
+        ],
+        [
+          36,
+          1,
+          1
+        ],
+        [
+          37,
+          3,
+          -1
+        ],
+        [
+          38,
+          0,
+          -1
+        ],
+        [
+          39,
+          4,
+          -1
+        ],
+        [
+          40,
+          0,
+          -1
+        ],
+        [
+          41,
+          0,
+          -1
+        ],
+        [
+          42,
+          1,
+          1
+        ],
+        [
+          43,
+          4,
+          -1
+        ],
+        [
+          44,
+          1,
+          -1
+        ],
+        [
+          45,
+          1,
+          1
+        ],
+        [
+          46,
+          4,
+          1
+        ],
+        [
+          47,
+          4,
+          1
+        ],
+        [
+          48,
+          0,
+          -1
+        ],
+        [
+          49,
+          1,
+          1
+        ],
+        [
+          50,
+          0,
+          1
+        ],
+        [
+          51,
+          0,
+          1
+        ],
+        [
+          52,
+          3,
+          -1
+        ],
+        [
+          53,
+          1,
+          -1
+        ],
+        [
+          54,
+          3,
+          -1
+        ],
+        [
+          55,
+          1,
+          -1
+        ],
+        [
+          56,
+          1,
+          -1
+        ],
+        [
+          57,
+          0,
+          -1
+        ],
+        [
+          58,
+          4,
+          1
+        ],
+        [
+          59,
+          3,
+          -1
+        ],
+        [
+          60,
+          6,
+          -1
+        ],
+        [
+          61,
+          1,
+          1
+        ],
+        [
+          62,
+          4,
+          -1
+        ],
+        [
+          63,
+          3,
+          1
+        ]
+      ],
+      "decisionSha256": "cae42b499bb5b2845945ee17e5dcc8a051f86f80e2db20567316fc1064da87cd"
+    },
+    {
+      "delay": 32,
+      "sigma": 0.5,
+      "arm": "Reshaped",
+      "thresholdRule": "multiple-look",
+      "threshold": 1.8017239645216345,
+      "k": 3.603447929043269,
+      "histories": 8192,
+      "signedTrials": 16384,
+      "earlyHistories": 82,
+      "earlyDecisions": 164,
+      "earlyCorrect": 82,
+      "correct": 492,
+      "wrong": 113,
+      "erased": 15779,
+      "rate": 0.010009765625,
+      "wilson95": [
+        0.008072069682242014,
+        0.012406786535755762
+      ],
+      "analyticProbability": 0.00999999999999901,
+      "difference": 9.765625000990319E-06,
+      "tolerance": 0.005496580968542812,
+      "pass": true,
+      "first64Early": [],
+      "decisionSha256": "0e43a0ce80d9a10deab8da15babb4166730c89342d8e503d54fbd7009455cebf"
+    }
+  ]
+}

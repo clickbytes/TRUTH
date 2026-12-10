@@ -98,3 +98,4 @@ try
 }
 finally { Directory.Delete(portable, true); }
 Console.WriteLine("All P-0003 independent checks passed.");
+NoiseReferenceChecks.Run(cli, root);
