@@ -1,0 +1,1285 @@
+{
+  "date": "2026-12-10",
+  "truth_commit": "718cc2584cb25000dca1b2b46f47f61ae31c7d28",
+  "host": "https://github.com/clickbytes",
+  "repositories": [
+    {
+      "name": "ASAP",
+      "scope": "research",
+      "commit": "6d6c13436f10b9c886d2e9b2012d045adb5c9be1",
+      "tree": "a5f5c26e134ec79be73d993456f7d570798b40d9",
+      "branch_at_download": "main",
+      "files": 227,
+      "git_blob_bytes": 100722145,
+      "searchable": 194,
+      "root_license_files": [],
+      "git_dependencies": [
+        {
+          "path": "related/BABE",
+          "url": "https://github.com/clickbytes/BABE.git",
+          "repo": "BABE",
+          "commit": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/FORMULA-OF-LIFE",
+          "url": "https://github.com/clickbytes/FORMULA-OF-LIFE.git",
+          "repo": "FORMULA-OF-LIFE",
+          "commit": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/GERG",
+          "url": "https://github.com/clickbytes/GERG.git",
+          "repo": "GERG",
+          "commit": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/MATTER",
+          "url": "https://github.com/clickbytes/MATTER.git",
+          "repo": "MATTER",
+          "commit": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/NICEIL",
+          "url": "https://github.com/clickbytes/NICEIL.git",
+          "repo": "NICEIL",
+          "commit": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/NOVA",
+          "url": "https://github.com/clickbytes/NOVA.git",
+          "repo": "NOVA",
+          "commit": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/SEED",
+          "url": "https://github.com/clickbytes/SEED.git",
+          "repo": "SEED",
+          "commit": "69425004d1baec92c87928e0598b3451e6bcff36",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/SPECIAL-THEORY-OF-OBJECTIVITY",
+          "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+          "repo": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "commit": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/dessert",
+          "url": "https://github.com/clickbytes/dessert.git",
+          "repo": "dessert",
+          "commit": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/fate-of-carbon",
+          "url": "https://github.com/clickbytes/fate-of-carbon.git",
+          "repo": "fate-of-carbon",
+          "commit": "112cec555a2523753485e613dda26c601eee5651",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/half-life-3",
+          "url": "https://github.com/clickbytes/half-life-3.git",
+          "repo": "half-life-3",
+          "commit": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/mass-confusion",
+          "url": "https://github.com/clickbytes/mass-confusion.git",
+          "repo": "mass-confusion",
+          "commit": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/quasars",
+          "url": "https://github.com/clickbytes/quasars.git",
+          "repo": "quasars",
+          "commit": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/time-matters",
+          "url": "https://github.com/clickbytes/time-matters.git",
+          "repo": "time-matters",
+          "commit": "d5a13735bbb0a6959e480645c4eba931214e0908",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/time-matters-paradox-studies",
+          "url": "https://github.com/clickbytes/time-matters-paradox-studies.git",
+          "repo": "time-matters-paradox-studies",
+          "commit": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "related/time-will-tell",
+          "url": "https://github.com/clickbytes/time-will-tell.git",
+          "repo": "time-will-tell",
+          "commit": "20898983deef264bc65042683a1efd1ddfb96b86",
+          "status": "checkout-commit"
+        }
+      ]
+    },
+    {
+      "name": "ASAP-SPACE-FINGERPRINTS",
+      "scope": "research",
+      "commit": "bdfbf7b93e8471a57a52bcc7162becf677f6cc8f",
+      "tree": "82f2dcb882e5d8555027b1f642e822276d11266c",
+      "branch_at_download": "main",
+      "files": 46,
+      "git_blob_bytes": 4459044,
+      "searchable": 36,
+      "root_license_files": [],
+      "git_dependencies": []
+    },
+    {
+      "name": "AVED",
+      "scope": "research",
+      "commit": "d17643a4955079bcaeb43b0497193840912726e8",
+      "tree": "587f1da7ca4ceb7ca7378f1d46ba1e7ad7d02513",
+      "branch_at_download": "main",
+      "files": 443,
+      "git_blob_bytes": 3681137,
+      "searchable": 438,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": [
+        {
+          "path": "related/dessert",
+          "url": "https://github.com/clickbytes/dessert.git",
+          "repo": "dessert",
+          "commit": "4e3de7d7e1b0ae34121e2cc9ee18f341d4452ee8",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/theory-of-objectivity",
+          "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+          "repo": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "commit": "b2732e809d59db7ce48e1662f03edcb3b034127b",
+          "status": "available-in-history"
+        }
+      ]
+    },
+    {
+      "name": "BABE",
+      "scope": "research",
+      "commit": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+      "tree": "0f0034cd46860d60f185a8fd55b0847cbea09b78",
+      "branch_at_download": "main",
+      "files": 210,
+      "git_blob_bytes": 1207053,
+      "searchable": 210,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "clickbytes",
+      "scope": "cited",
+      "commit": "66c71be9f287de9868aa92f9efc5159d65dedc73",
+      "tree": "460fee9a2fbfff06850e815d61cd208769d65813",
+      "branch_at_download": "main",
+      "files": 166,
+      "git_blob_bytes": 4732667,
+      "searchable": 163,
+      "root_license_files": [
+        "LICENSE"
+      ],
+      "git_dependencies": [
+        {
+          "path": "astrophysics/BABE",
+          "url": "https://github.com/clickbytes/BABE.git",
+          "repo": "BABE",
+          "commit": "c7fbd185ea1dc4324cb06d5c03e0fba32f8f488a",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "astrophysics/GERG",
+          "url": "https://github.com/clickbytes/GERG.git",
+          "repo": "GERG",
+          "commit": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "astrophysics/quasars",
+          "url": "https://github.com/clickbytes/quasars.git",
+          "repo": "quasars",
+          "commit": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "computation/MATTER",
+          "url": "https://github.com/clickbytes/MATTER.git",
+          "repo": "MATTER",
+          "commit": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "computation/NOVA",
+          "url": "https://github.com/clickbytes/NOVA.git",
+          "repo": "NOVA",
+          "commit": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "computation/NOVA-X",
+          "url": "https://github.com/clickbytes/NOVA-X.git",
+          "repo": "NOVA-X",
+          "commit": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "lab/research-boilerplate",
+          "url": "https://github.com/clickbytes/research-boilerplate.git",
+          "repo": "research-boilerplate",
+          "commit": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/FORMULA-OF-LIFE",
+          "url": "https://github.com/clickbytes/FORMULA-OF-LIFE.git",
+          "repo": "FORMULA-OF-LIFE",
+          "commit": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/fate-of-carbon",
+          "url": "https://github.com/clickbytes/fate-of-carbon.git",
+          "repo": "fate-of-carbon",
+          "commit": "112cec555a2523753485e613dda26c601eee5651",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/half-life-3",
+          "url": "https://github.com/clickbytes/half-life-3.git",
+          "repo": "half-life-3",
+          "commit": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/half-life-3-demo",
+          "url": "https://github.com/clickbytes/half-life-3-demo.git",
+          "repo": "half-life-3-demo",
+          "commit": "a1233e4ffbfcebc3c3e8551c81e50b0c34d5917d",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/lifeform-wannabies",
+          "url": "https://github.com/clickbytes/lifeform-wannabies.git",
+          "repo": "lifeform-wannabies",
+          "commit": "2f436f2a38fcc695bba410653a48744425a57473",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/origins-of-organization",
+          "url": "https://github.com/clickbytes/origins-of-organization.git",
+          "repo": "origins-of-organization",
+          "commit": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/reasoning-trail",
+          "url": "https://github.com/clickbytes/reasoning-trail.git",
+          "repo": "reasoning-trail",
+          "commit": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/recurrent-abiogenesis",
+          "url": "https://github.com/clickbytes/recurrent-abiogenesis.git",
+          "repo": "recurrent-abiogenesis",
+          "commit": "4d637283051de654c8c49683b509cd9db6d7e199",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "origins/recurrent-abiogenesis-supplement",
+          "url": "https://github.com/clickbytes/recurrent-abiogenesis-supplement.git",
+          "repo": "recurrent-abiogenesis-supplement",
+          "commit": "53d6c6b6d9b0011d456dcea05cc93923dbc8b74a",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/AVED",
+          "url": "https://github.com/clickbytes/AVED.git",
+          "repo": "AVED",
+          "commit": "d17643a4955079bcaeb43b0497193840912726e8",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/NICEIL",
+          "url": "https://github.com/clickbytes/NICEIL.git",
+          "repo": "NICEIL",
+          "commit": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/SEED",
+          "url": "https://github.com/clickbytes/SEED.git",
+          "repo": "SEED",
+          "commit": "69425004d1baec92c87928e0598b3451e6bcff36",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/THEORY-OF-OBJECTIVITY",
+          "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+          "repo": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "commit": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/dessert",
+          "url": "https://github.com/clickbytes/dessert.git",
+          "repo": "dessert",
+          "commit": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/mass-confusion",
+          "url": "https://github.com/clickbytes/mass-confusion.git",
+          "repo": "mass-confusion",
+          "commit": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/time-matters",
+          "url": "https://github.com/clickbytes/time-matters.git",
+          "repo": "time-matters",
+          "commit": "d5a13735bbb0a6959e480645c4eba931214e0908",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/time-matters-paradox-studies",
+          "url": "https://github.com/clickbytes/time-matters-paradox-studies.git",
+          "repo": "time-matters-paradox-studies",
+          "commit": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "physics/time-will-tell",
+          "url": "https://github.com/clickbytes/time-will-tell.git",
+          "repo": "time-will-tell",
+          "commit": "20898983deef264bc65042683a1efd1ddfb96b86",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "systems/MOSAIC",
+          "url": "https://github.com/clickbytes/MOSAIC.git",
+          "repo": "MOSAIC",
+          "commit": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "systems/RELIVE",
+          "url": "https://github.com/clickbytes/RELIVE.git",
+          "repo": "RELIVE",
+          "commit": "7e87dc6c23cd08654e363a2ece202f935cfdff03",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "systems/SENSILICA",
+          "url": "https://github.com/clickbytes/SENSILICA.git",
+          "repo": "SENSILICA",
+          "commit": "d18de46ca23df6b5f97f47e65cc36a4e580f3ede",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "systems/UUL",
+          "url": "https://github.com/clickbytes/UUL.git",
+          "repo": "UUL",
+          "commit": null,
+          "status": "declaration-only"
+        },
+        {
+          "path": "systems/powershellx",
+          "url": "https://github.com/clickbytes/powershellx.git",
+          "repo": "powershellx",
+          "commit": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "tooling/md-squared",
+          "url": "https://github.com/clickbytes/md-squared.git",
+          "repo": "md-squared",
+          "commit": "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "tooling/md2-commonmark-spec",
+          "url": "https://github.com/clickbytes/md2-commonmark-spec.git",
+          "repo": "md2-commonmark-spec",
+          "commit": "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "tooling/md2-llms-txt",
+          "url": "https://github.com/clickbytes/md2-llms-txt.git",
+          "repo": "md2-llms-txt",
+          "commit": "005066e8407ace48dc533f188e85133ae4623242",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "tooling/md2-markdown-rs",
+          "url": "https://github.com/clickbytes/md2-markdown-rs.git",
+          "repo": "md2-markdown-rs",
+          "commit": "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+          "status": "checkout-commit"
+        },
+        {
+          "path": "tooling/md2-repomix",
+          "url": "https://github.com/clickbytes/md2-repomix.git",
+          "repo": "md2-repomix",
+          "commit": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+          "status": "checkout-commit"
+        }
+      ]
+    },
+    {
+      "name": "dessert",
+      "scope": "research",
+      "commit": "531ad8e064572b3763bff2b9efa262b9f31e762a",
+      "tree": "28c7844a7d622beaeae0118a383ce8cd622a7f97",
+      "branch_at_download": "main",
+      "files": 216,
+      "git_blob_bytes": 1379768,
+      "searchable": 204,
+      "root_license_files": [],
+      "git_dependencies": [
+        {
+          "path": "upstream/seed",
+          "url": "https://github.com/clickbytes/SEED.git",
+          "repo": "SEED",
+          "commit": "b99c7def539b2debf4b8f06317c2ac0a571b9d4a",
+          "status": "available-in-history"
+        }
+      ]
+    },
+    {
+      "name": "fate-of-carbon",
+      "scope": "research",
+      "commit": "112cec555a2523753485e613dda26c601eee5651",
+      "tree": "e5970a0505a59eb40d3d050acf809b3006b16d63",
+      "branch_at_download": "main",
+      "files": 324,
+      "git_blob_bytes": 1534393,
+      "searchable": 324,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "FORMULA-OF-LIFE",
+      "scope": "research",
+      "commit": "64dd4c2d0060d805ebf972fc33d00fb9c9e2c168",
+      "tree": "eb0cabe8761d3220bb77deac2866b854fb7d5f79",
+      "branch_at_download": "main",
+      "files": 373,
+      "git_blob_bytes": 3661632,
+      "searchable": 373,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "GERG",
+      "scope": "research",
+      "commit": "fb958865da5adeff6cd497fa44f8e31014bd3939",
+      "tree": "e5379a63688267e84996c00defd9346dc7ab2f60",
+      "branch_at_download": "main",
+      "files": 509,
+      "git_blob_bytes": 1970405,
+      "searchable": 509,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "half-life-3",
+      "scope": "research",
+      "commit": "dfb5cec41d9df2a896a1897455ca6dd6311a4dd8",
+      "tree": "021772b5b3da74eb5544a40eabe06108737bd168",
+      "branch_at_download": "main",
+      "files": 215,
+      "git_blob_bytes": 1058161,
+      "searchable": 215,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "half-life-3-demo",
+      "scope": "cited",
+      "commit": "a1233e4ffbfcebc3c3e8551c81e50b0c34d5917d",
+      "tree": "2c1cb2e0955a2df624ac8423ce81da2e04b094e1",
+      "branch_at_download": "main",
+      "files": 72,
+      "git_blob_bytes": 777082,
+      "searchable": 72,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "lifeform-wannabies",
+      "scope": "cited",
+      "commit": "2f436f2a38fcc695bba410653a48744425a57473",
+      "tree": "c6cebf217c0b52d9933debc70486a0022994dbc0",
+      "branch_at_download": "main",
+      "files": 359,
+      "git_blob_bytes": 10246648,
+      "searchable": 346,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "mass-confusion",
+      "scope": "research",
+      "commit": "02534cb51fda9150e8c7dae99a30a82f09aadac7",
+      "tree": "c74997caf63ffb12608c13e7a1e55d15e81e5d8c",
+      "branch_at_download": "main",
+      "files": 112,
+      "git_blob_bytes": 321623,
+      "searchable": 112,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "MATTER",
+      "scope": "research",
+      "commit": "4c7fbd0b5ddc7f50d860aff07a456f9bc0b302e7",
+      "tree": "3d3b03c686dcf2ad9d22a72a9294c073514d54bf",
+      "branch_at_download": "main",
+      "files": 684,
+      "git_blob_bytes": 2575920,
+      "searchable": 684,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": [
+        {
+          "path": "vendor/NOVA",
+          "url": "https://github.com/clickbytes/NOVA.git",
+          "repo": "NOVA",
+          "commit": "5e6eeb9bd3b2f26028be299f1eb59fb1355a8975",
+          "status": "available-in-history"
+        }
+      ]
+    },
+    {
+      "name": "md-squared",
+      "scope": "owner-index",
+      "commit": "57c1d3e52260a4ea702e3f2dce9f1da4d902e13f",
+      "tree": "a6af8fdf34a6f0f085685f5bf75d6b2223d321c2",
+      "branch_at_download": "md2",
+      "files": 7357,
+      "git_blob_bytes": 152149921,
+      "searchable": 7199,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/Apache-2.0.txt",
+        "LICENSES/LicenseRef-Trademarked-Asset.txt",
+        "LICENSES/LicenseRef-Upstream-Test-Fixture.txt",
+        "LICENSES/MIT.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "md2-commonmark-spec",
+      "scope": "owner-index",
+      "commit": "8a5f7646e9f67c3004f023d262b3e6b596afc2ed",
+      "tree": "72774facc2cb8090af7beaa5d10d75162ada55b0",
+      "branch_at_download": "master",
+      "files": 22,
+      "git_blob_bytes": 291815,
+      "searchable": 22,
+      "root_license_files": [
+        "LICENSE"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "md2-llms-txt",
+      "scope": "owner-index",
+      "commit": "005066e8407ace48dc533f188e85133ae4623242",
+      "tree": "bcdd9469af903714aa7f72651cb8b7ad2965870a",
+      "branch_at_download": "main",
+      "files": 29,
+      "git_blob_bytes": 535633,
+      "searchable": 24,
+      "root_license_files": [
+        "LICENSE"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "md2-markdown-rs",
+      "scope": "owner-index",
+      "commit": "1506572f9b406431402928f3a8b3df0b4ae2d8f5",
+      "tree": "76028d97c5e0ffd21471598bacca5b6db422b2e1",
+      "branch_at_download": "main",
+      "files": 222,
+      "git_blob_bytes": 2276870,
+      "searchable": 222,
+      "root_license_files": [
+        "license"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "md2-repomix",
+      "scope": "owner-index",
+      "commit": "597d8773d6e8dd21203df1da02b9f17b957a4dd9",
+      "tree": "788e10f94a8283f0e4f3e781b10928f62da3d971",
+      "branch_at_download": "main",
+      "files": 1374,
+      "git_blob_bytes": 9417800,
+      "searchable": 1340,
+      "root_license_files": [
+        "LICENSE"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "MOSAIC",
+      "scope": "owner-index",
+      "commit": "f60a9ca472b1fc8933517e81327eaaad5b92ad79",
+      "tree": "c7a38611bcb87f9dac1440f2b5f0c581edd03590",
+      "branch_at_download": "main",
+      "files": 23,
+      "git_blob_bytes": 74374,
+      "searchable": 23,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "NICEIL",
+      "scope": "research",
+      "commit": "9c36a171e9bdcb4d3d167e66fa99bc1882358a37",
+      "tree": "018533f62a7fc4b86889ffbac3e784fb2b37bd59",
+      "branch_at_download": "main",
+      "files": 356,
+      "git_blob_bytes": 6393776,
+      "searchable": 354,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "NOVA",
+      "scope": "research",
+      "commit": "bbbd836535425d0eae35e9b9288137d500b7ef91",
+      "tree": "1f35c2b9ac271f4ab72a5605396fa2915e435b91",
+      "branch_at_download": "main",
+      "files": 189,
+      "git_blob_bytes": 1138702,
+      "searchable": 187,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "NOVA-X",
+      "scope": "cited",
+      "commit": "f2c50b3fffe6aeeb2ae7e6bfbdfccd20eefacfac",
+      "tree": "58a71f98c6eecdebf8225c2b858a798d3f1b931e",
+      "branch_at_download": "main",
+      "files": 226,
+      "git_blob_bytes": 2362571,
+      "searchable": 224,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "objectivity",
+      "scope": "research",
+      "commit": "ccbaf207d0c5e57a9837c95f086ca664fd5da172",
+      "tree": "8e5debafc4f00f026a04da847812d99653019f69",
+      "branch_at_download": "main",
+      "files": 26,
+      "git_blob_bytes": 1812846,
+      "searchable": 19,
+      "root_license_files": [],
+      "git_dependencies": [
+        {
+          "path": "related/dessert",
+          "url": "https://github.com/clickbytes/dessert",
+          "repo": "dessert",
+          "commit": "d4cfc7c9fa82dc442a7217bb97b8e3afcb4f360e",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/mass-confusion",
+          "url": "https://github.com/clickbytes/mass-confusion",
+          "repo": "mass-confusion",
+          "commit": "a250de292c0763f6652d495b9e3b5faeaade522e",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/quasars",
+          "url": "https://github.com/clickbytes/quasars",
+          "repo": "quasars",
+          "commit": "06d2f9545c39a0ca8d226d8530aa2f8796d45ead",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/seed",
+          "url": "https://github.com/clickbytes/seed",
+          "repo": "SEED",
+          "commit": "95e242640f50af8d0573c8c22ec9e717e33ae705",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/time-matters",
+          "url": "https://github.com/clickbytes/time-matters",
+          "repo": "time-matters",
+          "commit": "7dbacb507d43f68610b8cdb52d71c147759b1d9d",
+          "status": "available-in-history"
+        }
+      ]
+    },
+    {
+      "name": "origins-of-organization",
+      "scope": "cited",
+      "commit": "d70736dcb35847bbc6f27a1c825be9a5d55b1ef1",
+      "tree": "f04d51836fa2f5a16ffe9c0e0ec9deeff6cf7c83",
+      "branch_at_download": "main",
+      "files": 425,
+      "git_blob_bytes": 2693828,
+      "searchable": 423,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "powershellx",
+      "scope": "owner-index",
+      "commit": "e95c4ec0812d2182de29de6ea61a4a34fe6afad7",
+      "tree": "10824fb051dee515c3812e976f28c2a26d25800b",
+      "branch_at_download": "main",
+      "files": 11,
+      "git_blob_bytes": 26232,
+      "searchable": 11,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "quasars",
+      "scope": "research",
+      "commit": "85e8605fa86dcecd07a6855603e6f53f1fa83f8e",
+      "tree": "b072953dbeef3c801da5e1797fc2974469e75f6c",
+      "branch_at_download": "main",
+      "files": 52,
+      "git_blob_bytes": 505065,
+      "searchable": 50,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "reasoning-trail",
+      "scope": "cited",
+      "commit": "e0613ab2c57e59143d9c1d988b708fefcaaaba7f",
+      "tree": "d717f8a10ed78f891b93f219a90a912c1e853633",
+      "branch_at_download": "main",
+      "files": 72,
+      "git_blob_bytes": 1658872,
+      "searchable": 72,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "recurrent-abiogenesis",
+      "scope": "cited",
+      "commit": "4d637283051de654c8c49683b509cd9db6d7e199",
+      "tree": "b7d438a87c7944b6ae3e389dac14463ec770603a",
+      "branch_at_download": "main",
+      "files": 1443,
+      "git_blob_bytes": 57353780,
+      "searchable": 1403,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "recurrent-abiogenesis-supplement",
+      "scope": "cited",
+      "commit": "53d6c6b6d9b0011d456dcea05cc93923dbc8b74a",
+      "tree": "35729b45e47e00aa9f5cb2fc51c35147146fb302",
+      "branch_at_download": "main",
+      "files": 31,
+      "git_blob_bytes": 68029,
+      "searchable": 31,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "RELIVE",
+      "scope": "owner-index",
+      "commit": "7e87dc6c23cd08654e363a2ece202f935cfdff03",
+      "tree": "60b970b1c6329fc511b3cea6e68c60a9f75ca712",
+      "branch_at_download": "main",
+      "files": 556,
+      "git_blob_bytes": 10719560,
+      "searchable": 475,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "research-boilerplate",
+      "scope": "research",
+      "commit": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+      "tree": "79fddf354269a379419e41c77ea777c0d93ca697",
+      "branch_at_download": "main",
+      "files": 78,
+      "git_blob_bytes": 223534,
+      "searchable": 78,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "SEED",
+      "scope": "research",
+      "commit": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "tree": "04650cb70cf2de21c4188fe5adb120510c166a74",
+      "branch_at_download": "master",
+      "files": 870,
+      "git_blob_bytes": 7535033,
+      "searchable": 867,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "SENSILICA",
+      "scope": "research",
+      "commit": "d18de46ca23df6b5f97f47e65cc36a4e580f3ede",
+      "tree": "c68316ea9f7b61c5b2747a89add17e15fb88a273",
+      "branch_at_download": "main",
+      "files": 356,
+      "git_blob_bytes": 1157812,
+      "searchable": 356,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "scope": "research",
+      "commit": "c9946cb371c8ea8a7d79e251bcbbe72737149b00",
+      "tree": "d3215a2aede25bf82703d96140a111c9be1585a9",
+      "branch_at_download": "main",
+      "files": 99,
+      "git_blob_bytes": 3506666,
+      "searchable": 92,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": [
+        {
+          "path": "related/dessert",
+          "url": "https://github.com/clickbytes/dessert",
+          "repo": "dessert",
+          "commit": "bb764656afad0dc371c54f4f5f4050f5734440a2",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/mass-confusion",
+          "url": "https://github.com/clickbytes/mass-confusion",
+          "repo": "mass-confusion",
+          "commit": "9cdc54145b6ad0dd11b09acd8c9b7e990b848f1f",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/quasars",
+          "url": "https://github.com/clickbytes/quasars",
+          "repo": "quasars",
+          "commit": "06d2f9545c39a0ca8d226d8530aa2f8796d45ead",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/seed",
+          "url": "https://github.com/clickbytes/seed",
+          "repo": "SEED",
+          "commit": "95e242640f50af8d0573c8c22ec9e717e33ae705",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/time-matters",
+          "url": "https://github.com/clickbytes/time-matters",
+          "repo": "time-matters",
+          "commit": "7dbacb507d43f68610b8cdb52d71c147759b1d9d",
+          "status": "available-in-history"
+        }
+      ]
+    },
+    {
+      "name": "time-matters",
+      "scope": "research",
+      "commit": "d5a13735bbb0a6959e480645c4eba931214e0908",
+      "tree": "1a103b3f96b13c41a3d60ea195fd2ab5ed9c1e96",
+      "branch_at_download": "main",
+      "files": 643,
+      "git_blob_bytes": 16961637,
+      "searchable": 642,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": [
+        {
+          "path": "related/dessert",
+          "url": "https://github.com/clickbytes/dessert.git",
+          "repo": "dessert",
+          "commit": "4f1c691514bf3e0cc1805574d6de4ea77c00527d",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/mass-confusion",
+          "url": "https://github.com/clickbytes/mass-confusion.git",
+          "repo": "mass-confusion",
+          "commit": "dc29c881cd551699fd76fdcde93d6932370442ee",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/quasars",
+          "url": "https://github.com/clickbytes/quasars.git",
+          "repo": "quasars",
+          "commit": "06d2f9545c39a0ca8d226d8530aa2f8796d45ead",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/seed",
+          "url": "https://github.com/clickbytes/SEED.git",
+          "repo": "SEED",
+          "commit": "95e242640f50af8d0573c8c22ec9e717e33ae705",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/theory-of-objectivity",
+          "url": "https://github.com/clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY.git",
+          "repo": "SPECIAL-THEORY-OF-OBJECTIVITY",
+          "commit": "4c276f5e0f3e2e58f9226ed22a03a7a1db945f4c",
+          "status": "available-in-history"
+        },
+        {
+          "path": "related/time-matters-paradox-studies",
+          "url": "https://github.com/clickbytes/time-matters-paradox-studies.git",
+          "repo": "time-matters-paradox-studies",
+          "commit": "ee38a76fd598f319dc0ca73824979102cee828f6",
+          "status": "available-in-history"
+        }
+      ]
+    },
+    {
+      "name": "time-matters-paradox-studies",
+      "scope": "research",
+      "commit": "4fc33a7f4332376b82e36e2fd82d855c9dd0b64c",
+      "tree": "c93193254c47c1bffa658028edeb7e38f31818b8",
+      "branch_at_download": "main",
+      "files": 124,
+      "git_blob_bytes": 378399,
+      "searchable": 124,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "time-will-tell",
+      "scope": "research",
+      "commit": "20898983deef264bc65042683a1efd1ddfb96b86",
+      "tree": "ef27f2c515579a01e33166f2ba73f0edff3d777b",
+      "branch_at_download": "main",
+      "files": 70,
+      "git_blob_bytes": 210396,
+      "searchable": 70,
+      "root_license_files": [
+        "LICENSE",
+        "LICENSES/CC0-1.0.txt"
+      ],
+      "git_dependencies": []
+    },
+    {
+      "name": "UUL",
+      "scope": "owner-index",
+      "commit": "8332586d8eab664e60289144a8ec1fe22afe3488",
+      "tree": "b267fc54b012989f9a9a3d5589485289fe10e62f",
+      "branch_at_download": "main",
+      "files": 571,
+      "git_blob_bytes": 3561004,
+      "searchable": 554,
+      "root_license_files": [],
+      "git_dependencies": []
+    }
+  ],
+  "name_resolution": [
+    {
+      "requested": "SPECIAL-THEORY-OF-RELATIVITY",
+      "http": 404,
+      "canonical": null
+    },
+    {
+      "requested": "ANDROMEDA",
+      "http": 404,
+      "canonical": null
+    },
+    {
+      "requested": "THEORY-OF-OBJECTIVITY",
+      "http": 200,
+      "canonical": "clickbytes/SPECIAL-THEORY-OF-OBJECTIVITY"
+    },
+    {
+      "requested": "NOVA-X",
+      "http": 200,
+      "canonical": "clickbytes/NOVA-X"
+    },
+    {
+      "requested": "origins-of-organization",
+      "http": 200,
+      "canonical": "clickbytes/origins-of-organization"
+    },
+    {
+      "requested": "lifeform-wannabies",
+      "http": 200,
+      "canonical": "clickbytes/lifeform-wannabies"
+    },
+    {
+      "requested": "recurrent-abiogenesis",
+      "http": 200,
+      "canonical": "clickbytes/recurrent-abiogenesis"
+    },
+    {
+      "requested": "recurrent-abiogenesis-supplement",
+      "http": 200,
+      "canonical": "clickbytes/recurrent-abiogenesis-supplement"
+    },
+    {
+      "requested": "half-life-3-demo",
+      "http": 200,
+      "canonical": "clickbytes/half-life-3-demo"
+    },
+    {
+      "requested": "reasoning-trail",
+      "http": 200,
+      "canonical": "clickbytes/reasoning-trail"
+    },
+    {
+      "requested": "poszlaka",
+      "http": 404,
+      "canonical": null
+    },
+    {
+      "requested": "clickbytes",
+      "http": 200,
+      "canonical": "clickbytes/clickbytes"
+    }
+  ],
+  "prior_document_audit": [
+    {
+      "repo": "ASAP",
+      "path": "docs/DEPENDENCIES.md",
+      "historical_blob": "4f97d63b75a38cbae784b97d288b12bf698a0ca0",
+      "current_blob": "4f97d63b75a38cbae784b97d288b12bf698a0ca0",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "ASAP-SPACE-FINGERPRINTS",
+      "path": "README.md",
+      "historical_blob": "4abd4252aee77d27355670743cb9a8bb6465ce7f",
+      "current_blob": "4abd4252aee77d27355670743cb9a8bb6465ce7f",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "NICEIL",
+      "path": "NICEIL_MASTER_RESEARCH.md",
+      "historical_blob": "e8817cbafa4933f686cb856dff2791e5c95c882d",
+      "current_blob": "e8817cbafa4933f686cb856dff2791e5c95c882d",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "BABE",
+      "path": "README.md",
+      "historical_blob": "3cad3ad81ec9d90da695eb0696786ba2ee8eb3ff",
+      "current_blob": "3cad3ad81ec9d90da695eb0696786ba2ee8eb3ff",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "MATTER",
+      "path": "README.md",
+      "historical_blob": "8f985df60b720518b39b9e47a9618c730922671f",
+      "current_blob": "8f985df60b720518b39b9e47a9618c730922671f",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "GERG",
+      "path": "README.md",
+      "historical_blob": "415d8651a9d2774bc11a5fb9423ebc6e499a15ea",
+      "current_blob": "415d8651a9d2774bc11a5fb9423ebc6e499a15ea",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "path": "README.md",
+      "historical_blob": "92bff6cac53e4d0254a562439f74aa3f93014e61",
+      "current_blob": "92bff6cac53e4d0254a562439f74aa3f93014e61",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "SPECIAL-THEORY-OF-OBJECTIVITY",
+      "path": "docs/correspondence.md",
+      "historical_blob": "eccf8c36b82851e9c4cc9fd5168b6e4b6beca0b9",
+      "current_blob": "eccf8c36b82851e9c4cc9fd5168b6e4b6beca0b9",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "objectivity",
+      "path": "README.md",
+      "historical_blob": "3a0fddc2e618269bd5845c4f36d2582627143438",
+      "current_blob": "3a0fddc2e618269bd5845c4f36d2582627143438",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "AVED",
+      "path": "HYPOTHESIS.md",
+      "historical_blob": "5b029f6a00635afcaedd6d2354e7327d934d96ab",
+      "current_blob": "5b029f6a00635afcaedd6d2354e7327d934d96ab",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "SEED",
+      "path": "README.md",
+      "historical_blob": "2490a82928d625e4c894757dad64f8b8c4f39145",
+      "current_blob": "2490a82928d625e4c894757dad64f8b8c4f39145",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "time-matters",
+      "path": "README.md",
+      "historical_blob": "b053d96e18b4babd931d7600dce0eff833bd1b41",
+      "current_blob": "b053d96e18b4babd931d7600dce0eff833bd1b41",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "mass-confusion",
+      "path": "README.md",
+      "historical_blob": "6728c20fe4261e17f8a6a67c8a8dbb255394e2c3",
+      "current_blob": "6728c20fe4261e17f8a6a67c8a8dbb255394e2c3",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "SENSILICA",
+      "path": "README.md",
+      "historical_blob": "6f1e035638934f7afa71c6c34d8e99b935a4b091",
+      "current_blob": "6f1e035638934f7afa71c6c34d8e99b935a4b091",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "NOVA",
+      "path": "README.md",
+      "historical_blob": "810ed6e894bbffde71e3a50362746d96f4b41383",
+      "current_blob": "810ed6e894bbffde71e3a50362746d96f4b41383",
+      "historical_blob_available": true
+    },
+    {
+      "repo": "research-boilerplate",
+      "path": "README.md",
+      "historical_blob": "a3682f70f6cdadfaa6cadb9f8b072dcddcb722",
+      "current_blob": "a3682f70fdb6cdadfaa6cadb9f8b072dcddcb722",
+      "historical_blob_available": false
+    }
+  ],
+  "verified_input_digests": [
+    {
+      "repo": "ASAP",
+      "path": "results/nebulae/phangs-dr11.fits.gz",
+      "gzip_decoded": true,
+      "sha256": "07362c128769bba950cff584e6ddd546008d87a455b4bcc145d773f455e355c9"
+    },
+    {
+      "repo": "GERG",
+      "path": "docs/origin/ANDROMEDA_MASTER_RESEARCH.md",
+      "gzip_decoded": false,
+      "sha256": "d25f6d15f1b5ab4fc30fbbaafeef8f8f2fed6642a90995892f15749e1337bdf7"
+    },
+    {
+      "repo": "GERG",
+      "path": "docs/origin/ANDROMEDA_CHAT_CONTEXT.md",
+      "gzip_decoded": false,
+      "sha256": "b78645de6af0c745433afe764a0bc66bdcf0c520db353f411bcbcdac097e9d62"
+    }
+  ],
+  "scan_counts": {
+    "binary": 336,
+    "other-encoding-or-binary": 52,
+    "pdf": 3,
+    "pdf-text": 15,
+    "reserved-directory": 20,
+    "symlink": 28,
+    "utf8": 18727
+  }
+}
