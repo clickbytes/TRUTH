@@ -62,6 +62,8 @@ The [native ESO input inventory](iterations/I-0007.md) identifies the NGC 628 PH
 
 ## Research documents
 
+- [Living findings register](FINDING.MD)
+
 - [Master research plan](docs/MASTER-RESEARCH.md)
 - [TRUTH-H: hardware](docs/HARDWARE.md)
 - [TRUTH-M: matter and molecular design](docs/MATTER-DESIGN.md)
