@@ -1,0 +1,5 @@
+# P-0016 — prospective recovery after a scheduling error
+
+The first 78-process campaign rotated the positions of the base array. P-0016 specifies adding the round index to the **value of each label**, modulo six. Both orders balance position counts, but the ordering of consecutive caps differs. Retain the first campaign as a protocol deviation. Withhold the worker recommendation from that campaign.
+
+Authorize one additional complete campaign under the original scientific and timing rules, before any corrected timing observations. Allocate a separate maximum of 78 processes, 12 minutes and 256 MiB in a fresh directory. Leave the first campaign intact. Freeze round 0 labels to [0,1,5,2,4,3] and round 1 labels to [1,2,0,3,5,4]. In every round r use `(baseLabel + r) % 6`. Require an independent check of all twelve actual six-cap orders against this formula in addition to the original file, count and decision rules. Apply the registered 3% selection criterion only to the corrected campaign and retain any negative result. Do not combine timing samples across campaigns.
