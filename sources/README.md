@@ -1,5 +1,7 @@
 # Source register (initial reading, 2026-12-10)
 
+The [sibling inventory](../docs/SIBLING-CONTEXT.md) pins the repositories examined for the development pilot. The [CO source record](P-0002-source.md) identifies the measured frequencies, their hyperfine weights, separate catalogue values, uncertainty definitions and original source hashes.
+
 Evidence classes: primary paper/official documentation, sibling proposal or computation, planned source. Links inspected at abstract/landing-page level unless noted; not a full literature review. A source supports only its stated scope. Pin data releases and licenses and preserve checksums before download/reuse.
 
 | ID | Source | Use / scope |

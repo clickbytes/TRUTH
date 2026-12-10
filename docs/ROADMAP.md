@@ -1,6 +1,6 @@
 # Proposed roadmap and measurable gates
 
-The [source audit](../iterations/I-0001.md) and [H development pilot](../iterations/I-0002.md) are complete. This ordering tracks scientific gates. H and M can proceed concurrently, F is conditional, and X requires validated gains.
+The [source audit](../iterations/I-0001.md), [H development pilot](../iterations/I-0002.md), [CO positive control](../iterations/I-0003.md), [causal software control](../iterations/I-0004.md) and [compute comparison](../iterations/I-0005.md) have reproducible records. This ordering tracks scientific gates. H and M can proceed concurrently, F is conditional, and X requires validated gains.
 
 | ID | Work | Deliverable | Exit condition |
 |---|---|---|---|
