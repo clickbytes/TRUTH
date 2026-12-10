@@ -1,0 +1,10 @@
+SELECT dp_id, obs_publisher_did, obs_collection, obs_title, target_name,
+       dataproduct_type, dataproduct_subtype, calib_level, obs_release_date,
+       release_description, em_min, em_max, em_res_power, s_xel1, s_xel2,
+       s_pixel_scale, s_resolution, t_exptime, access_estsize, p3orig,
+       access_url, facility_name, instrument_name, obs_creator_name, bib_reference
+FROM ivoa.ObsCore
+WHERE target_name LIKE '%628%'
+  AND obs_collection LIKE '%PHANGS%'
+  AND dataproduct_type = 'cube'
+ORDER BY obs_release_date DESC, dp_id ASC
