@@ -16,6 +16,28 @@ internal static class Program
     private const long MaxInputBytes = 8L * 1024 * 1024;
     private static string FirstNonEmpty(string a, string b) => string.IsNullOrWhiteSpace(a) ? b : a;
 
+    private static void VerifyWcs(FitsHeader reference, FitsHeader other)
+    {
+        foreach (string key in new[] { "CTYPE1", "CTYPE2", "CTYPE3", "CUNIT1", "CUNIT2", "CUNIT3", "RADESYS" })
+            if (reference.GetString(key) != other.GetString(key)) throw new InvalidDataException($"Unsynchronized extension WCS: {key}.");
+        foreach (string key in new[] { "CRPIX1", "CRPIX2", "CRPIX3", "CRVAL1", "CRVAL2", "CRVAL3", "CD1_1", "CD1_2", "CD2_1", "CD2_2", "CD3_3" })
+        {
+            double a = reference.GetDouble(key), b = other.GetDouble(key);
+            if (!double.IsFinite(a) || !double.IsFinite(b) || a != b) throw new InvalidDataException($"Unsynchronized or missing extension WCS: {key}.");
+        }
+        foreach (string key in new[] { "CD1_3", "CD2_3", "CD3_1", "CD3_2" })
+        {
+            double a = reference.GetDouble(key, string.IsNullOrEmpty(reference.GetString(key)) ? 0 : double.NaN);
+            double b = other.GetDouble(key, string.IsNullOrEmpty(other.GetString(key)) ? 0 : double.NaN);
+            if (!double.IsFinite(a) || !double.IsFinite(b) || a != 0 || b != 0) throw new InvalidDataException($"Unsupported coupled WCS: {key}.");
+        }
+        foreach (string key in new[] { "PC1_1", "PC1_2", "PC1_3", "PC2_1", "PC2_2", "PC2_3", "PC3_1", "PC3_2", "PC3_3" })
+            if (!string.IsNullOrEmpty(reference.GetString(key)) || !string.IsNullOrEmpty(other.GetString(key))) throw new InvalidDataException($"Unsupported PC matrix: {key}.");
+        if (!string.IsNullOrEmpty(other.GetString("SPECSYS")) && other.GetString("SPECSYS") != "BARYCENT") throw new InvalidDataException("Conflicting extension spectral frame.");
+        double eq = other.GetDouble("EQUINOX", double.NaN);
+        if (!string.IsNullOrEmpty(other.GetString("EQUINOX")) && (!double.IsFinite(eq) || eq != 2000)) throw new InvalidDataException("Conflicting extension equinox.");
+    }
+
     private static void VerifyLockedHeaderBlocks(JsonElement lockJson, string block0Path, string? block1Path)
     {
         var blocks = lockJson.GetProperty("parentDataHeaderBlocks").EnumerateArray().ToArray();
@@ -98,7 +120,8 @@ internal static class Program
         else if (parent.GetProperty("originalFile").GetString() != "NGC0628_PHANGS_DATACUBE_native.fits" ||
                  !parent.GetProperty("dataShapeXYZ").EnumerateArray().Select(e => e.GetInt32()).SequenceEqual(new[] { 1412, 1426, 3761 }) ||
                  parent.GetProperty("spectralFrame").GetString() != "BARYCENT" || parent.GetProperty("spectralStepAngstrom").GetDouble() != 1.25 ||
-                 parent.GetProperty("spatialStepArcsec").GetDouble() != 0.2 || parent.GetProperty("dataUnit").GetString() != "1e-20 erg s^-1 cm^-2 Angstrom^-1")
+                 parent.GetProperty("spatialStepArcsec").GetDouble() != 0.2 || parent.GetProperty("dataUnit").GetString() != "1e-20 erg s^-1 cm^-2 Angstrom^-1" ||
+                 parent.GetProperty("statUnit").GetString() != "1e-40 erg^2 s^-2 cm^-4 Angstrom^-2")
             throw new InvalidDataException("Parent metadata do not match frozen P-0006 native product facts.");
         using var stream = File.OpenRead(path);
         var hdus = FitsReader.ReadImageHdus(stream);
@@ -108,32 +131,42 @@ internal static class Program
                    ?? throw new InvalidDataException("Missing STAT image extension.");
         var dq = hdus.SingleOrDefault(h => h.Header.GetString("EXTNAME") == "DQ")
                  ?? throw new InvalidDataException("Missing DQ image extension.");
-        if (!data.Header.GetString("CTYPE1").StartsWith("RA---TAN", StringComparison.OrdinalIgnoreCase) ||
-            !data.Header.GetString("CTYPE2").StartsWith("DEC--TAN", StringComparison.OrdinalIgnoreCase))
+        if (!data.Header.GetString("CTYPE1").Equals("RA---TAN", StringComparison.OrdinalIgnoreCase) ||
+            !data.Header.GetString("CTYPE2").Equals("DEC--TAN", StringComparison.OrdinalIgnoreCase))
             throw new InvalidDataException("Expected RA---TAN / DEC--TAN celestial axes.");
-        if (!data.Header.GetString("CTYPE3").StartsWith("AWAV", StringComparison.OrdinalIgnoreCase))
+        if (!data.Header.GetString("CTYPE3").Equals("AWAV", StringComparison.OrdinalIgnoreCase))
             throw new InvalidDataException("Expected AWAV spectral axis.");
+        if (data.Header.GetString("CUNIT1") != "deg" || data.Header.GetString("CUNIT2") != "deg") throw new InvalidDataException("Expected celestial WCS in degrees.");
         var productHeader = hdus.FirstOrDefault()?.PrimaryHeader;
         string specSys = FirstNonEmpty(data.Header.GetString("SPECSYS"), productHeader?.GetString("SPECSYS") ?? "");
         if (!specSys.Equals("BARYCENT", StringComparison.OrdinalIgnoreCase))
             throw new InvalidDataException("Expected barycentric spectral coordinates.");
-        if (!data.Header.GetString("RADESYS").Equals("FK5", StringComparison.OrdinalIgnoreCase) || Math.Abs(data.Header.GetDouble("EQUINOX", double.NaN) - 2000) > 1e-8)
+        if (!string.IsNullOrEmpty(productHeader?.GetString("SPECSYS")) && productHeader.GetString("SPECSYS") != "BARYCENT") throw new InvalidDataException("Conflicting primary spectral frame.");
+        string frame = FirstNonEmpty(data.Header.GetString("RADESYS"), productHeader?.GetString("RADESYS") ?? "");
+        double equinox = data.Header.GetDouble("EQUINOX", productHeader?.GetDouble("EQUINOX") ?? double.NaN);
+        double primaryEquinox = productHeader?.GetDouble("EQUINOX", double.NaN) ?? double.NaN;
+        if ((!string.IsNullOrEmpty(data.Header.GetString("EQUINOX")) && !double.IsFinite(data.Header.GetDouble("EQUINOX"))) || !frame.Equals("FK5", StringComparison.OrdinalIgnoreCase) || (!string.IsNullOrEmpty(productHeader?.GetString("RADESYS")) && productHeader.GetString("RADESYS") != "FK5") || !double.IsFinite(equinox) || Math.Abs(equinox - 2000) > 1e-8 ||
+            (!string.IsNullOrEmpty(productHeader?.GetString("EQUINOX")) && (!double.IsFinite(primaryEquinox) || Math.Abs(primaryEquinox - 2000) > 1e-8)))
             throw new InvalidDataException("Expected FK5/J2000 equatorial WCS.");
         if (data.Naxis != 3 || !data.SameShape(stat) || !data.SameShape(dq))
             throw new InvalidDataException("DATA, STAT, DQ must have identical 3-D shapes.");
         if (data.Header.GetString("BUNIT") != "10**(-20)angstrom**(-1).cm**(-2).erg.s**(-1)")
             throw new InvalidDataException($"Unexpected or missing BUNIT: '{data.Header.GetString("BUNIT")}'.");
-        if (p9Identity && stat.Header.GetString("BUNIT") != parent.GetProperty("statUnit").GetString())
-            throw new InvalidDataException("Cutout STAT unit differs from the P-0009 acquisition lock.");
-        if (!p9Identity && data.Header.GetString("ORIGFILE") != "NGC0628_PHANGS_DATACUBE_native.fits")
+        if (stat.Header.GetString("BUNIT") != "10**(-40)angstrom**(-2).cm**(-4).erg**(2).s**(-2)")
+            throw new InvalidDataException("Cutout STAT unit is missing or incompatible.");
+        VerifyWcs(data.Header, stat.Header); VerifyWcs(data.Header, dq.Header);
+        if (!p9Identity && FirstNonEmpty(data.Header.GetString("ORIGFILE"), productHeader?.GetString("ORIGFILE") ?? "") != "NGC0628_PHANGS_DATACUBE_native.fits")
             throw new InvalidDataException("Cutout ORIGFILE does not identify the frozen native parent cube.");
+        if (!p9Identity && !string.IsNullOrEmpty(productHeader?.GetString("ORIGFILE")) && productHeader.GetString("ORIGFILE") != "NGC0628_PHANGS_DATACUBE_native.fits") throw new InvalidDataException("Conflicting primary original filename.");
+        if (!p9Identity && (productHeader?.GetString("OBJECT") != "NGC0628-P1" || productHeader.GetString("INSTRUME") != "MUSE"))
+            throw new InvalidDataException("Cutout primary target or instrument does not identify the frozen parent.");
         if (p9Identity && (productHeader?.GetString("OBJECT") != parent.GetProperty("cutout").GetProperty("identityHeader").GetProperty("OBJECT").GetString() ||
             productHeader!.GetString("INSTRUME") != parent.GetProperty("cutout").GetProperty("identityHeader").GetProperty("INSTRUME").GetString() ||
             specSys != parent.GetProperty("cutout").GetProperty("identityHeader").GetProperty("SPECSYS").GetString()))
             throw new InvalidDataException("CADC primary OBJECT/INSTRUME do not match the P-0006 target/instrument.");
 
         int nx = data.Dimensions[0], ny = data.Dimensions[1], nw = data.Dimensions[2];
-        if (nx <= 0 || ny <= 0 || nw != 57 || (long)nx * ny > 1_000_000) throw new InvalidDataException("Unsafe dimensions or expected 57-channel extraction not found.");
+        if (nx <= 0 || ny <= 0 || nw < 57 || (long)nx * ny > 1_000_000) throw new InvalidDataException("Unsafe dimensions or expected 57-channel extraction not found.");
         var wcs = new TanWcs(data.Header);
         int parentXOffset = 0, parentYOffset = 0;
         if (nativeParentHeader is not null)
@@ -195,11 +228,12 @@ internal static class Program
         using var dataStream = File.OpenRead(path);
         using var statStream = File.OpenRead(path);
         using var dqStream = File.OpenRead(path);
+        int selectedCount = 0;
         for (int z = 0; z < nw; z++)
         {
             wave[z] = (waveRef + ((z + 1) - pixelRef) * waveStep) * toAngstrom;
             if (wave[z] < WaveMinAngstrom - EdgeToleranceAngstrom || wave[z] > WaveMaxAngstrom + EdgeToleranceAngstrom) continue;
-            double expectedWave = WaveMinAngstrom + z * 1.25;
+            double expectedWave = WaveMinAngstrom + selectedCount++ * 1.25;
             if (Math.Abs(wave[z] - expectedWave) > EdgeToleranceAngstrom) throw new InvalidDataException($"Missing, duplicated, or shifted wavelength center at channel {z + 1}.");
             double[] dataPlane = data.ReadPlane(dataStream, z), statPlane = stat.ReadPlane(statStream, z), dqPlane = dq.ReadPlane(dqStream, z);
             for (int y = 0; y < ny; y++)
@@ -218,6 +252,7 @@ internal static class Program
             }
         }
 
+        if (selectedCount != 57) throw new InvalidDataException("Expected exactly 57 registered spectral channels.");
         var channels = new List<object>();
         for (int z = 0; z < nw; z++)
         {
@@ -283,8 +318,9 @@ internal static class Program
             if (wcs.WithinRadius(100, 100, CenterRaDeg, CenterDecDeg, RadiusArcsec)) throw new Exception("Distant pixel should be excluded.");
             double[] dp = d.ReadPlane(stream, 0), sp = s.ReadPlane(stream, 0), qp = q.ReadPlane(stream, 0);
             if (Math.Abs(dp[0] - 1) > 1e-6 || Math.Abs(sp[0] - 4) > 1e-6 || qp[0] != 0) throw new Exception("FITS big-endian/scaling check failed.");
+            stream.Dispose();
             string parentPath = path + ".parent.json";
-            File.WriteAllText(parentPath, "{\"id\":\"ADP.2021-07-16T10:20:56.339\",\"originalFile\":\"NGC0628_PHANGS_DATACUBE_native.fits\",\"dataShapeXYZ\":[1412,1426,3761],\"spectralFrame\":\"BARYCENT\",\"spectralStepAngstrom\":1.25,\"spatialStepArcsec\":0.2,\"dataUnit\":\"1e-20 erg s^-1 cm^-2 Angstrom^-1\"}");
+            File.WriteAllText(parentPath, "{\"id\":\"ADP.2021-07-16T10:20:56.339\",\"originalFile\":\"NGC0628_PHANGS_DATACUBE_native.fits\",\"dataShapeXYZ\":[1412,1426,3761],\"spectralFrame\":\"BARYCENT\",\"spectralStepAngstrom\":1.25,\"spatialStepArcsec\":0.2,\"dataUnit\":\"1e-20 erg s^-1 cm^-2 Angstrom^-1\",\"statUnit\":\"1e-40 erg^2 s^-2 cm^-4 Angstrom^-2\"}");
             using var json = System.Text.Json.JsonDocument.Parse(JsonSerializer.Serialize(Reduce(path, parentPath, null, null)));
             var channels = json.RootElement.GetProperty("channels"); var first = channels[0];
             int geometric = first.GetProperty("geometricPixels").GetInt32();
@@ -292,6 +328,22 @@ internal static class Program
                 first.GetProperty("rejectedInvalidVariance").GetInt32() != 1 || first.GetProperty("acceptedPixels").GetInt32() != geometric - 2 ||
                 Math.Abs(first.GetProperty("summedData").GetDouble() - (geometric - 2)) > 1e-9)
                 throw new Exception("Reducer counts/sum self-check failed.");
+            void ExpectFailure(string reason)
+            {
+                try { Reduce(path, parentPath, null, null); }
+                catch (InvalidDataException) { return; }
+                throw new Exception($"Expected rejection: {reason}");
+            }
+            SyntheticFits.Write(path, padded: true);
+            using (var padded = JsonDocument.Parse(JsonSerializer.Serialize(Reduce(path, parentPath, null, null))))
+                if (padded.RootElement.GetProperty("channels").GetArrayLength() != 57 || padded.RootElement.GetProperty("channels")[0].GetProperty("channel").GetInt32() != 2)
+                    throw new Exception("Padded spectral selection failed.");
+            foreach (string ext in new[] { "STAT", "DQ" }) { SyntheticFits.Write(path, shiftedExtension: ext); ExpectFailure($"shifted {ext} WCS"); }
+            SyntheticFits.Write(path, badEquinox: true); ExpectFailure("conflicting equinox");
+            SyntheticFits.Write(path, badStatUnit: true); ExpectFailure("STAT unit");
+            SyntheticFits.Write(path);
+            using (var truncated = new FileStream(path, FileMode.Open, FileAccess.Write)) truncated.SetLength(truncated.Length - 1);
+            ExpectFailure("truncated terminal padding");
         }
         finally { if (File.Exists(path)) File.Delete(path); if (File.Exists(path + ".parent.json")) File.Delete(path + ".parent.json"); }
     }
@@ -408,6 +460,7 @@ internal static class FitsReader
             double bscale = header.GetDouble("BSCALE", 1), bzero = header.GetDouble("BZERO", 0);
             long dataOffset = stream.Position;
             long padding = (Block - byteCount % Block) % Block;
+            if (checked(byteCount + padding) > stream.Length - stream.Position) throw new InvalidDataException("FITS HDU padding exceeds remaining file length.");
             stream.Seek(checked(byteCount + padding), SeekOrigin.Current);
             if (naxis > 0 && header.GetString("XTENSION").Equals("IMAGE", StringComparison.OrdinalIgnoreCase)) result.Add(new FitsImage(header, dims, dataOffset, bitpix, bscale, bzero, primaryHeader));
         }
@@ -445,29 +498,32 @@ internal static class FitsReader
 
 internal static class SyntheticFits
 {
-    public static void Write(string path)
+    public static void Write(string path, bool padded = false, string? shiftedExtension = null, bool badEquinox = false, bool badStatUnit = false)
     {
         using var fs = File.Create(path);
-        WriteHdu(fs, new Dictionary<string, string> { ["SIMPLE"]="T", ["BITPIX"]="8", ["NAXIS"]="0", ["EXTEND"]="T", ["SPECSYS"]="'BARYCENT'" }, Array.Empty<double>(), 8);
+        WriteHdu(fs, new Dictionary<string, string> { ["SIMPLE"]="T", ["BITPIX"]="8", ["NAXIS"]="0", ["EXTEND"]="T", ["SPECSYS"]="'BARYCENT'", ["OBJECT"]="'NGC0628-P1'", ["INSTRUME"]="'MUSE'", ["ORIGFILE"]="'NGC0628_PHANGS_DATACUBE_native.fits'", ["EQUINOX"]=badEquinox ? "1950" : "2000" }, Array.Empty<double>(), 8);
         var common = new Dictionary<string, string>
         {
             ["XTENSION"]="'IMAGE   '", ["BITPIX"]="-32", ["NAXIS"]="3", ["NAXIS1"]="3", ["NAXIS2"]="3", ["NAXIS3"]="3",
             ["PCOUNT"]="0", ["GCOUNT"]="1", ["CTYPE1"]="'RA---TAN'", ["CTYPE2"]="'DEC--TAN'", ["CTYPE3"]="'AWAV'",
             ["CRVAL1"]="24.191156017145", ["CRVAL2"]="15.788996447671", ["CRVAL3"]="6550", ["CRPIX1"]="18", ["CRPIX2"]="18", ["CRPIX3"]="1",
-            ["CD1_1"]="-0.000055555555555556", ["CD1_2"]="0", ["CD2_1"]="0", ["CD2_2"]="0.000055555555556", ["CD3_3"]="1.25", ["CUNIT3"]="'Angstrom'",
-            ["BUNIT"]="'10**(-20)angstrom**(-1).cm**(-2).erg.s**(-1)'", ["RADESYS"]="'FK5'", ["EQUINOX"]="2000",
-            ["ORIGFILE"]="'NGC0628_PHANGS_DATACUBE_native.fits'"
+            ["CD1_1"]="-0.000055555555555556", ["CD1_2"]="0", ["CD2_1"]="0", ["CD2_2"]="0.000055555555556", ["CD3_3"]="1.25", ["CUNIT1"]="'deg'", ["CUNIT2"]="'deg'", ["CUNIT3"]="'Angstrom'",
+            ["BUNIT"]="'10**(-20)angstrom**(-1).cm**(-2).erg.s**(-1)'", ["RADESYS"]="'FK5'"
         };
-        common["NAXIS1"] = "35"; common["NAXIS2"] = "35"; common["NAXIS3"] = "57";
+        int depth = padded ? 59 : 57;
+        common["NAXIS1"] = "35"; common["NAXIS2"] = "35"; common["NAXIS3"] = depth.ToString(CultureInfo.InvariantCulture);
+        if (padded) common["CRVAL3"] = "6548.75";
         int centerPixel = 17 * 35 + 17;
-        var data = Enumerable.Repeat(1.0, 35 * 35 * 57).ToArray();
-        var stat = Enumerable.Repeat(4.0, 35 * 35 * 57).ToArray();
-        var dq = new double[35 * 35 * 57]; dq[centerPixel] = 1; stat[centerPixel + 1] = 0;
-        WriteImage(fs, common, "DATA", data); WriteImage(fs, common, "STAT", stat); WriteImage(fs, common, "DQ", dq);
+        var data = Enumerable.Repeat(1.0, 35 * 35 * depth).ToArray();
+        var stat = Enumerable.Repeat(4.0, 35 * 35 * depth).ToArray();
+        var dq = new double[35 * 35 * depth]; dq[centerPixel] = 1; stat[centerPixel + 1] = 0;
+        WriteImage(fs, common, "DATA", data, shiftedExtension, badStatUnit); WriteImage(fs, common, "STAT", stat, shiftedExtension, badStatUnit); WriteImage(fs, common, "DQ", dq, shiftedExtension, badStatUnit);
     }
-    private static void WriteImage(Stream fs, Dictionary<string,string> common, string name, double[] values)
+    private static void WriteImage(Stream fs, Dictionary<string,string> common, string name, double[] values, string? shiftedExtension, bool badStatUnit)
     {
         var cards = new Dictionary<string,string>(common) { ["EXTNAME"]=$"'{name}'" };
+        if (name == "STAT") cards["BUNIT"] = badStatUnit ? "'bad'" : "'10**(-40)angstrom**(-2).cm**(-4).erg**(2).s**(-2)'";
+        if (name == shiftedExtension) cards["CRPIX1"] = "19";
         WriteHdu(fs, cards, values, -32);
     }
     private static void WriteHdu(Stream fs, Dictionary<string,string> cards, double[] values, int bitpix)
