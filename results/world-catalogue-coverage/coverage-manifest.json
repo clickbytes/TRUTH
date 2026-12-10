@@ -1,0 +1,19 @@
+{
+  "protocol": "P-0023",
+  "source": "NASA Exoplanet Archive TAP / spectra",
+  "query": "SELECT pl_name,spec_type,bibcode,authors,num_datapoints,instrument,facility,minwavelng,maxwavelng,mintranmid,maxtranmid,note,spec_path FROM spectra ORDER BY pl_name,spec_type,bibcode,spec_path",
+  "inputFileName": "nasa-spectra.csv",
+  "inputSha256": "8d3e9b0fdef5a582055b8c6cac5f45170cb9bec2b090e880580cf796f930eff2",
+  "inputRecordCount": 1898,
+  "seedFileName": "seed.json",
+  "seedSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
+  "outputFileName": "coverage-registry.json",
+  "outputSha256": "63e3cfb1f2496ebc1b26c8bfbb62b8be01b9ffaf97e98a6f768c9806c98201cd",
+  "outputRecordCount": 100,
+  "stateCounts": {
+    "control_out_of_domain": 6,
+    "metadata_present": 5,
+    "no_exact_name_match": 89
+  },
+  "snapshotRowExclusions": []
+}

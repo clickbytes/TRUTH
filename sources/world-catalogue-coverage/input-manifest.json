@@ -1,0 +1,22 @@
+{
+  "byteCount": 466321,
+  "format": "csv",
+  "httpStatus": 200,
+  "inputFileName": "nasa-spectra.csv",
+  "query": "SELECT pl_name,spec_type,bibcode,authors,num_datapoints,instrument,facility,minwavelng,maxwavelng,mintranmid,maxtranmid,note,spec_path FROM spectra ORDER BY pl_name,spec_type,bibcode,spec_path",
+  "requestUrl": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Cspec_type%2Cbibcode%2Cauthors%2Cnum_datapoints%2Cinstrument%2Cfacility%2Cminwavelng%2Cmaxwavelng%2Cmintranmid%2Cmaxtranmid%2Cnote%2Cspec_path+FROM+spectra+ORDER+BY+pl_name%2Cspec_type%2Cbibcode%2Cspec_path&format=csv",
+  "responseHeaders": {
+    "cf-cache-status": "DYNAMIC",
+    "cf-ray": "a67ff04e780fc04a-WAW",
+    "connection": "close",
+    "content-type": "text/plain",
+    "date": "Thu, 10 Dec 2026 23:13:12 GMT",
+    "server": "cloudflare",
+    "transfer-encoding": "chunked",
+    "vary": "accept-encoding"
+  },
+  "retrievedUtc": "2026-12-10T23:13:10.908881Z",
+  "selectionRun": false,
+  "sha256": "8d3e9b0fdef5a582055b8c6cac5f45170cb9bec2b090e880580cf796f930eff2",
+  "source": "NASA Exoplanet Archive TAP / Atmospheric Spectroscopy"
+}
