@@ -5,6 +5,7 @@
     <Project Path="src/Truth.Core/Truth.Core.csproj" />
   </Folder>
   <Folder Name="/analysis/">
+    <Project Path="analysis/NativeCutout/NativeCutout.csproj" />
     <Project Path="analysis/NativeDownload/Truth.NativeDownload.csproj" />
     <Project Path="analysis/Truth.CentroidBaseline/Truth.CentroidBaseline.csproj" />
     <Project Path="analysis/Truth.PilotReport/Truth.PilotReport.csproj" />

@@ -1,0 +1,33 @@
+{
+  "schema": "truth-p0009-acquisition-lock-v1",
+  "protocol": "P-0009",
+  "sourcePublisher": "Canadian Astronomy Data Centre",
+  "sourceUrl": "https://www.canfar.net/storage/vault/file/phangs/RELEASES/PHANGS-MUSE/DR1.0/DATACUBES/NGC0628_PHANGS_DATACUBE_native.fits",
+  "sourceFilename": "NGC0628_PHANGS_DATACUBE_native.fits",
+  "parentBytes": 68155401600,
+  "productId": "ADP.2021-07-16T10:20:56.339",
+  "target": "NGC0628-P1",
+  "instrument": "MUSE",
+  "dataShapeXYZ": [1412, 1426, 3761],
+  "dataUnit": "10**(-20)angstrom**(-1).cm**(-2).erg.s**(-1)",
+  "statUnit": "10**(-40)angstrom**(-2).cm**(-4).erg**(2).s**(-2)",
+  "spectralAxis": "AWAV",
+  "spectralFrame": "BARYCENT",
+  "spectralUnit": "Angstrom",
+  "spectralStepAngstrom": 1.25,
+  "spatialStepArcsec": 0.2,
+  "cutout": {
+    "acceptedSha256": "1bf7c73b8353f36856452b97f70bffd68a83a760fd3bd50227b16f597d6b2117",
+    "shapeXYZ": [35, 35, 57],
+    "identityHeader": {
+      "OBJECT": "NGC0628-P1",
+      "INSTRUME": "MUSE",
+      "SPECSYS": "BARYCENT"
+    }
+  },
+  "parentDataHeaderBlocks": [
+    { "name": "DATA-header-0.bin", "bytes": 2880, "sha256": "c677ee9bec66921520ffc4bc41a9e1cf6ba4443b25b90a4bf13b8263abf7713e" },
+    { "name": "DATA-header-1.bin", "bytes": 2880, "sha256": "ce39036509d0ddeb496ad347a782f983166658810c879f55c807ada619de9eb1" }
+  ],
+  "parentHeaderSemantics": "Product-level identity and WCS metadata copied from the CADC parent header; no claim of byte identity with the ESO full cube."
+}

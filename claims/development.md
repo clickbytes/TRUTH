@@ -33,3 +33,11 @@ These records track bounded results and their dependencies. Each scientific road
 **Scope and status.** Synthetic development evaluation. The ordinary spectrograph and the simultaneous-reference arm shared 512 training draws, followed by 512 disjoint evaluation draws. Both had the same opportunity to learn from the bounded source distribution. The exploratory paired 95% interval for the calibrated difference was 0.00231 to 0.00930 FWHM. Changes in source population, baseline strength, detector noise or reference correlation can change the comparison. [Frozen design](../protocols/P-0005.md) · [Coefficients, data provenance and full results](../iterations/I-0006.md)
 
 **Falsifier and reproduction.** A different result from the frozen coefficients, same paired observations and stated RMSE definition would refute the numerical claim. After building the root solution, run `dotnet run --no-build -c Release --project analysis/Truth.CentroidBaseline -- audit --run results/P-0005-development-001`. The next comparison needs an independently calibrated pixel-level estimator.
+
+## C-0005 · Reproducible extraction of an archival spectrum
+
+**Statement.** For the fixed NGC 628 aperture, two implementations selected the same 705 spatial pixels in each of 57 native channels and reproduced the per-channel flux-density sums and diagonal variance sums within the registered tolerances.
+
+**Scope and evidence.** One archival PHANGS-MUSE DR1 mosaic retrieved from the CADC release, a 3 arcsec radius and 6550–6620 Å barycentric air wavelengths. All selected samples passed the registered validity checks. The independent reduction shares the underlying astronomical observation. Covariance and systematic calibration uncertainties remain open. [Estimator](../protocols/P-0008.md) · [Data lineage, uncertainty and reproduction commands](../iterations/I-0010.md)
+
+**Falsifier.** A membership, count, flux or variance discrepancy outside the frozen tolerances on the locked cutout refutes the extraction comparison. [Frozen acquisition identity](../sources/P-0009-cutout-lock.json) · [Independent results](../results/P-0009/reference.json)

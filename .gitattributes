@@ -9,3 +9,5 @@
 *.tsv text eol=lf
 protocols/*.md text eol=lf
 *.gz binary
+# The independent replay records the original byte hash of this range manifest.
+results/P-0009/ranges.json -text
