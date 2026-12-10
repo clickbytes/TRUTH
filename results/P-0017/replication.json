@@ -1,0 +1,16 @@
+{
+  "protocol": "P-0017",
+  "mode": "network",
+  "outcome": "passed",
+  "rangesVerified": 182,
+  "payloadBytes": 24677739,
+  "fitsSha256": "1bf7c73b8353f36856452b97f70bffd68a83a760fd3bd50227b16f597d6b2117",
+  "spectrumNormalizedSha256": "a7a6b21c375dd5c8f295a8971bcd835572f696ba2af0e51cb7077e64bb48634b",
+  "lastModified": "2021-08-17T12:14:25+00:00",
+  "startUtc": "2026-12-10T22:01:09.892868\u002B00:00",
+  "finishedUtc": "2026-12-10T22:01:31.649415\u002B00:00",
+  "parentApertureCoordinatesSha256": "7e8f12afdc6c02f54d83c5f8f188f956d4cc57221fc2a77ed6d54b4327ff9bfb",
+  "channels": 57,
+  "normalizedSpectrumIdentical": true,
+  "dotnet": "10.0.14"
+}
