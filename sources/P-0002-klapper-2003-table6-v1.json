@@ -1,0 +1,13 @@
+{
+  "schema": "truth-p0002-input-v1",
+  "source": "Klapper et al. 2003, ApJ 582, 262-268, Table 6, J=0 row",
+  "doi": "10.1086/344615",
+  "evidence": "fit-derived predicted rotational frequencies; not direct observations",
+  "transition": "neutral CO X 1Sigma+, v=0, J=1<-0",
+  "unit": "MHz",
+  "c12o16": 115271.202,
+  "c13o16": 110201.354,
+  "each_standard_uncertainty_less_than_mhz": 0.001,
+  "covariance": null,
+  "raw_pdf_sha256": "cb83ccf9fa822cda3fd9aace74f2d2de405b450476171996999b6598417fe101"
+}

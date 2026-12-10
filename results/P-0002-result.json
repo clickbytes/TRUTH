@@ -1,0 +1,13 @@
+{
+  "schema": "truth-p0002-result-v1",
+  "inputSha256": "8c05bdb15e3ac562a51e55e0481eba4333a1a62df00ec0f62bbc1636863a2f12",
+  "model": "fixed bond rigid rotor, nominal isotope masses",
+  "sourceClass": "fit-derived prediction; not direct observation",
+  "modelRatio": 0.956043956043956,
+  "sourceRatio": 0.9560180868071455,
+  "signedModelMinusSource": 0.00002586923681047182,
+  "fractionalModelErrorPpm": 27.059359197778576,
+  "standardUncertaintyLowerBoundInclusive": 0,
+  "standardUncertaintyUpperBoundExclusive": 1.696883569243206e-8,
+  "uncertaintyNote": "First-order bound for arbitrary correlation, using only each quoted strict 1-sigma upper bound; covariance and exact uncertainties unavailable."
+}

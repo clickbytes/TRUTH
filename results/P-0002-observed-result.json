@@ -1,0 +1,12 @@
+{
+  "schema": "truth-p0002-observed-result-v1",
+  "inputSha256": "138e3e8c10721ab3b4ca9e55be9e138774b34d7ac1bade6b9c5ebd60447ef85b",
+  "centroidMHz": 110201.35419333332,
+  "sourceRatio": 0.9560180884843494,
+  "rigidRotorRatio": 0.956043956043956,
+  "signedModelMinusSource": 2.5867559606540524e-05,
+  "fractionalModelErrorPpm": 27.05760478605157,
+  "conditionalRatioStandardUncertaintyMin": 1.074598704744456e-08,
+  "conditionalRatioStandardUncertaintyMax": 2.242858116723752e-08,
+  "uncertaintyNote": "First-order range for arbitrary valid correlations, conditional on treating NIST 0.002 MHz as one standard uncertainty; NIST uncertainty type not established."
+}

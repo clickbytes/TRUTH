@@ -1,0 +1,13 @@
+{
+  "schema": "truth-p0002-observed-manifest-v1",
+  "protocol": "protocols/P-0002.md at preregistration f66a056",
+  "command": "dotnet run analysis/P-0002-observed.cs -- sources/P-0002-observed-v1.json",
+  "environment": { "sdk": "10.0.403", "sdkCommit": "5a2162bea6", "runtime": "10.0.14", "rid": "win-x64", "osVersion": "10.0.19044", "externalPackages": [] },
+  "c13RawPdfSha256": "1b1d8dacba5ff356780f72e648ee50f05a7fb841a782472fa5ac45b677f9a872",
+  "nistRawResponseSha256": "86e3306686e7d403dbc2cdd15319d965d2f264452b1ff712c78986872f7de54e",
+  "nistCanonicalExtractSha256": "d6ddfe00d409333de5238111d7fb6bec2cd97b54c2e761e09b7b3bfd627013be",
+  "inputSha256": "138e3e8c10721ab3b4ca9e55be9e138774b34d7ac1bade6b9c5ebd60447ef85b",
+  "scriptSha256": "0d0063f347dfbb66b1c6f477b7c2821efadab5049af1e84e040a4afd804d2b99",
+  "resultSha256": "ad7a527a8f30c3fad8b93a73d9dfd7aba7542f25648dbc9d4a7d10553c83cf15",
+  "status": "single public laboratory-data comparison; covariance and NIST uncertainty type unresolved; independent replication open"
+}
