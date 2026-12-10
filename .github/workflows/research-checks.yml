@@ -31,4 +31,5 @@ jobs:
       - run: dotnet run --no-build -c Release --project tests/Truth.ArchiveChecks
       - run: dotnet run --no-build -c Release --project analysis/NativeDownload -- self-test
       - run: dotnet run --no-build -c Release --project analysis/NativeCutout -- --selftest
+      - run: dotnet run --file analysis/LineRecovery.cs -- results/P-0009/spectrum.json runs/ci-line-recovery 2 sources/P-0014-reference.json
       - run: dotnet run --no-build -c Release --project analysis/Truth.CentroidBaseline -- audit --run results/P-0005-development-001
