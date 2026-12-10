@@ -11,7 +11,7 @@ var shiftedResult = Evaluate(shifted);
 bool advance = stationaryResult.VersusPooled.Lower > 0 && shiftedResult.VersusPooled.Mean >= -.02;
 using var output = File.Open(args[0], FileMode.CreateNew);
 JsonSerializer.Serialize(output, new Report("P-0019", "synthetic", seeds, exploration, visits,
-    stationaryResult, shiftedResult, advance), ReportJson.Default.Report);
+    stationaryResult, shiftedResult, advance), new ReportJson(new JsonSerializerOptions(ReportJson.Default.Options) { NewLine = "\n" }).Report);
 output.WriteByte(10);
 
 Scenario Evaluate(double[,] probabilities)

@@ -42,7 +42,7 @@ for (int i = 0; i < blobs.Length; i++)
 
 using var output = File.Open(args[1], FileMode.CreateNew);
 JsonSerializer.Serialize(output, new Audit("P-0020", "a86e7747d311f8a61c598bc336e93761c5439428", 1331,
-    windows.Select(window => new[] { window.Lower, window.Upper }).ToArray(), visits), AuditJson.Default.Audit);
+    windows.Select(window => new[] { window.Lower, window.Upper }).ToArray(), visits), new AuditJson(new JsonSerializerOptions(AuditJson.Default.Options) { NewLine = "\n" }).Audit);
 output.WriteByte(10);
 
 record Audit(string Protocol, string SourceCommit, int JwstProgramme, double[][] WindowsMicrometres, List<Visit> Visits);
