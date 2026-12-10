@@ -1,0 +1,211 @@
+{
+  "timestampUtc": "2026-12-10T20:34:48.9473636Z",
+  "command": "rtk dotnet run --project analysis/Truth.Acceleration/Truth.Acceleration.csproj -c Release -- --benchmark",
+  "runtime": ".NET 10.0.14",
+  "os": "Microsoft Windows 10.0.19044",
+  "architecture": "X64",
+  "logicalProcessors": 16,
+  "accelerator": "NVIDIA GeForce RTX 3070 Ti",
+  "dependencies": {
+    "ILGPU": "1.5.3",
+    "ILGPU_Algorithms": "1.5.3",
+    "lockFile": "analysis/Truth.Acceleration/packages.lock.json"
+  },
+  "sourceProfile": "analysis/Truth.Profile/Spectrograph.cs",
+  "fp64": "confirmed by FP64 kernels compiling, executing and matching CPU reference",
+  "workload": {
+    "configs": 414,
+    "repeatsPerConfig": 4,
+    "trials": 1656,
+    "armsPerConfig": {
+      "A": 138,
+      "B": 138,
+      "C": 138
+    },
+    "bins": 241,
+    "channels": 2,
+    "pixelModel": "deterministic expected photon counts; no Poisson sample, calibration solve, or full application pipeline",
+    "arrayBytes": {
+      "flux": 105984,
+      "shifts": 13248,
+      "mixes": 13248,
+      "arms": 6624,
+      "expectedCube": 6385536,
+      "lineFits": 105984
+    },
+    "sha256": {
+      "flux": "1B2982AA58BFCCEC01B63F6C86CD80DF026056941EF7A5C7C099A61943D6DE9B",
+      "shifts": "F86552ADEAA66EE37F462F1397608952CC61E9C52A5F1E395A75A5DB4227C1BA",
+      "mixes": "6512AB07B34A741949A95330DF266948DFBE18DEEC523E8AF28B1FB77752035C",
+      "arms": "E351C8470F3D39A406BBFA3614A2A4B5B4685F33E04AD1277D46DED3D1A9CB09"
+    }
+  },
+  "numericCheck": {
+    "maxExpectedPixel": 20362.953784570283,
+    "tolerance": 2.0362953784570283E-06,
+    "gpuForwardMaxAbsError": 5.093170329928398E-11,
+    "cpuReuseMaxAbsError": 5.4569682106375694E-12,
+    "gpuFitMaxAbsError": 1.4551915228366852E-10,
+    "cpuFitReuseMaxAbsError": 5.820766091346741E-11,
+    "cpuFitParallelMaxAbsError": 5.820766091346741E-11,
+    "tolerancePass": true
+  },
+  "contextAcceleratorInitMs": 217.3593,
+  "setupAllocLoadMs": 214.0476,
+  "coldKernelCompileFirstLaunchMs": 76.5165,
+  "timing": {
+    "repeats": 10,
+    "cpuForwardReference": {
+      "Mean": 28.7104,
+      "P50": 28.415,
+      "P05": 28.3078,
+      "P95": 31.0435,
+      "Min": 28.3078,
+      "Max": 31.0435,
+      "Samples": [
+        28.3078,
+        28.315,
+        28.3596,
+        28.4091,
+        28.415,
+        28.4583,
+        28.504,
+        28.5045,
+        28.7872,
+        31.0435
+      ]
+    },
+    "cpuForwardProfileReuse": {
+      "Mean": 15.942339999999998,
+      "P50": 15.927,
+      "P05": 15.861,
+      "P95": 16.1026,
+      "Min": 15.861,
+      "Max": 16.1026,
+      "Samples": [
+        15.861,
+        15.8691,
+        15.8743,
+        15.915,
+        15.927,
+        15.9301,
+        15.9457,
+        15.9491,
+        16.0495,
+        16.1026
+      ]
+    },
+    "cpuFitReference": {
+      "Mean": 81.87722,
+      "P50": 81.5183,
+      "P05": 81.4832,
+      "P95": 83.8789,
+      "Min": 81.4832,
+      "Max": 83.8789,
+      "Samples": [
+        81.4832,
+        81.4984,
+        81.5028,
+        81.5152,
+        81.5183,
+        81.5361,
+        81.6885,
+        81.8561,
+        82.2947,
+        83.8789
+      ]
+    },
+    "cpuFitReusedWeights": {
+      "Mean": 13.46399,
+      "P50": 13.6719,
+      "P05": 11.8199,
+      "P95": 14.0321,
+      "Min": 11.8199,
+      "Max": 14.0321,
+      "Samples": [
+        11.8199,
+        12.3061,
+        13.6283,
+        13.6662,
+        13.6719,
+        13.8002,
+        13.8549,
+        13.8955,
+        13.9648,
+        14.0321
+      ]
+    },
+    "cpuFitParallelReusedWeights": {
+      "Mean": 13.491480000000001,
+      "P50": 13.1269,
+      "P05": 11.5985,
+      "P95": 16.1605,
+      "Min": 11.5985,
+      "Max": 16.1605,
+      "Samples": [
+        11.5985,
+        11.8397,
+        12.0667,
+        12.7963,
+        13.1269,
+        13.4462,
+        13.5996,
+        15.0766,
+        15.2038,
+        16.1605
+      ]
+    },
+    "gpuTransferLaunchReadback": {
+      "Mean": 66.93939999999999,
+      "P50": 66.6181,
+      "P05": 66.1817,
+      "P95": 68.2001,
+      "Min": 66.1817,
+      "Max": 68.2001,
+      "Samples": [
+        67.7183,
+        66.3127,
+        66.4556,
+        68.2001,
+        66.6181,
+        66.3953,
+        67.4802,
+        67.0084,
+        67.0236,
+        66.1817
+      ]
+    },
+    "gpuKernelLaunchSync": {
+      "Mean": 65.71872,
+      "P50": 65.4088,
+      "P05": 65.1042,
+      "P95": 66.7488,
+      "Min": 65.1042,
+      "Max": 66.7488,
+      "Samples": [
+        65.1831,
+        66.0079,
+        66.6224,
+        65.4088,
+        65.4521,
+        66.7488,
+        65.1585,
+        65.3123,
+        66.1891,
+        65.1042
+      ]
+    }
+  },
+  "timingNotes": {
+    "perMethodWarmups": 1,
+    "timedSamplesPerMethod": 10,
+    "gpuTransferAndKernelSamplesPairedInAlternatingOrder": true,
+    "cpuInputsAndOutputsReused": true,
+    "cpuWeightMatrixAllocatedInsideReusedWeightCalls": true,
+    "gpuDeviceBuffersAllocatedOnceAndReused": true,
+    "gpuTransferIncludesInputsAndReadback": true,
+    "gpuKernelIncludesThreeLaunchesAndSync": true,
+    "allocationKernelLoadAndInitialInputUploadsSeparate": true,
+    "realDetectedPhotonArrays": false
+  }
+}
