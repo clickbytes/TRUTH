@@ -95,7 +95,7 @@ def main() -> None:
         if row["log10_N_HI_cm-2"] is None:
             reason.append("missing_or_nonfinite_log_column")
         row["eligibility_reason"] = ";".join(reason)
-        row["eligible_uncensored_point"] = not reason
+        row["eligible_numeric_reported_value_used_as_point_assumption"] = not reason
         key = f"P-0021|20261211|{row['target_id']}".encode("utf-8")
         row["split_sha256"] = hashlib.sha256(key).hexdigest()
         row["split"] = "holdout" if int(row["split_sha256"][:16], 16) < holdout_cutoff else "train"
@@ -170,7 +170,7 @@ def main() -> None:
         writer.writeheader()
         writer.writerows(endpoint_rows)
 
-    eligible = [r for r in rows if r["eligible_uncensored_point"]]
+    eligible = [r for r in rows if r["eligible_numeric_reported_value_used_as_point_assumption"]]
     train = [r for r in eligible if r["split"] == "train"]
     holdout = [r for r in eligible if r["split"] == "holdout"]
     scoring = {"status": "not_scored", "reason": None}
@@ -276,7 +276,7 @@ def main() -> None:
             "unique_target_ids": len(set(names)),
             "finite_positive_distance_rows": len(valid_distances),
             "valid_distance_and_direction_rows": len(valid_directions),
-            "eligible_uncensored_point_rows": len(eligible),
+            "eligible_numeric_reported_rows_used_as_points": len(eligible),
             "explicit_limit_rows_flagged_in_source": 0,
             "nonfinite_or_masked_log_column_rows": sum(r["log10_N_HI_cm-2"] is None for r in rows),
             "reported_column_uncertainty_rows": int(len(uncertainty)),
@@ -290,6 +290,7 @@ def main() -> None:
         "endpoint_definition": "Published star endpoint at d<=R from Sun; more distant path crossings excluded. Coverage is sampled angular endpoint coverage, not gas density.",
         "endpoint_coverage": coverage,
         "prediction_target_and_unit": "published log10 N(HI)/cm^-2, dex",
+        "point_value_handling": "All finite numeric table entries are used as reported point values because the pinned paper/table calls them N(HI) measurements and has no censoring flag; the source does not prove that no underlying literature fit was censored. No values are converted from an identified limit.",
         "predictive_comparison": scoring,
         "limitations": [
             "Table values compile measurements from many sources and instruments; reported statistical uncertainties may omit systematics and medium-resolution fit uncertainties may be underestimated, as discussed in the paper.",
