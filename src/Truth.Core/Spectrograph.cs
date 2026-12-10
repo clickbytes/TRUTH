@@ -83,16 +83,35 @@ public static class Spectrograph
         double[] a = new double[Bins], b = new double[Bins];
         double scale = scene.Photons * (0.95 - refFraction) / truth.Totals.Sum();
         double mix = 0.5 * Math.Exp(-0.5 * scene.SeparationFwhm * scene.SeparationFwhm);
-        for (int region = 0; region < 2; region++)
+        // Both regions have the same spectral centers and LSF. Keep the original
+        // per-bin sum order (all four lines of region zero, then region one).
+        Span<double> density = stackalloc double[4 * Bins];
         for (int line = 0; line < 4; line++)
         for (int i = 0; i < Bins; i++)
         {
             double dx = (Axis[i] - Centers[line] - truth.IntrinsicShift - scienceShift) / Sigma;
-            double density = Math.Exp(-0.5 * dx * dx) / (Sigma * Math.Sqrt(2 * Math.PI)) * 0.1;
-            double rate = scale * truth.RegionFlux[region][line] * density;
-            if (arm != Arm.C) a[i] += rate;
-            else if (region == 0) { a[i] += rate * (1 - mix); b[i] += rate * mix; }
-            else { a[i] += rate * mix; b[i] += rate * (1 - mix); }
+            density[line * Bins + i] = Math.Exp(-0.5 * dx * dx) / (Sigma * Math.Sqrt(2 * Math.PI)) * 0.1;
+        }
+        for (int region = 0; region < 2; region++)
+        for (int line = 0; line < 4; line++)
+        {
+            double flux = scale * truth.RegionFlux[region][line];
+            var profile = density.Slice(line * Bins, Bins);
+            if (arm == Arm.C)
+            {
+                double weightA = region == 0 ? 1 - mix : mix;
+                double weightB = region == 0 ? mix : 1 - mix;
+                for (int i = 0; i < Bins; i++)
+                {
+                    double rate = flux * profile[i];
+                    a[i] += rate * weightA;
+                    b[i] += rate * weightB;
+                }
+            }
+            else
+            {
+                for (int i = 0; i < Bins; i++) a[i] += flux * profile[i];
+            }
         }
         if (!noiseless)
         for (int i = 0; i < Bins; i++) { a[i] = shotRng.Poisson(a[i]); b[i] = shotRng.Poisson(b[i]); }
@@ -110,20 +129,18 @@ public static class Spectrograph
             observation.Lamp + blend * (observation.Reference - observation.Lamp);
 
         double[] integrated = new double[4], regional = new double[8];
-        for (int channel = 0; channel < 2; channel++)
+        for (int line = 0; line < 4; line++)
         {
-            double[] pixels = channel == 0 ? observation.A : observation.B;
-            for (int line = 0; line < 4; line++)
+            double center = Centers[line] + shiftEstimate, countA = 0, countB = 0;
+            for (int i = 0; i < Bins; i++)
             {
-                double center = Centers[line] + shiftEstimate, count = 0;
-                for (int i = 0; i < Bins; i++)
-                {
-                    double w = Math.Exp(-0.5 * Math.Pow((Axis[i] - center) / (2 * Sigma), 2));
-                    count += pixels[i] * w;
-                }
-                regional[channel * 4 + line] = count;
-                integrated[line] += count;
+                double w = Math.Exp(-0.5 * Math.Pow((Axis[i] - center) / (2 * Sigma), 2));
+                countA += observation.A[i] * w;
+                countB += observation.B[i] * w;
             }
+            regional[line] = countA;
+            regional[4 + line] = countB;
+            integrated[line] = countA + countB;
         }
         bool contrastIdentifiable = 1 - Math.Exp(-0.5 * scene.SeparationFwhm * scene.SeparationFwhm) >= 0.1;
         if (arm == Arm.C && contrastIdentifiable)

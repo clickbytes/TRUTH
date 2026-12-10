@@ -1,0 +1,12 @@
+{
+  "variant": "candidate",
+  "cliHash": "50359152aa355377a539534bd086fc01d6bf0cc79af0d4c8cc41d8e31bd299c8",
+  "modelHash": "53f78884ef79ccd872adb74829f691bcb678a98502dfd670836d7e45347ffe51",
+  "configHash": "e51ee185ebad9a791537f052baa7d63c3e928e6b5d9785a1649a72ea5f465f89",
+  "expectedTrials": 13248,
+  "fileBytes": 12324374,
+  "trialsSha256": "fa5fbd497ff8cbbe6aeb8131cb9d7676c843328ef78460ba194fec13e2f59515",
+  "framework": ".NET 10.0.14",
+  "operatingSystem": "Microsoft Windows 10.0.19044",
+  "architecture": "X64"
+}
