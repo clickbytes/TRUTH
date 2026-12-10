@@ -1,0 +1,121 @@
+param(
+    [string] $AppProject = 'src/Truth.Catalogue/Truth.Catalogue.csproj',
+    [string] $Seed = 'sources/world-catalogue/seed.json',
+    [string] $RunRoot = 'runs'
+)
+
+$ErrorActionPreference = 'Stop'
+$project = (Resolve-Path -LiteralPath $AppProject).Path
+$seedPath = (Resolve-Path -LiteralPath $Seed).Path
+$run = [IO.Directory]::CreateDirectory((Join-Path $RunRoot ('catalogue-check-' + [Guid]::NewGuid().ToString('N')))).FullName
+$database = Join-Path $run 'catalogue.db'
+$listener = [Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback, 0)
+$listener.Start()
+$port = $listener.LocalEndpoint.Port
+$listener.Stop()
+$base = "http://127.0.0.1:$port"
+$http = [Net.Http.HttpClient]::new()
+$http.Timeout = [TimeSpan]::FromSeconds(5)
+$server = $null
+
+function Assert-Equal($Actual, $Expected, [string] $Label) {
+    if ($Actual -ne $Expected) {
+        throw "$Label expected $Expected, got $Actual"
+    }
+}
+
+function Start-Catalogue {
+    $start = [Diagnostics.ProcessStartInfo]::new('dotnet')
+    foreach ($argument in @('run', '--no-build', '-c', 'Release', '--project', $project, '--', '--seed', $seedPath, '--db', $database)) {
+        $start.ArgumentList.Add($argument)
+    }
+    $start.UseShellExecute = $false
+    $start.Environment['TRUTH_CATALOGUE_URL'] = $base
+    $script:server = [Diagnostics.Process]::Start($start)
+    $deadline = [DateTime]::UtcNow.AddSeconds(25)
+    while ([DateTime]::UtcNow -lt $deadline) {
+        if ($server.HasExited) { throw "Catalogue server exited with $($server.ExitCode)." }
+        try {
+            $health = Invoke-RestMethod "$base/api/health" -TimeoutSec 2
+            if ($health.status -eq 'ok') { return }
+        }
+        catch { Start-Sleep -Milliseconds 200 }
+    }
+    throw 'Catalogue startup timed out.'
+}
+
+function Stop-Catalogue {
+    if ($null -ne $server) {
+        if (!$server.HasExited) {
+            $server.Kill($true)
+            if (!$server.WaitForExit(5000)) { throw 'Catalogue process did not stop.' }
+        }
+        $server.Dispose()
+        $script:server = $null
+    }
+}
+
+function Send-Json([string] $Path, $Payload) {
+    $json = ConvertTo-Json -InputObject $Payload -Depth 10 -Compress
+    $body = [Net.Http.StringContent]::new($json, [Text.Encoding]::UTF8, 'application/json')
+    return $http.PostAsync("$base$Path", $body)
+}
+
+try {
+    Start-Catalogue
+    $initial = Invoke-RestMethod "$base/api/catalogue"
+    Assert-Equal $initial.revision 1 'Initial revision'
+    Assert-Equal $initial.objects.Count 100 'Initial count'
+    Assert-Equal (@($initial.objects.id | Sort-Object -Unique).Count) 100 'Unique initial IDs'
+    Assert-Equal (Invoke-WebRequest "$base/").StatusCode 200 'Browser entry point'
+    $target = ($initial.objects | Where-Object kind -eq 'exoplanet' | Select-Object -Last 1).id
+    $proposalIds = @()
+    foreach ($i in 1..2) {
+        $payload = @{
+            requestId = "submit-$i"
+            actor = "test-agent-$i"
+            expectedRevision = 1
+            outgoingId = $target
+            incoming = @{ id = "test-candidate-$i"; name = "Test candidate $i"; kind = 'exoplanet'
+                          host = 'Test host'; distancePc = 12; sourceUrl = 'https://example.org/fixture'; role = 'fixture' }
+            reason = 'Synthetic transaction fixture'
+        }
+        $reply = (Send-Json '/api/proposals' $payload).GetAwaiter().GetResult()
+        Assert-Equal ([int]$reply.StatusCode) 201 'Submit'
+        $created = $reply.Content.ReadAsStringAsync().GetAwaiter().GetResult() | ConvertFrom-Json
+        $proposalIds += $created.id
+        $repeat = (Send-Json '/api/proposals' $payload).GetAwaiter().GetResult()
+        Assert-Equal (($repeat.Content.ReadAsStringAsync().GetAwaiter().GetResult() | ConvertFrom-Json).id) $created.id 'Submission idempotency'
+        $payload.reason = 'Conflicting payload with the same request ID'
+        Assert-Equal ([int](Send-Json '/api/proposals' $payload).GetAwaiter().GetResult().StatusCode) 409 'Mismatched idempotent retry'
+    }
+    $pending = @()
+    $decisions = @()
+    foreach ($i in 0..1) {
+        $path = "/api/proposals/$($proposalIds[$i])/decision"
+        $decision = @{ requestId = "decision-$i"; expectedRevision = 1; approve = $true; actor = 'test-reviewer'; reason = 'Race fixture' }
+        $decisions += @{ path = $path; body = $decision }
+        $pending += Send-Json $path $decision
+    }
+    $codes = @($pending | ForEach-Object { [int]$_.GetAwaiter().GetResult().StatusCode })
+    Assert-Equal (($codes | Sort-Object) -join ',') '200,409' 'Concurrent decisions'
+    $winner = [Array]::IndexOf($codes, 200)
+    Assert-Equal ([int](Send-Json $decisions[$winner].path $decisions[$winner].body).GetAwaiter().GetResult().StatusCode) 200 'Decision retry'
+    $published = Invoke-RestMethod "$base/api/catalogue"
+    Assert-Equal $published.revision 2 'Published revision'
+    Assert-Equal $published.objects.Count 100 'Published count'
+    Assert-Equal (@($published.objects | Where-Object id -eq $target).Count) 0 'Outgoing object'
+    $history = Invoke-RestMethod "$base/api/revisions/1"
+    Assert-Equal ($history.objects.id -join ',') ($initial.objects.id -join ',') 'Immutable initial revision'
+    Stop-Catalogue
+    Start-Catalogue
+    $reopened = Invoke-RestMethod "$base/api/catalogue"
+    Assert-Equal ($reopened.objects.id -join ',') ($published.objects.id -join ',') 'Database recovery'
+    $events = Invoke-RestMethod "$base/api/audit"
+    Assert-Equal (@($events | Where-Object event -eq 'proposal.approved').Count) 1 'Audit of approval'
+    Write-Output "PASS 100 unique objects, immutable history, conflicting approvals, idempotency and process restart. Artifacts at $run"
+}
+finally {
+    Stop-Catalogue
+    $http.Dispose()
+}
