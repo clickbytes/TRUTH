@@ -10,6 +10,7 @@ public sealed record CatalogueObject(
     string? Role);
 
 public sealed record CatalogueSnapshot(int Revision, DateTimeOffset CreatedUtc, IReadOnlyList<CatalogueObject> Objects);
+public sealed record ReserveEntry(CatalogueObject Object, string Status, string Reason, IReadOnlyList<string> Provenance);
 public sealed record Proposal(
     string Id,
     string RequestId,
