@@ -1,0 +1,902 @@
+[
+  {
+    "id": "solar-system:earth",
+    "name": "Earth",
+    "kind": "planet",
+    "host": "Sun",
+    "distancePc": null,
+    "sourceUrl": "https://science.nasa.gov/earth/",
+    "role": "reference world"
+  },
+  {
+    "id": "solar-system:venus",
+    "name": "Venus",
+    "kind": "planet",
+    "host": "Sun",
+    "distancePc": null,
+    "sourceUrl": "https://science.nasa.gov/venus/",
+    "role": "terrestrial comparison world"
+  },
+  {
+    "id": "solar-system:mars",
+    "name": "Mars",
+    "kind": "planet",
+    "host": "Sun",
+    "distancePc": null,
+    "sourceUrl": "https://science.nasa.gov/mars/",
+    "role": "terrestrial comparison world"
+  },
+  {
+    "id": "solar-system:titan",
+    "name": "Titan",
+    "kind": "moon",
+    "host": "Saturn",
+    "distancePc": null,
+    "sourceUrl": "https://science.nasa.gov/saturn/moons/titan/",
+    "role": "methane interpretation target"
+  },
+  {
+    "id": "solar-system:europa",
+    "name": "Europa",
+    "kind": "moon",
+    "host": "Jupiter",
+    "distancePc": null,
+    "sourceUrl": "https://science.nasa.gov/jupiter/jupiter-moons/europa/",
+    "role": "icy-moon comparison target"
+  },
+  {
+    "id": "solar-system:enceladus",
+    "name": "Enceladus",
+    "kind": "moon",
+    "host": "Saturn",
+    "distancePc": null,
+    "sourceUrl": "https://science.nasa.gov/saturn/moons/enceladus/",
+    "role": "plume measurement target"
+  },
+  {
+    "id": "nasa-exoplanet-archive:TRAPPIST-1 e",
+    "name": "TRAPPIST-1 e",
+    "kind": "exoplanet",
+    "host": "TRAPPIST-1",
+    "distancePc": 12.42988881,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1%20e",
+    "role": "preselected spectroscopy target"
+  },
+  {
+    "id": "nasa-exoplanet-archive:LHS 1140 b",
+    "name": "LHS 1140 b",
+    "kind": "exoplanet",
+    "host": "LHS 1140",
+    "distancePc": 14.9861,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/LHS%201140%20b",
+    "role": "preselected spectroscopy target"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Proxima Cen b",
+    "name": "Proxima Cen b",
+    "kind": "exoplanet",
+    "host": "Proxima Cen",
+    "distancePc": 1.30119,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima%20Cen%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 1)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Proxima Cen d",
+    "name": "Proxima Cen d",
+    "kind": "exoplanet",
+    "host": "Proxima Cen",
+    "distancePc": 1.30119,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Proxima%20Cen%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 2)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Barnard b",
+    "name": "Barnard b",
+    "kind": "exoplanet",
+    "host": "Barnard's star",
+    "distancePc": 1.82655,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 3)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Barnard c",
+    "name": "Barnard c",
+    "kind": "exoplanet",
+    "host": "Barnard's star",
+    "distancePc": 1.82655,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 4)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Barnard d",
+    "name": "Barnard d",
+    "kind": "exoplanet",
+    "host": "Barnard's star",
+    "distancePc": 1.82655,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 5)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Barnard e",
+    "name": "Barnard e",
+    "kind": "exoplanet",
+    "host": "Barnard's star",
+    "distancePc": 1.82655,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Barnard%20e",
+    "role": "nearest confirmed exoplanet by system distance (rank 6)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:eps Eri b",
+    "name": "eps Eri b",
+    "kind": "exoplanet",
+    "host": "eps Eri",
+    "distancePc": 3.2026,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/eps%20Eri%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 7)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 887 b",
+    "name": "GJ 887 b",
+    "kind": "exoplanet",
+    "host": "GJ 887",
+    "distancePc": 3.28679,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 8)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 887 c",
+    "name": "GJ 887 c",
+    "kind": "exoplanet",
+    "host": "GJ 887",
+    "distancePc": 3.28679,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 9)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 887 d",
+    "name": "GJ 887 d",
+    "kind": "exoplanet",
+    "host": "GJ 887",
+    "distancePc": 3.28679,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 10)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 887 e",
+    "name": "GJ 887 e",
+    "kind": "exoplanet",
+    "host": "GJ 887",
+    "distancePc": 3.28679,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20887%20e",
+    "role": "nearest confirmed exoplanet by system distance (rank 11)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Ross 128 b",
+    "name": "Ross 128 b",
+    "kind": "exoplanet",
+    "host": "Ross 128",
+    "distancePc": 3.37454,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Ross%20128%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 12)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Gl 725 A b",
+    "name": "Gl 725 A b",
+    "kind": "exoplanet",
+    "host": "Gl 725 A",
+    "distancePc": 3.5214,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Gl%20725%20A%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 13)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 15 A b",
+    "name": "GJ 15 A b",
+    "kind": "exoplanet",
+    "host": "GJ 15 A",
+    "distancePc": 3.56228,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%2015%20A%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 14)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 15 A c",
+    "name": "GJ 15 A c",
+    "kind": "exoplanet",
+    "host": "GJ 15 A",
+    "distancePc": 3.56228,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%2015%20A%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 15)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:tau Cet f",
+    "name": "tau Cet f",
+    "kind": "exoplanet",
+    "host": "tau Cet",
+    "distancePc": 3.60304,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/tau%20Cet%20f",
+    "role": "nearest confirmed exoplanet by system distance (rank 16)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:tau Cet g",
+    "name": "tau Cet g",
+    "kind": "exoplanet",
+    "host": "tau Cet",
+    "distancePc": 3.60304,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/tau%20Cet%20g",
+    "role": "nearest confirmed exoplanet by system distance (rank 17)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:tau Cet h",
+    "name": "tau Cet h",
+    "kind": "exoplanet",
+    "host": "tau Cet",
+    "distancePc": 3.60304,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/tau%20Cet%20h",
+    "role": "nearest confirmed exoplanet by system distance (rank 18)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:eps Ind A b",
+    "name": "eps Ind A b",
+    "kind": "exoplanet",
+    "host": "eps Ind A",
+    "distancePc": 3.63857,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/eps%20Ind%20A%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 19)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1061 b",
+    "name": "GJ 1061 b",
+    "kind": "exoplanet",
+    "host": "GJ 1061",
+    "distancePc": 3.67278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201061%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 20)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1061 c",
+    "name": "GJ 1061 c",
+    "kind": "exoplanet",
+    "host": "GJ 1061",
+    "distancePc": 3.67278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201061%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 21)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1061 d",
+    "name": "GJ 1061 d",
+    "kind": "exoplanet",
+    "host": "GJ 1061",
+    "distancePc": 3.67278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201061%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 22)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:YZ Cet b",
+    "name": "YZ Cet b",
+    "kind": "exoplanet",
+    "host": "YZ Cet",
+    "distancePc": 3.71207,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/YZ%20Cet%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 23)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:YZ Cet c",
+    "name": "YZ Cet c",
+    "kind": "exoplanet",
+    "host": "YZ Cet",
+    "distancePc": 3.71207,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/YZ%20Cet%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 24)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:YZ Cet d",
+    "name": "YZ Cet d",
+    "kind": "exoplanet",
+    "host": "YZ Cet",
+    "distancePc": 3.71207,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/YZ%20Cet%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 25)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Teegarden's Star b",
+    "name": "Teegarden's Star b",
+    "kind": "exoplanet",
+    "host": "Teegarden's Star",
+    "distancePc": 3.83078,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Teegarden%27s%20Star%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 26)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Teegarden's Star c",
+    "name": "Teegarden's Star c",
+    "kind": "exoplanet",
+    "host": "Teegarden's Star",
+    "distancePc": 3.83078,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Teegarden%27s%20Star%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 27)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Teegarden's Star d",
+    "name": "Teegarden's Star d",
+    "kind": "exoplanet",
+    "host": "Teegarden's Star",
+    "distancePc": 3.83078,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Teegarden%27s%20Star%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 28)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Kapteyn c",
+    "name": "Kapteyn c",
+    "kind": "exoplanet",
+    "host": "Kapteyn",
+    "distancePc": 3.93305,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Kapteyn%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 29)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Wolf 1061 b",
+    "name": "Wolf 1061 b",
+    "kind": "exoplanet",
+    "host": "Wolf 1061",
+    "distancePc": 4.30592,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Wolf%201061%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 30)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Wolf 1061 c",
+    "name": "Wolf 1061 c",
+    "kind": "exoplanet",
+    "host": "Wolf 1061",
+    "distancePc": 4.30592,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Wolf%201061%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 31)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Wolf 1061 d",
+    "name": "Wolf 1061 d",
+    "kind": "exoplanet",
+    "host": "Wolf 1061",
+    "distancePc": 4.30592,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Wolf%201061%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 32)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 9066 c",
+    "name": "GJ 9066 c",
+    "kind": "exoplanet",
+    "host": "GJ 9066",
+    "distancePc": 4.471,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%209066%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 33)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 674 b",
+    "name": "GJ 674 b",
+    "kind": "exoplanet",
+    "host": "GJ 674",
+    "distancePc": 4.54896,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20674%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 34)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 687 b",
+    "name": "GJ 687 b",
+    "kind": "exoplanet",
+    "host": "GJ 687",
+    "distancePc": 4.54939,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20687%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 35)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 687 c",
+    "name": "GJ 687 c",
+    "kind": "exoplanet",
+    "host": "GJ 687",
+    "distancePc": 4.54939,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20687%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 36)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 876 b",
+    "name": "GJ 876 b",
+    "kind": "exoplanet",
+    "host": "GJ 876",
+    "distancePc": 4.67517,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 37)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 876 c",
+    "name": "GJ 876 c",
+    "kind": "exoplanet",
+    "host": "GJ 876",
+    "distancePc": 4.67517,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 38)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 876 d",
+    "name": "GJ 876 d",
+    "kind": "exoplanet",
+    "host": "GJ 876",
+    "distancePc": 4.67517,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 39)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 876 e",
+    "name": "GJ 876 e",
+    "kind": "exoplanet",
+    "host": "GJ 876",
+    "distancePc": 4.67517,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20876%20e",
+    "role": "nearest confirmed exoplanet by system distance (rank 40)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1002 b",
+    "name": "GJ 1002 b",
+    "kind": "exoplanet",
+    "host": "GJ 1002",
+    "distancePc": 4.84867,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201002%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 41)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1002 c",
+    "name": "GJ 1002 c",
+    "kind": "exoplanet",
+    "host": "GJ 1002",
+    "distancePc": 4.84867,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201002%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 42)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 832 b",
+    "name": "GJ 832 b",
+    "kind": "exoplanet",
+    "host": "GJ 832",
+    "distancePc": 4.96435,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20832%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 43)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 682 b",
+    "name": "GJ 682 b",
+    "kind": "exoplanet",
+    "host": "GJ 682",
+    "distancePc": 5.00671,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20682%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 44)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 682 c",
+    "name": "GJ 682 c",
+    "kind": "exoplanet",
+    "host": "GJ 682",
+    "distancePc": 5.00671,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20682%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 45)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 3323 b",
+    "name": "GJ 3323 b",
+    "kind": "exoplanet",
+    "host": "GJ 3323",
+    "distancePc": 5.37484,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%203323%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 46)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 3323 c",
+    "name": "GJ 3323 c",
+    "kind": "exoplanet",
+    "host": "GJ 3323",
+    "distancePc": 5.37484,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%203323%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 47)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 251 b",
+    "name": "GJ 251 b",
+    "kind": "exoplanet",
+    "host": "GJ 251",
+    "distancePc": 5.58057,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20251%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 48)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 251 c",
+    "name": "GJ 251 c",
+    "kind": "exoplanet",
+    "host": "GJ 251",
+    "distancePc": 5.58057,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20251%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 49)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 411 b",
+    "name": "GJ 411 b",
+    "kind": "exoplanet",
+    "host": "GJ 411",
+    "distancePc": 5.675773,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20411%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 50)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 95735 c",
+    "name": "HD 95735 c",
+    "kind": "exoplanet",
+    "host": "GJ 411",
+    "distancePc": 5.675773,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2095735%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 51)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 229 A c",
+    "name": "GJ 229 A c",
+    "kind": "exoplanet",
+    "host": "GJ 229",
+    "distancePc": 5.75624,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20229%20A%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 52)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 229 b",
+    "name": "GJ 229 b",
+    "kind": "exoplanet",
+    "host": "GJ 229",
+    "distancePc": 5.75624,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20229%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 53)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 180617 b",
+    "name": "HD 180617 b",
+    "kind": "exoplanet",
+    "host": "HD 180617",
+    "distancePc": 5.91059,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20180617%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 54)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 273 b",
+    "name": "GJ 273 b",
+    "kind": "exoplanet",
+    "host": "GJ 273",
+    "distancePc": 5.921535,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20273%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 55)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 273 c",
+    "name": "GJ 273 c",
+    "kind": "exoplanet",
+    "host": "GJ 273",
+    "distancePc": 5.921535,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20273%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 56)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 20794 b",
+    "name": "HD 20794 b",
+    "kind": "exoplanet",
+    "host": "HD 20794",
+    "distancePc": 6.00278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2020794%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 57)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 20794 d",
+    "name": "HD 20794 d",
+    "kind": "exoplanet",
+    "host": "HD 20794",
+    "distancePc": 6.00278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2020794%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 58)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 20794 e",
+    "name": "HD 20794 e",
+    "kind": "exoplanet",
+    "host": "HD 20794",
+    "distancePc": 6.00278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2020794%20e",
+    "role": "nearest confirmed exoplanet by system distance (rank 59)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 20794 f",
+    "name": "HD 20794 f",
+    "kind": "exoplanet",
+    "host": "HD 20794",
+    "distancePc": 6.00278,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%2020794%20f",
+    "role": "nearest confirmed exoplanet by system distance (rank 60)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HN Lib b",
+    "name": "HN Lib b",
+    "kind": "exoplanet",
+    "host": "HN Lib",
+    "distancePc": 6.24442,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HN%20Lib%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 61)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 896 A b",
+    "name": "GJ 896 A b",
+    "kind": "exoplanet",
+    "host": "GJ 896 A",
+    "distancePc": 6.26022,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20896%20A%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 62)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 581 b",
+    "name": "GJ 581 b",
+    "kind": "exoplanet",
+    "host": "GJ 581",
+    "distancePc": 6.2981,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20581%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 63)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 581 c",
+    "name": "GJ 581 c",
+    "kind": "exoplanet",
+    "host": "GJ 581",
+    "distancePc": 6.2981,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20581%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 64)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 581 e",
+    "name": "GJ 581 e",
+    "kind": "exoplanet",
+    "host": "GJ 581",
+    "distancePc": 6.2981,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20581%20e",
+    "role": "nearest confirmed exoplanet by system distance (rank 65)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 338 B b",
+    "name": "GJ 338 B b",
+    "kind": "exoplanet",
+    "host": "GJ 338 B",
+    "distancePc": 6.33256,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20338%20B%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 66)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 625 b",
+    "name": "GJ 625 b",
+    "kind": "exoplanet",
+    "host": "GJ 625",
+    "distancePc": 6.47249,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20625%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 67)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 219134 b",
+    "name": "HD 219134 b",
+    "kind": "exoplanet",
+    "host": "HD 219134",
+    "distancePc": 6.53127,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20219134%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 68)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 219134 c",
+    "name": "HD 219134 c",
+    "kind": "exoplanet",
+    "host": "HD 219134",
+    "distancePc": 6.53127,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20219134%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 69)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 219134 d",
+    "name": "HD 219134 d",
+    "kind": "exoplanet",
+    "host": "HD 219134",
+    "distancePc": 6.53127,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20219134%20d",
+    "role": "nearest confirmed exoplanet by system distance (rank 70)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 219134 f",
+    "name": "HD 219134 f",
+    "kind": "exoplanet",
+    "host": "HD 219134",
+    "distancePc": 6.53127,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20219134%20f",
+    "role": "nearest confirmed exoplanet by system distance (rank 71)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 219134 g",
+    "name": "HD 219134 g",
+    "kind": "exoplanet",
+    "host": "HD 219134",
+    "distancePc": 6.53127,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20219134%20g",
+    "role": "nearest confirmed exoplanet by system distance (rank 72)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:HD 219134 h",
+    "name": "HD 219134 h",
+    "kind": "exoplanet",
+    "host": "HD 219134",
+    "distancePc": 6.53127,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/HD%20219134%20h",
+    "role": "nearest confirmed exoplanet by system distance (rank 73)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Gl 725 B c",
+    "name": "Gl 725 B c",
+    "kind": "exoplanet",
+    "host": "Gl 725 B",
+    "distancePc": 6.842357,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Gl%20725%20B%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 74)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:LTT 1445 A b",
+    "name": "LTT 1445 A b",
+    "kind": "exoplanet",
+    "host": "LTT 1445 A",
+    "distancePc": 6.86929,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/LTT%201445%20A%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 75)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:LTT 1445 A c",
+    "name": "LTT 1445 A c",
+    "kind": "exoplanet",
+    "host": "LTT 1445 A",
+    "distancePc": 6.86929,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/LTT%201445%20A%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 76)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 393 b",
+    "name": "GJ 393 b",
+    "kind": "exoplanet",
+    "host": "GJ 393",
+    "distancePc": 7.03149,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20393%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 77)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 4274 b",
+    "name": "GJ 4274 b",
+    "kind": "exoplanet",
+    "host": "GJ 4274",
+    "distancePc": 7.23556,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%204274%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 78)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 4274 c",
+    "name": "GJ 4274 c",
+    "kind": "exoplanet",
+    "host": "GJ 4274",
+    "distancePc": 7.23556,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%204274%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 79)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 667 C b",
+    "name": "GJ 667 C b",
+    "kind": "exoplanet",
+    "host": "GJ 667 C",
+    "distancePc": 7.24396,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20667%20C%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 80)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 667 C c",
+    "name": "GJ 667 C c",
+    "kind": "exoplanet",
+    "host": "GJ 667 C",
+    "distancePc": 7.24396,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20667%20C%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 81)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 667 C e",
+    "name": "GJ 667 C e",
+    "kind": "exoplanet",
+    "host": "GJ 667 C",
+    "distancePc": 7.24396,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20667%20C%20e",
+    "role": "nearest confirmed exoplanet by system distance (rank 82)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 667 C f",
+    "name": "GJ 667 C f",
+    "kind": "exoplanet",
+    "host": "GJ 667 C",
+    "distancePc": 7.24396,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20667%20C%20f",
+    "role": "nearest confirmed exoplanet by system distance (rank 83)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 667 C g",
+    "name": "GJ 667 C g",
+    "kind": "exoplanet",
+    "host": "GJ 667 C",
+    "distancePc": 7.24396,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20667%20C%20g",
+    "role": "nearest confirmed exoplanet by system distance (rank 84)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 514 b",
+    "name": "GJ 514 b",
+    "kind": "exoplanet",
+    "host": "GJ 514",
+    "distancePc": 7.61778,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20514%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 85)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 3378 b",
+    "name": "GJ 3378 b",
+    "kind": "exoplanet",
+    "host": "GJ 3378",
+    "distancePc": 7.72274,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%203378%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 86)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1151 c",
+    "name": "GJ 1151 c",
+    "kind": "exoplanet",
+    "host": "GJ 1151",
+    "distancePc": 8.03625,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201151%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 87)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 486 b",
+    "name": "GJ 486 b",
+    "kind": "exoplanet",
+    "host": "GJ 486",
+    "distancePc": 8.07426,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%20486%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 88)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:Gl 686 b",
+    "name": "Gl 686 b",
+    "kind": "exoplanet",
+    "host": "Gl 686",
+    "distancePc": 8.15728,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/Gl%20686%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 89)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:GJ 1289 b",
+    "name": "GJ 1289 b",
+    "kind": "exoplanet",
+    "host": "GJ 1289",
+    "distancePc": 8.35147,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/GJ%201289%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 90)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:61 Vir b",
+    "name": "61 Vir b",
+    "kind": "exoplanet",
+    "host": "61 Vir",
+    "distancePc": 8.50332,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/61%20Vir%20b",
+    "role": "nearest confirmed exoplanet by system distance (rank 91)"
+  },
+  {
+    "id": "nasa-exoplanet-archive:61 Vir c",
+    "name": "61 Vir c",
+    "kind": "exoplanet",
+    "host": "61 Vir",
+    "distancePc": 8.50332,
+    "sourceUrl": "https://exoplanetarchive.ipac.caltech.edu/overview/61%20Vir%20c",
+    "role": "nearest confirmed exoplanet by system distance (rank 92)"
+  }
+]

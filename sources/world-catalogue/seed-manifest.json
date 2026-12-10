@@ -1,0 +1,585 @@
+{
+  "protocol": "P-0022",
+  "inputPath": "sources/world-catalogue/nasa-pscomppars.csv",
+  "inputSha256": "f33ffcaed191df1782701e2bd617167bb6a41969350ec94445e27e8c9ca6bc05",
+  "inputRows": 6448,
+  "eligibleRows": 6448,
+  "outputFileName": "seed.json",
+  "outputSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
+  "outputRecords": 100,
+  "rankedExoplanetPoolSize": 6446,
+  "ranking": "numeric sy_dist ascending; exact pl_name ascending for ties; two preselected targets excluded",
+  "nearest92": [
+    {
+      "rank": 1,
+      "name": "Proxima Cen b",
+      "host": "Proxima Cen",
+      "distancePc": 1.30119
+    },
+    {
+      "rank": 2,
+      "name": "Proxima Cen d",
+      "host": "Proxima Cen",
+      "distancePc": 1.30119
+    },
+    {
+      "rank": 3,
+      "name": "Barnard b",
+      "host": "Barnard's star",
+      "distancePc": 1.82655
+    },
+    {
+      "rank": 4,
+      "name": "Barnard c",
+      "host": "Barnard's star",
+      "distancePc": 1.82655
+    },
+    {
+      "rank": 5,
+      "name": "Barnard d",
+      "host": "Barnard's star",
+      "distancePc": 1.82655
+    },
+    {
+      "rank": 6,
+      "name": "Barnard e",
+      "host": "Barnard's star",
+      "distancePc": 1.82655
+    },
+    {
+      "rank": 7,
+      "name": "eps Eri b",
+      "host": "eps Eri",
+      "distancePc": 3.2026
+    },
+    {
+      "rank": 8,
+      "name": "GJ 887 b",
+      "host": "GJ 887",
+      "distancePc": 3.28679
+    },
+    {
+      "rank": 9,
+      "name": "GJ 887 c",
+      "host": "GJ 887",
+      "distancePc": 3.28679
+    },
+    {
+      "rank": 10,
+      "name": "GJ 887 d",
+      "host": "GJ 887",
+      "distancePc": 3.28679
+    },
+    {
+      "rank": 11,
+      "name": "GJ 887 e",
+      "host": "GJ 887",
+      "distancePc": 3.28679
+    },
+    {
+      "rank": 12,
+      "name": "Ross 128 b",
+      "host": "Ross 128",
+      "distancePc": 3.37454
+    },
+    {
+      "rank": 13,
+      "name": "Gl 725 A b",
+      "host": "Gl 725 A",
+      "distancePc": 3.5214
+    },
+    {
+      "rank": 14,
+      "name": "GJ 15 A b",
+      "host": "GJ 15 A",
+      "distancePc": 3.56228
+    },
+    {
+      "rank": 15,
+      "name": "GJ 15 A c",
+      "host": "GJ 15 A",
+      "distancePc": 3.56228
+    },
+    {
+      "rank": 16,
+      "name": "tau Cet f",
+      "host": "tau Cet",
+      "distancePc": 3.60304
+    },
+    {
+      "rank": 17,
+      "name": "tau Cet g",
+      "host": "tau Cet",
+      "distancePc": 3.60304
+    },
+    {
+      "rank": 18,
+      "name": "tau Cet h",
+      "host": "tau Cet",
+      "distancePc": 3.60304
+    },
+    {
+      "rank": 19,
+      "name": "eps Ind A b",
+      "host": "eps Ind A",
+      "distancePc": 3.63857
+    },
+    {
+      "rank": 20,
+      "name": "GJ 1061 b",
+      "host": "GJ 1061",
+      "distancePc": 3.67278
+    },
+    {
+      "rank": 21,
+      "name": "GJ 1061 c",
+      "host": "GJ 1061",
+      "distancePc": 3.67278
+    },
+    {
+      "rank": 22,
+      "name": "GJ 1061 d",
+      "host": "GJ 1061",
+      "distancePc": 3.67278
+    },
+    {
+      "rank": 23,
+      "name": "YZ Cet b",
+      "host": "YZ Cet",
+      "distancePc": 3.71207
+    },
+    {
+      "rank": 24,
+      "name": "YZ Cet c",
+      "host": "YZ Cet",
+      "distancePc": 3.71207
+    },
+    {
+      "rank": 25,
+      "name": "YZ Cet d",
+      "host": "YZ Cet",
+      "distancePc": 3.71207
+    },
+    {
+      "rank": 26,
+      "name": "Teegarden's Star b",
+      "host": "Teegarden's Star",
+      "distancePc": 3.83078
+    },
+    {
+      "rank": 27,
+      "name": "Teegarden's Star c",
+      "host": "Teegarden's Star",
+      "distancePc": 3.83078
+    },
+    {
+      "rank": 28,
+      "name": "Teegarden's Star d",
+      "host": "Teegarden's Star",
+      "distancePc": 3.83078
+    },
+    {
+      "rank": 29,
+      "name": "Kapteyn c",
+      "host": "Kapteyn",
+      "distancePc": 3.93305
+    },
+    {
+      "rank": 30,
+      "name": "Wolf 1061 b",
+      "host": "Wolf 1061",
+      "distancePc": 4.30592
+    },
+    {
+      "rank": 31,
+      "name": "Wolf 1061 c",
+      "host": "Wolf 1061",
+      "distancePc": 4.30592
+    },
+    {
+      "rank": 32,
+      "name": "Wolf 1061 d",
+      "host": "Wolf 1061",
+      "distancePc": 4.30592
+    },
+    {
+      "rank": 33,
+      "name": "GJ 9066 c",
+      "host": "GJ 9066",
+      "distancePc": 4.471
+    },
+    {
+      "rank": 34,
+      "name": "GJ 674 b",
+      "host": "GJ 674",
+      "distancePc": 4.54896
+    },
+    {
+      "rank": 35,
+      "name": "GJ 687 b",
+      "host": "GJ 687",
+      "distancePc": 4.54939
+    },
+    {
+      "rank": 36,
+      "name": "GJ 687 c",
+      "host": "GJ 687",
+      "distancePc": 4.54939
+    },
+    {
+      "rank": 37,
+      "name": "GJ 876 b",
+      "host": "GJ 876",
+      "distancePc": 4.67517
+    },
+    {
+      "rank": 38,
+      "name": "GJ 876 c",
+      "host": "GJ 876",
+      "distancePc": 4.67517
+    },
+    {
+      "rank": 39,
+      "name": "GJ 876 d",
+      "host": "GJ 876",
+      "distancePc": 4.67517
+    },
+    {
+      "rank": 40,
+      "name": "GJ 876 e",
+      "host": "GJ 876",
+      "distancePc": 4.67517
+    },
+    {
+      "rank": 41,
+      "name": "GJ 1002 b",
+      "host": "GJ 1002",
+      "distancePc": 4.84867
+    },
+    {
+      "rank": 42,
+      "name": "GJ 1002 c",
+      "host": "GJ 1002",
+      "distancePc": 4.84867
+    },
+    {
+      "rank": 43,
+      "name": "GJ 832 b",
+      "host": "GJ 832",
+      "distancePc": 4.96435
+    },
+    {
+      "rank": 44,
+      "name": "GJ 682 b",
+      "host": "GJ 682",
+      "distancePc": 5.00671
+    },
+    {
+      "rank": 45,
+      "name": "GJ 682 c",
+      "host": "GJ 682",
+      "distancePc": 5.00671
+    },
+    {
+      "rank": 46,
+      "name": "GJ 3323 b",
+      "host": "GJ 3323",
+      "distancePc": 5.37484
+    },
+    {
+      "rank": 47,
+      "name": "GJ 3323 c",
+      "host": "GJ 3323",
+      "distancePc": 5.37484
+    },
+    {
+      "rank": 48,
+      "name": "GJ 251 b",
+      "host": "GJ 251",
+      "distancePc": 5.58057
+    },
+    {
+      "rank": 49,
+      "name": "GJ 251 c",
+      "host": "GJ 251",
+      "distancePc": 5.58057
+    },
+    {
+      "rank": 50,
+      "name": "GJ 411 b",
+      "host": "GJ 411",
+      "distancePc": 5.675773
+    },
+    {
+      "rank": 51,
+      "name": "HD 95735 c",
+      "host": "GJ 411",
+      "distancePc": 5.675773
+    },
+    {
+      "rank": 52,
+      "name": "GJ 229 A c",
+      "host": "GJ 229",
+      "distancePc": 5.75624
+    },
+    {
+      "rank": 53,
+      "name": "GJ 229 b",
+      "host": "GJ 229",
+      "distancePc": 5.75624
+    },
+    {
+      "rank": 54,
+      "name": "HD 180617 b",
+      "host": "HD 180617",
+      "distancePc": 5.91059
+    },
+    {
+      "rank": 55,
+      "name": "GJ 273 b",
+      "host": "GJ 273",
+      "distancePc": 5.921535
+    },
+    {
+      "rank": 56,
+      "name": "GJ 273 c",
+      "host": "GJ 273",
+      "distancePc": 5.921535
+    },
+    {
+      "rank": 57,
+      "name": "HD 20794 b",
+      "host": "HD 20794",
+      "distancePc": 6.00278
+    },
+    {
+      "rank": 58,
+      "name": "HD 20794 d",
+      "host": "HD 20794",
+      "distancePc": 6.00278
+    },
+    {
+      "rank": 59,
+      "name": "HD 20794 e",
+      "host": "HD 20794",
+      "distancePc": 6.00278
+    },
+    {
+      "rank": 60,
+      "name": "HD 20794 f",
+      "host": "HD 20794",
+      "distancePc": 6.00278
+    },
+    {
+      "rank": 61,
+      "name": "HN Lib b",
+      "host": "HN Lib",
+      "distancePc": 6.24442
+    },
+    {
+      "rank": 62,
+      "name": "GJ 896 A b",
+      "host": "GJ 896 A",
+      "distancePc": 6.26022
+    },
+    {
+      "rank": 63,
+      "name": "GJ 581 b",
+      "host": "GJ 581",
+      "distancePc": 6.2981
+    },
+    {
+      "rank": 64,
+      "name": "GJ 581 c",
+      "host": "GJ 581",
+      "distancePc": 6.2981
+    },
+    {
+      "rank": 65,
+      "name": "GJ 581 e",
+      "host": "GJ 581",
+      "distancePc": 6.2981
+    },
+    {
+      "rank": 66,
+      "name": "GJ 338 B b",
+      "host": "GJ 338 B",
+      "distancePc": 6.33256
+    },
+    {
+      "rank": 67,
+      "name": "GJ 625 b",
+      "host": "GJ 625",
+      "distancePc": 6.47249
+    },
+    {
+      "rank": 68,
+      "name": "HD 219134 b",
+      "host": "HD 219134",
+      "distancePc": 6.53127
+    },
+    {
+      "rank": 69,
+      "name": "HD 219134 c",
+      "host": "HD 219134",
+      "distancePc": 6.53127
+    },
+    {
+      "rank": 70,
+      "name": "HD 219134 d",
+      "host": "HD 219134",
+      "distancePc": 6.53127
+    },
+    {
+      "rank": 71,
+      "name": "HD 219134 f",
+      "host": "HD 219134",
+      "distancePc": 6.53127
+    },
+    {
+      "rank": 72,
+      "name": "HD 219134 g",
+      "host": "HD 219134",
+      "distancePc": 6.53127
+    },
+    {
+      "rank": 73,
+      "name": "HD 219134 h",
+      "host": "HD 219134",
+      "distancePc": 6.53127
+    },
+    {
+      "rank": 74,
+      "name": "Gl 725 B c",
+      "host": "Gl 725 B",
+      "distancePc": 6.842357
+    },
+    {
+      "rank": 75,
+      "name": "LTT 1445 A b",
+      "host": "LTT 1445 A",
+      "distancePc": 6.86929
+    },
+    {
+      "rank": 76,
+      "name": "LTT 1445 A c",
+      "host": "LTT 1445 A",
+      "distancePc": 6.86929
+    },
+    {
+      "rank": 77,
+      "name": "GJ 393 b",
+      "host": "GJ 393",
+      "distancePc": 7.03149
+    },
+    {
+      "rank": 78,
+      "name": "GJ 4274 b",
+      "host": "GJ 4274",
+      "distancePc": 7.23556
+    },
+    {
+      "rank": 79,
+      "name": "GJ 4274 c",
+      "host": "GJ 4274",
+      "distancePc": 7.23556
+    },
+    {
+      "rank": 80,
+      "name": "GJ 667 C b",
+      "host": "GJ 667 C",
+      "distancePc": 7.24396
+    },
+    {
+      "rank": 81,
+      "name": "GJ 667 C c",
+      "host": "GJ 667 C",
+      "distancePc": 7.24396
+    },
+    {
+      "rank": 82,
+      "name": "GJ 667 C e",
+      "host": "GJ 667 C",
+      "distancePc": 7.24396
+    },
+    {
+      "rank": 83,
+      "name": "GJ 667 C f",
+      "host": "GJ 667 C",
+      "distancePc": 7.24396
+    },
+    {
+      "rank": 84,
+      "name": "GJ 667 C g",
+      "host": "GJ 667 C",
+      "distancePc": 7.24396
+    },
+    {
+      "rank": 85,
+      "name": "GJ 514 b",
+      "host": "GJ 514",
+      "distancePc": 7.61778
+    },
+    {
+      "rank": 86,
+      "name": "GJ 3378 b",
+      "host": "GJ 3378",
+      "distancePc": 7.72274
+    },
+    {
+      "rank": 87,
+      "name": "GJ 1151 c",
+      "host": "GJ 1151",
+      "distancePc": 8.03625
+    },
+    {
+      "rank": 88,
+      "name": "GJ 486 b",
+      "host": "GJ 486",
+      "distancePc": 8.07426
+    },
+    {
+      "rank": 89,
+      "name": "Gl 686 b",
+      "host": "Gl 686",
+      "distancePc": 8.15728
+    },
+    {
+      "rank": 90,
+      "name": "GJ 1289 b",
+      "host": "GJ 1289",
+      "distancePc": 8.35147
+    },
+    {
+      "rank": 91,
+      "name": "61 Vir b",
+      "host": "61 Vir",
+      "distancePc": 8.50332
+    },
+    {
+      "rank": 92,
+      "name": "61 Vir c",
+      "host": "61 Vir",
+      "distancePc": 8.50332
+    }
+  ],
+  "preselectedTargets": [
+    "TRAPPIST-1 e",
+    "LHS 1140 b"
+  ],
+  "missingPreselectedTargets": [],
+  "excludedRows": [],
+  "explicitlyExcludedFromRankPool": [
+    {
+      "name": "TRAPPIST-1 e",
+      "reason": "preselected spectroscopy target"
+    },
+    {
+      "name": "LHS 1140 b",
+      "reason": "preselected spectroscopy target"
+    }
+  ],
+  "unselectedEligibleCandidateCount": 6354,
+  "sourceUrlTemplate": "https://exoplanetarchive.ipac.caltech.edu/overview/{URL-encoded pl_name}",
+  "generator": "sources/world-catalogue/generate_seed.py"
+}
