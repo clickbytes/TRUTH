@@ -1,11 +1,13 @@
 using System.Text.Json;
+using System.Security.Cryptography;
 using Truth.Catalogue;
 
 var options = WebApplication.CreateBuilder(args);
 options.WebHost.UseUrls(Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_URL") ?? "http://127.0.0.1:5080");
 options.WebHost.UseWebRoot(ResolveWebRoot());
 var app = options.Build();
-var seedPath = ReadArgument(args, "--seed") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_SEED");
+var seedPathValue = ReadArgument(args, "--seed") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_SEED");
+var seedPath = string.IsNullOrWhiteSpace(seedPathValue) ? seedPathValue : ResolveInputPath(seedPathValue);
 if (string.IsNullOrWhiteSpace(seedPath))
 {
     Console.Error.WriteLine("Provide a frozen 100-object JSON array with --seed <path> (or TRUTH_CATALOGUE_SEED).");
@@ -15,14 +17,23 @@ if (!File.Exists(seedPath)) { Console.Error.WriteLine($"Seed file not found: {se
 var dbPath = ReadArgument(args, "--db") ?? Path.Combine(Environment.CurrentDirectory, "catalogue.db");
 var store = new CatalogueStore(dbPath);
 var seedOptions = new JsonSerializerOptions(JsonSerializerDefaults.Web) { PropertyNameCaseInsensitive = true };
-var seed = JsonSerializer.Deserialize<List<CatalogueObject>>(await File.ReadAllTextAsync(seedPath), seedOptions)
+var seedBytes = await File.ReadAllBytesAsync(seedPath);
+var seed = JsonSerializer.Deserialize<List<CatalogueObject>>(seedBytes, seedOptions)
     ?? throw new InvalidDataException("Seed JSON must be an array of catalogue objects.");
 await store.EnsureInitializedAsync(seed);
+var seedSha256 = Convert.ToHexString(SHA256.HashData(seedBytes)).ToLowerInvariant();
+var cellsPath = ReadArgument(args, "--world-cells") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_WORLD_CELLS");
+var coveragePath = ReadArgument(args, "--coverage-registry") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_COVERAGE_REGISTRY");
+var worldContext = WorldContextStore.Load(
+    string.IsNullOrWhiteSpace(cellsPath) ? cellsPath : ResolveInputPath(cellsPath),
+    string.IsNullOrWhiteSpace(coveragePath) ? coveragePath : ResolveInputPath(coveragePath),
+    seedSha256, seed.Select(x => x.Id).ToHashSet(StringComparer.Ordinal));
 
 app.UseDefaultFiles();
 app.UseStaticFiles();
 app.MapGet("/api/health", () => Results.Ok(new { status = "ok", currentRevision = store.Current().Revision }));
 app.MapGet("/api/catalogue", () => Results.Ok(store.Current()));
+app.MapGet("/api/context", () => Results.Ok(worldContext.For(store.Current().Objects)));
 app.MapGet("/api/revisions", () => Results.Ok(store.Revisions()));
 app.MapGet("/api/revisions/{revision:int}", (int revision) => store.Revision(revision) is { } snapshot ? Results.Ok(snapshot) : Results.NotFound(new { error = "revision_not_found" }));
 app.MapGet("/api/proposals", () => Results.Ok(store.Proposals()));
@@ -53,6 +64,20 @@ static string? ReadArgument(string[] args, string name)
 {
     for (var i = 0; i < args.Length; i++) if (args[i] == name && i + 1 < args.Length) return args[i + 1];
     return null;
+}
+
+static string ResolveInputPath(string path)
+{
+    if (Path.IsPathRooted(path)) return Path.GetFullPath(path);
+    var currentCandidate = Path.GetFullPath(path, Environment.CurrentDirectory);
+    if (File.Exists(currentCandidate)) return currentCandidate;
+    for (var directory = new DirectoryInfo(Environment.CurrentDirectory); directory is not null; directory = directory.Parent)
+    {
+        var candidate = Path.GetFullPath(path, directory.FullName);
+        if (File.Exists(candidate)) return candidate;
+        if (File.Exists(Path.Combine(directory.FullName, "TRUTH.slnx"))) break;
+    }
+    return currentCandidate;
 }
 
 static string ResolveWebRoot()

@@ -13,7 +13,7 @@ The seed must be an array of 100 distinct objects. The app preserves that initia
 Run from the repository root:
 
 ```powershell
-dotnet run --project src/Truth.Catalogue -- --seed D:\data\worlds.json --db D:\data\catalogue.db
+dotnet run --project src/Truth.Catalogue -- --seed D:\data\worlds.json --db D:\data\catalogue.db --world-cells results\P-0024-world-cells.json --coverage-registry D:\Git\physics\truth-coverage\results\world-catalogue-coverage\coverage-registry.json
 ```
 
 Open `http://127.0.0.1:5080/`. Set `TRUTH_CATALOGUE_URL` to bind a different local URL. If the database already contains a published catalogue, it remains authoritative and the supplied seed is not imported again.
@@ -31,3 +31,5 @@ Open `http://127.0.0.1:5080/`. Set `TRUTH_CATALOGUE_URL` to bind a different loc
 - `GET /api/health` — process and current revision status.
 
 Reusing a `requestId` with the same operation, target, and body returns the original result. Reusing it for another operation, target, or body returns HTTP 409. Solar System controls (Earth, Venus, Mars, Titan, Europa and Enceladus, identified by kind, ID or name) cannot be exchanged. The reserved TRAPPIST-1 e and LHS 1140 b science controls must retain their semantic role. Other exoplanets can be exchanged regardless of their current ranking role. Every approval requires an explicit decision reason.
+
+Optional `--world-cells` and `--coverage-registry` paths enable the read-only region context panel. Files are loaded once at startup, capped at 10 MiB, matched by exact frozen-seed IDs, and never written. The coverage registry is checked against its adjacent `coverage-manifest.json` when present, including its SHA-256 and seed hash. The P-0024 assignments report approximate Galactic host positions in nominal 1, 4 and 16 ly cells around the Sun; they do not represent density, epoch-propagated positions, atmosphere similarity, or observability. P-0023 coverage is archive metadata only; it does not establish downloaded spectra, independent visits, quality, methane, or scientific suitability.
