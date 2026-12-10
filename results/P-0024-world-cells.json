@@ -1,0 +1,2313 @@
+{
+  "protocol": "P-0024",
+  "targets": 100,
+  "hostGroups": 49,
+  "planetDistanceDifferences": 0,
+  "hosts": [
+    {
+      "name": "Sun",
+      "targetIds": [
+        "solar-system:earth",
+        "solar-system:venus",
+        "solar-system:mars",
+        "solar-system:titan",
+        "solar-system:europa",
+        "solar-system:enceladus"
+      ],
+      "status": "reference-origin",
+      "longitudeDeg": null,
+      "latitudeDeg": null,
+      "distancePc": null,
+      "errorMinusPc": null,
+      "errorPlusPc": null,
+      "positionLy": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            0,
+            0,
+            0
+          ],
+          "radialEndpointStable": null
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            0,
+            0
+          ],
+          "radialEndpointStable": null
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            0
+          ],
+          "radialEndpointStable": null
+        }
+      ]
+    },
+    {
+      "name": "TRAPPIST-1",
+      "targetIds": [
+        "nasa-exoplanet-archive:TRAPPIST-1 e"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 69.71519,
+      "latitudeDeg": -56.64891,
+      "distancePc": 12.42988881,
+      "errorMinusPc": -0.01870661,
+      "errorPlusPc": 0.01870661,
+      "positionLy": {
+        "x": 7.726984237396324,
+        "y": 20.9057843856185,
+        "z": -33.86450128485522
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            8,
+            21,
+            -34
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            2,
+            5,
+            -8
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            -2
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "LHS 1140",
+      "targetIds": [
+        "nasa-exoplanet-archive:LHS 1140 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 115.40542,
+      "latitudeDeg": -78.05159,
+      "distancePc": 14.9861,
+      "errorMinusPc": -0.0152,
+      "errorPlusPc": 0.0153,
+      "positionLy": {
+        "x": -4.34137932112576,
+        "y": 9.140691921011287,
+        "z": -47.81914764316423
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -4,
+            9,
+            -48
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            2,
+            -12
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            -3
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Proxima Cen",
+      "targetIds": [
+        "nasa-exoplanet-archive:Proxima Cen b",
+        "nasa-exoplanet-archive:Proxima Cen d"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 313.92595,
+      "latitudeDeg": -1.91805,
+      "distancePc": 1.30119,
+      "errorMinusPc": -0.00035,
+      "errorPlusPc": 0.00034,
+      "positionLy": {
+        "x": 2.942473002845068,
+        "y": -3.0549113951703024,
+        "z": -0.14204395782856835
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            3,
+            -3,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            1,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Barnard\u0027s star",
+      "targetIds": [
+        "nasa-exoplanet-archive:Barnard b",
+        "nasa-exoplanet-archive:Barnard c",
+        "nasa-exoplanet-archive:Barnard d",
+        "nasa-exoplanet-archive:Barnard e"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 31.04815,
+      "latitudeDeg": 14.08585,
+      "distancePc": 1.82655,
+      "errorMinusPc": -0.000975,
+      "errorPlusPc": 0.000975,
+      "positionLy": {
+        "x": 4.95045235523883,
+        "y": 2.980196956559028,
+        "z": 1.4498873568203543
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            5,
+            3,
+            1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            1,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "eps Eri",
+      "targetIds": [
+        "nasa-exoplanet-archive:eps Eri b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 195.84135,
+      "latitudeDeg": -48.05487,
+      "distancePc": 3.2026,
+      "errorMinusPc": -0.00483,
+      "errorPlusPc": 0.00483,
+      "positionLy": {
+        "x": -6.7167900468343085,
+        "y": -1.9058966871384102,
+        "z": -7.769197414082469
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -7,
+            -2,
+            -8
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            0,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 887",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 887 b",
+        "nasa-exoplanet-archive:GJ 887 c",
+        "nasa-exoplanet-archive:GJ 887 d",
+        "nasa-exoplanet-archive:GJ 887 e"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 5.09735,
+      "latitudeDeg": -65.98674,
+      "distancePc": 3.28679,
+      "errorMinusPc": -0.00049,
+      "errorPlusPc": 0.00049,
+      "positionLy": {
+        "x": 4.345260775700281,
+        "y": 0.38760161920858344,
+        "z": -9.792266653397084
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            4,
+            0,
+            -10
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            1,
+            0,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Ross 128",
+      "targetIds": [
+        "nasa-exoplanet-archive:Ross 128 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 270.15662,
+      "latitudeDeg": 59.55577,
+      "distancePc": 3.37454,
+      "errorMinusPc": -0.000805,
+      "errorPlusPc": 0.000805,
+      "positionLy": {
+        "x": 0.015244561091709635,
+        "y": -5.576853757829298,
+        "z": 9.488762437223935
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            0,
+            -6,
+            9
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            -1,
+            2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Gl 725 A",
+      "targetIds": [
+        "nasa-exoplanet-archive:Gl 725 A b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 89.29524,
+      "latitudeDeg": 24.23792,
+      "distancePc": 3.5214,
+      "errorMinusPc": -0.00078,
+      "errorPlusPc": 0.00078,
+      "positionLy": {
+        "x": 0.1288165436271983,
+        "y": 10.472035939198703,
+        "z": 4.715009255399003
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            0,
+            10,
+            5
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            3,
+            1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 15 A",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 15 A b",
+        "nasa-exoplanet-archive:GJ 15 A c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 116.69017,
+      "latitudeDeg": -18.44687,
+      "distancePc": 3.56228,
+      "errorMinusPc": -0.00055,
+      "errorPlusPc": 0.00055,
+      "positionLy": {
+        "x": -4.950529531108755,
+        "y": 9.847240793060205,
+        "z": -3.6764182786462083
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -5,
+            10,
+            -4
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            2,
+            -1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "tau Cet",
+      "targetIds": [
+        "nasa-exoplanet-archive:tau Cet f",
+        "nasa-exoplanet-archive:tau Cet g",
+        "nasa-exoplanet-archive:tau Cet h"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 173.07319,
+      "latitudeDeg": -73.4424,
+      "distancePc": 3.60304,
+      "errorMinusPc": -0.00675,
+      "errorPlusPc": 0.00678,
+      "positionLy": {
+        "x": -3.3245008988136653,
+        "y": 0.40388729372528576,
+        "z": -11.264251988678131
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -3,
+            0,
+            -11
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            0,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "eps Ind A",
+      "targetIds": [
+        "nasa-exoplanet-archive:eps Ind A b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 336.16647,
+      "latitudeDeg": -48.05511,
+      "distancePc": 3.63857,
+      "errorMinusPc": -0.00333,
+      "errorPlusPc": 0.00333,
+      "positionLy": {
+        "x": 7.255926757041435,
+        "y": -3.2053185637430524,
+        "z": -8.826851635590952
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            7,
+            -3,
+            -9
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            2,
+            -1,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 1061",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 1061 b",
+        "nasa-exoplanet-archive:GJ 1061 c",
+        "nasa-exoplanet-archive:GJ 1061 d"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 251.87109,
+      "latitudeDeg": -52.90138,
+      "distancePc": 3.67278,
+      "errorMinusPc": -0.0009,
+      "errorPlusPc": 0.00089,
+      "positionLy": {
+        "x": -2.2482894225758203,
+        "y": -6.86691491910247,
+        "z": -9.55443687083484
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -2,
+            -7,
+            -10
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            -2,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "YZ Cet",
+      "targetIds": [
+        "nasa-exoplanet-archive:YZ Cet b",
+        "nasa-exoplanet-archive:YZ Cet c",
+        "nasa-exoplanet-archive:YZ Cet d"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 149.72351,
+      "latitudeDeg": -78.75503,
+      "distancePc": 3.71207,
+      "errorMinusPc": -0.00109,
+      "errorPlusPc": 0.00109,
+      "positionLy": {
+        "x": -2.038918791268068,
+        "y": 1.1903259086528784,
+        "z": -11.874724812069648
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -2,
+            1,
+            -12
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            0,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Teegarden\u0027s Star",
+      "targetIds": [
+        "nasa-exoplanet-archive:Teegarden\u0027s Star b",
+        "nasa-exoplanet-archive:Teegarden\u0027s Star c",
+        "nasa-exoplanet-archive:Teegarden\u0027s Star d"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 160.29013,
+      "latitudeDeg": -37.03132,
+      "distancePc": 3.83078,
+      "errorMinusPc": -0.00397,
+      "errorPlusPc": 0.00398,
+      "positionLy": {
+        "x": -9.389936367183155,
+        "y": 3.363909001306299,
+        "z": -7.524730925703231
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -9,
+            3,
+            -8
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            1,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Kapteyn",
+      "targetIds": [
+        "nasa-exoplanet-archive:Kapteyn c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 250.56446,
+      "latitudeDeg": -35.97592,
+      "distancePc": 3.93305,
+      "errorMinusPc": -0.00041,
+      "errorPlusPc": 0.00041,
+      "positionLy": {
+        "x": -3.4542881694301997,
+        "y": -9.789596770914324,
+        "z": -7.535684290365318
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -3,
+            -10,
+            -8
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            -2,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Wolf 1061",
+      "targetIds": [
+        "nasa-exoplanet-archive:Wolf 1061 b",
+        "nasa-exoplanet-archive:Wolf 1061 c",
+        "nasa-exoplanet-archive:Wolf 1061 d"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 3.34702,
+      "latitudeDeg": 23.67715,
+      "distancePc": 4.30592,
+      "errorMinusPc": -0.00118,
+      "errorPlusPc": 0.00118,
+      "positionLy": {
+        "x": 12.83990641796805,
+        "y": 0.7509169987889711,
+        "z": 5.639838763633185
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            13,
+            1,
+            6
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            3,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 9066",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 9066 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 147.66932,
+      "latitudeDeg": -46.49657,
+      "distancePc": 4.471,
+      "errorMinusPc": -0.00215,
+      "errorPlusPc": 0.00215,
+      "positionLy": {
+        "x": -8.482313198821121,
+        "y": 5.3686551425971505,
+        "z": -10.577135755633508
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -8,
+            5,
+            -11
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            1,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 674",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 674 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 343.00208,
+      "latitudeDeg": -6.78174,
+      "distancePc": 4.54896,
+      "errorMinusPc": -0.001015,
+      "errorPlusPc": 0.001015,
+      "positionLy": {
+        "x": 14.089311581361857,
+        "y": -4.306975546242337,
+        "z": -1.7520316506360754
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            14,
+            -4,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            4,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 687",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 687 b",
+        "nasa-exoplanet-archive:GJ 687 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 98.59611,
+      "latitudeDeg": 31.96608,
+      "distancePc": 4.54939,
+      "errorMinusPc": -0.00068,
+      "errorPlusPc": 0.00068,
+      "positionLy": {
+        "x": -1.881520367331535,
+        "y": 12.44668901646807,
+        "z": 7.855557643428332
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -2,
+            12,
+            8
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            3,
+            2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 876",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 876 b",
+        "nasa-exoplanet-archive:GJ 876 c",
+        "nasa-exoplanet-archive:GJ 876 d",
+        "nasa-exoplanet-archive:GJ 876 e"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 52.00313,
+      "latitudeDeg": -59.63511,
+      "distancePc": 4.67517,
+      "errorMinusPc": -0.00167,
+      "errorPlusPc": 0.00167,
+      "positionLy": {
+        "x": 4.745264920750432,
+        "y": 6.074346084508218,
+        "z": -13.156649247111062
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            5,
+            6,
+            -13
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            1,
+            2,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 1002",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 1002 b",
+        "nasa-exoplanet-archive:GJ 1002 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 92.44529,
+      "latitudeDeg": -67.73033,
+      "distancePc": 4.84867,
+      "errorMinusPc": -0.00304,
+      "errorPlusPc": 0.00303,
+      "positionLy": {
+        "x": -0.2556966448293047,
+        "y": 5.9876098897759515,
+        "z": -14.634669024453341
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            0,
+            6,
+            -15
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            1,
+            -4
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 832",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 832 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 349.16814,
+      "latitudeDeg": -46.34872,
+      "distancePc": 4.96435,
+      "errorMinusPc": -0.001065,
+      "errorPlusPc": 0.001065,
+      "positionLy": {
+        "x": 10.977362454854939,
+        "y": -2.100370771125177,
+        "z": -11.715462333084114
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            11,
+            -2,
+            -12
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            3,
+            -1,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 682",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 682 b",
+        "nasa-exoplanet-archive:GJ 682 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 345.9806,
+      "latitudeDeg": -6.63429,
+      "distancePc": 5.00671,
+      "errorMinusPc": -0.0021,
+      "errorPlusPc": 0.0021,
+      "positionLy": {
+        "x": 15.737213538769955,
+        "y": -3.929388268896576,
+        "z": -1.8865974331273907
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            16,
+            -4,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            4,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 3323",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 3323 b",
+        "nasa-exoplanet-archive:GJ 3323 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 206.43154,
+      "latitudeDeg": -27.47443,
+      "distancePc": 5.37484,
+      "errorMinusPc": -0.00172,
+      "errorPlusPc": 0.00172,
+      "positionLy": {
+        "x": -13.927420848808993,
+        "y": -6.923190298560617,
+        "z": -8.08768993811927
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -14,
+            -7,
+            -8
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -3,
+            -2,
+            -2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 251",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 251 b",
+        "nasa-exoplanet-archive:GJ 251 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 182.93672,
+      "latitudeDeg": 15.13189,
+      "distancePc": 5.58057,
+      "errorMinusPc": -0.00198,
+      "errorPlusPc": 0.00198,
+      "positionLy": {
+        "x": -17.54722265160337,
+        "y": -0.900178929242313,
+        "z": 4.751322955536541
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -18,
+            -1,
+            5
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -4,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 411",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 411 b",
+        "nasa-exoplanet-archive:HD 95735 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 185.11257,
+      "latitudeDeg": 65.43126,
+      "distancePc": 5.675773,
+      "errorMinusPc": -0.0059099,
+      "errorPlusPc": 0.0059099,
+      "positionLy": {
+        "x": -7.66634016942331,
+        "y": -0.6858979643423675,
+        "z": 16.835885838179458
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -8,
+            -1,
+            17
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            0,
+            4
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 229",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 229 A c",
+        "nasa-exoplanet-archive:GJ 229 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 228.61506,
+      "latitudeDeg": -18.44091,
+      "distancePc": 5.75624,
+      "errorMinusPc": -0.001525,
+      "errorPlusPc": 0.001525,
+      "positionLy": {
+        "x": -11.774643268825448,
+        "y": -13.362790074966123,
+        "z": -5.938821875424318
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -12,
+            -13,
+            -6
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -3,
+            -3,
+            -1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "HD 180617",
+      "targetIds": [
+        "nasa-exoplanet-archive:HD 180617 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 40.44072,
+      "latitudeDeg": -3.28372,
+      "distancePc": 5.91059,
+      "errorMinusPc": -0.00183,
+      "errorPlusPc": 0.00183,
+      "positionLy": {
+        "x": 14.647784821779124,
+        "y": 12.484203264430263,
+        "z": -1.1042373171017654
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            15,
+            12,
+            -1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            4,
+            3,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 273",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 273 b",
+        "nasa-exoplanet-archive:GJ 273 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 212.34455,
+      "latitudeDeg": 10.37353,
+      "distancePc": 5.921535,
+      "errorMinusPc": -0.0206332,
+      "errorPlusPc": 0.0206332,
+      "positionLy": {
+        "x": -16.050201032051795,
+        "y": -10.163991682252387,
+        "z": 3.4776736362000467
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -16,
+            -10,
+            3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -4,
+            -3,
+            1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "HD 20794",
+      "targetIds": [
+        "nasa-exoplanet-archive:HD 20794 b",
+        "nasa-exoplanet-archive:HD 20794 d",
+        "nasa-exoplanet-archive:HD 20794 e",
+        "nasa-exoplanet-archive:HD 20794 f"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 250.73443,
+      "latitudeDeg": -56.06514,
+      "distancePc": 6.00278,
+      "errorMinusPc": -0.00851,
+      "errorPlusPc": 0.00854,
+      "positionLy": {
+        "x": -3.606213764277167,
+        "y": -10.317601532396234,
+        "z": -16.243707022730813
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -4,
+            -10,
+            -16
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            -3,
+            -4
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            -1,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "HN Lib",
+      "targetIds": [
+        "nasa-exoplanet-archive:HN Lib b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 338.42026,
+      "latitudeDeg": 43.15722,
+      "distancePc": 6.24442,
+      "errorMinusPc": -0.004455,
+      "errorPlusPc": 0.004455,
+      "positionLy": {
+        "x": 13.815621529335724,
+        "y": -5.464341250617272,
+        "z": 13.930790222608824
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            14,
+            -5,
+            14
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            3,
+            -1,
+            3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 896 A",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 896 A b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 98.57856,
+      "latitudeDeg": -39.14311,
+      "distancePc": 6.26022,
+      "errorMinusPc": -0.003265,
+      "errorPlusPc": 0.003265,
+      "positionLy": {
+        "x": -2.3621383435915617,
+        "y": 15.658539343125318,
+        "z": -12.889124597651426
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -2,
+            16,
+            -13
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -1,
+            4,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 581",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 581 b",
+        "nasa-exoplanet-archive:GJ 581 c",
+        "nasa-exoplanet-archive:GJ 581 e"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 354.07234,
+      "latitudeDeg": 40.02208,
+      "distancePc": 6.2981,
+      "errorMinusPc": -0.002095,
+      "errorPlusPc": 0.002095,
+      "positionLy": {
+        "x": 15.646619981200542,
+        "y": -1.6245554644641043,
+        "z": 13.209984315357971
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            16,
+            -2,
+            13
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            4,
+            0,
+            3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 338 B",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 338 B b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 164.94013,
+      "latitudeDeg": 42.66615,
+      "distancePc": 6.33256,
+      "errorMinusPc": -0.00168,
+      "errorPlusPc": 0.00167,
+      "positionLy": {
+        "x": -14.665626196503359,
+        "y": 3.946072086384883,
+        "z": 13.997772501889846
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -15,
+            4,
+            14
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -4,
+            1,
+            3
+          ],
+          "radialEndpointStable": false
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 625",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 625 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 83.20997,
+      "latitudeDeg": 42.78368,
+      "distancePc": 6.47249,
+      "errorMinusPc": -0.001155,
+      "errorPlusPc": 0.001155,
+      "positionLy": {
+        "x": 1.831808231035187,
+        "y": 15.38477485801391,
+        "z": 14.338891624954583
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            2,
+            15,
+            14
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            4,
+            4
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "HD 219134",
+      "targetIds": [
+        "nasa-exoplanet-archive:HD 219134 b",
+        "nasa-exoplanet-archive:HD 219134 c",
+        "nasa-exoplanet-archive:HD 219134 d",
+        "nasa-exoplanet-archive:HD 219134 f",
+        "nasa-exoplanet-archive:HD 219134 g",
+        "nasa-exoplanet-archive:HD 219134 h"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 109.90724,
+      "latitudeDeg": -3.20073,
+      "distancePc": 6.53127,
+      "errorMinusPc": -0.00385,
+      "errorPlusPc": 0.00384,
+      "positionLy": {
+        "x": -7.242033628077888,
+        "y": 19.998001205966975,
+        "z": -1.189389261726004
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -7,
+            20,
+            -1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            5,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Gl 725 B",
+      "targetIds": [
+        "nasa-exoplanet-archive:Gl 725 B c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 89.28489,
+      "latitudeDeg": 24.2296,
+      "distancePc": 6.842357,
+      "errorMinusPc": null,
+      "errorPlusPc": null,
+      "positionLy": {
+        "x": 0.25399295994785825,
+        "y": 20.34927349402862,
+        "z": 9.15867852705143
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            0,
+            20,
+            9
+          ],
+          "radialEndpointStable": null
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            0,
+            5,
+            2
+          ],
+          "radialEndpointStable": null
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            1
+          ],
+          "radialEndpointStable": null
+        }
+      ]
+    },
+    {
+      "name": "LTT 1445 A",
+      "targetIds": [
+        "nasa-exoplanet-archive:LTT 1445 A b",
+        "nasa-exoplanet-archive:LTT 1445 A c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 200.48712,
+      "latitudeDeg": -58.07573,
+      "distancePc": 6.86929,
+      "errorMinusPc": -0.003805,
+      "errorPlusPc": 0.003805,
+      "positionLy": {
+        "x": -11.098174959622913,
+        "y": -4.14659421976504,
+        "z": -19.015877564938283
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -11,
+            -4,
+            -19
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -3,
+            -1,
+            -5
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 393",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 393 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 244.47566,
+      "latitudeDeg": 46.88333,
+      "distancePc": 7.03149,
+      "errorMinusPc": -0.002485,
+      "errorPlusPc": 0.002485,
+      "positionLy": {
+        "x": -6.754200004012058,
+        "y": -14.145007412464247,
+        "z": 16.74072851784396
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -7,
+            -14,
+            17
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            -4,
+            4
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            -1,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 4274",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 4274 b",
+        "nasa-exoplanet-archive:GJ 4274 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 40.6105,
+      "latitudeDeg": -54.55938,
+      "distancePc": 7.23556,
+      "errorMinusPc": -0.01308,
+      "errorPlusPc": 0.01313,
+      "positionLy": {
+        "x": 10.388410966807019,
+        "y": 8.907247931431828,
+        "z": -19.22670017030363
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            10,
+            9,
+            -19
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            3,
+            2,
+            -5
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            1,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 667 C",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 667 C b",
+        "nasa-exoplanet-archive:GJ 667 C c",
+        "nasa-exoplanet-archive:GJ 667 C e",
+        "nasa-exoplanet-archive:GJ 667 C f",
+        "nasa-exoplanet-archive:GJ 667 C g"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 351.84167,
+      "latitudeDeg": 1.41002,
+      "distancePc": 7.24396,
+      "errorMinusPc": -0.00485,
+      "errorPlusPc": 0.00486,
+      "positionLy": {
+        "x": 23.380447178101832,
+        "y": -3.3518185235187254,
+        "z": 0.5813808486372262
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            23,
+            -3,
+            1
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            6,
+            -1,
+            0
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            0,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 514",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 514 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 333.2377,
+      "latitudeDeg": 70.9386,
+      "distancePc": 7.61778,
+      "errorMinusPc": -0.003175,
+      "errorPlusPc": 0.003175,
+      "positionLy": {
+        "x": 7.24502210893102,
+        "y": -3.653742453473378,
+        "z": 23.483554684137324
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            7,
+            -4,
+            23
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            2,
+            -1,
+            6
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 3378",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 3378 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 154.06787,
+      "latitudeDeg": 17.17401,
+      "distancePc": 7.72274,
+      "errorMinusPc": -0.0048,
+      "errorPlusPc": 0.0048,
+      "positionLy": {
+        "x": -21.64207433966554,
+        "y": 10.523828597716301,
+        "z": 7.4374407376238
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -22,
+            11,
+            7
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -5,
+            3,
+            2
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            1,
+            0
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 1151",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 1151 c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 147.86957,
+      "latitudeDeg": 65.72032,
+      "distancePc": 8.03625,
+      "errorMinusPc": -0.00771,
+      "errorPlusPc": 0.00772,
+      "positionLy": {
+        "x": -9.126918405796161,
+        "y": 5.732062161543175,
+        "z": 23.892379849890094
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -9,
+            6,
+            24
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            1,
+            6
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            -1,
+            0,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 486",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 486 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 300.0371,
+      "latitudeDeg": 72.60142,
+      "distancePc": 8.07426,
+      "errorMinusPc": -0.004095,
+      "errorPlusPc": 0.004095,
+      "positionLy": {
+        "x": 3.9416804027117496,
+        "y": -6.816992937739103,
+        "z": 25.129841251008276
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            4,
+            -7,
+            25
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            1,
+            -2,
+            6
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            0,
+            2
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "Gl 686",
+      "targetIds": [
+        "nasa-exoplanet-archive:Gl 686 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 42.24615,
+      "latitudeDeg": 24.29465,
+      "distancePc": 8.15728,
+      "errorMinusPc": -0.00232,
+      "errorPlusPc": 0.00232,
+      "positionLy": {
+        "x": 17.9509054976595,
+        "y": 16.303253233629825,
+        "z": 10.94627648925563
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            18,
+            16,
+            11
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            4,
+            4,
+            3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            1,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "GJ 1289",
+      "targetIds": [
+        "nasa-exoplanet-archive:GJ 1289 b"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 107.92271,
+      "latitudeDeg": -24.33642,
+      "distancePc": 8.35147,
+      "errorMinusPc": -0.00818,
+      "errorPlusPc": 0.00819,
+      "positionLy": {
+        "x": -7.637474881119443,
+        "y": 23.61407170083181,
+        "z": -11.224956811747612
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            -8,
+            24,
+            -11
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            -2,
+            6,
+            -3
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            0,
+            1,
+            -1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    },
+    {
+      "name": "61 Vir",
+      "targetIds": [
+        "nasa-exoplanet-archive:61 Vir b",
+        "nasa-exoplanet-archive:61 Vir c"
+      ],
+      "status": "archive-position",
+      "longitudeDeg": 311.85177,
+      "latitudeDeg": 44.08875,
+      "distancePc": 8.50332,
+      "errorMinusPc": -0.0173,
+      "errorPlusPc": 0.01737,
+      "positionLy": {
+        "x": 13.290999670122764,
+        "y": -14.83816993525204,
+        "z": 19.296618368028092
+      },
+      "cells": [
+        {
+          "sideLy": 1,
+          "index": [
+            13,
+            -15,
+            19
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 4,
+          "index": [
+            3,
+            -4,
+            5
+          ],
+          "radialEndpointStable": true
+        },
+        {
+          "sideLy": 16,
+          "index": [
+            1,
+            -1,
+            1
+          ],
+          "radialEndpointStable": true
+        }
+      ]
+    }
+  ]
+}

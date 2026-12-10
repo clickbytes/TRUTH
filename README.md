@@ -69,6 +69,8 @@ The [native ESO input inventory](iterations/I-0007.md) identifies the NGC 628 PH
 - [Experiment and benchmark contracts](protocols/P-0001.md)
 - [Roadmap and gates](docs/ROADMAP.md)
 - [100-world catalogue implementation and agent coordination plan (Polish)](docs/WORLD-CATALOGUE-PLAN.md)
+- [Frozen world-seed protocol and replay package](sources/world-catalogue/README.md)
+- [NASA spectroscopy coverage protocol and registry](sources/world-catalogue-coverage/README.md)
 - [Sibling repository audit](docs/DEPENDENCIES.md)
 - [Sources and evidence ledger](sources/README.md)
 - [Hypotheses and falsifiers](HYPOTHESIS.md)

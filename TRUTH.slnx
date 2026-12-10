@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/Truth.Causal/Truth.Causal.csproj" />
+    <Project Path="src/Truth.Catalogue/Truth.Catalogue.csproj" />
     <Project Path="src/Truth.Cli/Truth.Cli.csproj" />
     <Project Path="src/Truth.Core/Truth.Core.csproj" />
   </Folder>
