@@ -1,0 +1,1623 @@
+{
+  "protocol": "P-0039",
+  "status": "unresolved_metadata_or_design",
+  "inputs_sha256": {
+    "results/P-0037-mast-metadata.json": "70d581ab499d789183e93bee7cdd24968287ad101b954bb814d0cd3cd7359467",
+    "results/archive-holdings/P-0032/catalog.json": "7648bbb47b35a0bff677f89da8d807a37224054e40a03a6f1bd919a08007119d",
+    "results/P-0020-transit-admission.json": "8d07e909eccfb560980c3c149c37737c92827b6b3cf2f54c284479b392bff72d"
+  },
+  "capture": {
+    "protocol": "P-0039",
+    "python": "3.14.7",
+    "requests": [
+      {
+        "name": "caom9256",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Caom.Filtered",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "obsid,obs_collection,proposal_id,obs_id,target_name,instrument_name,filters,dataproduct_type,calib_level,dataRights,t_exptime,t_min,t_max,sequence_number,provenance_name,dataURL",
+            "filters": [
+              {
+                "paramName": "obs_collection",
+                "values": [
+                  "JWST"
+                ]
+              },
+              {
+                "paramName": "proposal_id",
+                "values": [
+                  "9256"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:06:16.221947+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:06:19 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 19563,
+        "sha256": "53cc160deeacdb3ce35972724d87dbb1c8470b31db614d0e8fbec3f6bb3867b1",
+        "failure": null,
+        "elapsed_seconds": 0.9961,
+        "api_status": "COMPLETE",
+        "api_row_count": 39
+      },
+      {
+        "name": "instrument9256",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Jwst.Filtered.Nirspec",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "program,observtn,visit,filename,cal_ver,expstart,expend,timesys,nints,effexptm,duration,detector,subarray,readpatt,filter,grating,exp_type",
+            "filters": [
+              {
+                "paramName": "program",
+                "values": [
+                  "9256"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:06:17.218318+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:06:21 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 67274,
+        "sha256": "abd121bbfe9a30d4c3f272bc8349f3db23590fb0b7eb91306de749efba3ce7c4",
+        "failure": null,
+        "elapsed_seconds": 2.4278,
+        "api_status": "COMPLETE",
+        "api_row_count": 179
+      },
+      {
+        "name": "visits1331",
+        "url": "https://www.stsci.edu/jwst-program-info/visits/?download=&program=1331",
+        "request": null,
+        "utc": "2026-12-11T01:06:19.646818+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:06:22 GMT",
+          "Content-Type": "application/xml"
+        },
+        "bytes": 1722,
+        "sha256": "43e463a2a4fa2d0287165baa47662e3361098b62e84b0c85c3a8e6167b8efb39",
+        "failure": null,
+        "elapsed_seconds": 0.9846
+      },
+      {
+        "name": "caom1331",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Caom.Filtered",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "obsid,obs_collection,proposal_id,obs_id,target_name,instrument_name,filters,dataproduct_type,calib_level,dataRights,t_exptime,t_min,t_max,sequence_number,provenance_name,dataURL",
+            "filters": [
+              {
+                "paramName": "obs_collection",
+                "values": [
+                  "JWST"
+                ]
+              },
+              {
+                "paramName": "proposal_id",
+                "values": [
+                  "1331"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:06:20.631509+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:06:23 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 6580,
+        "sha256": "5b39535251a39efe2cf03a0f1c2d96e81741e7f4cfb5b78941b9ae0fcc355e0e",
+        "failure": null,
+        "elapsed_seconds": 0.6466,
+        "api_status": "COMPLETE",
+        "api_row_count": 12
+      },
+      {
+        "name": "products9256",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Caom.Products",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "params": {
+            "obsid": "295129097"
+          }
+        },
+        "utc": "2026-12-11T01:06:21.278420+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:06:31 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 38882,
+        "sha256": "706cc3524167d85266ccb1e99c85e5353047f69a8de28a2c5d093e17c8586e0c",
+        "failure": null,
+        "elapsed_seconds": 8.0659,
+        "api_status": "COMPLETE",
+        "api_row_count": 61
+      },
+      {
+        "name": "products1331",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Caom.Products",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "params": {
+            "obsid": "233595071"
+          }
+        },
+        "utc": "2026-12-11T01:06:29.344921+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:06:39 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 38878,
+        "sha256": "1b9ba907c680af7a1b225cae0d645c5df3f8cddf6243bce7e10ae9fa3f10dfa9",
+        "failure": null,
+        "elapsed_seconds": 8.3093,
+        "api_status": "COMPLETE",
+        "api_row_count": 61
+      }
+    ],
+    "max_seconds": 120,
+    "max_bytes_each": 340000,
+    "elapsed_seconds": 21.4328,
+    "captured_bytes": 172899,
+    "retrieved_science_payloads": 0
+  },
+  "reference_status": [
+    {
+      "observation": 1,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "5.65",
+      "caom_group": 233595071,
+      "scheduled_start_ut": "Jun 28, 2023 22:00:15",
+      "scheduled_end_ut": "Jun 29, 2023 03:04:34"
+    },
+    {
+      "observation": 2,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "5.65",
+      "caom_group": 233637653,
+      "scheduled_start_ut": "Oct 28, 2023 21:53:04",
+      "scheduled_end_ut": "Oct 29, 2023 02:39:50"
+    },
+    {
+      "observation": 3,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "5.65",
+      "caom_group": 233595615,
+      "scheduled_start_ut": "Jun 22, 2023 19:07:45",
+      "scheduled_end_ut": "Jun 23, 2023 00:35:02"
+    },
+    {
+      "observation": 4,
+      "visit": 1,
+      "status": "Skipped",
+      "apt_hours": "5.65",
+      "caom_group": null,
+      "scheduled_start_ut": null,
+      "scheduled_end_ut": null
+    },
+    {
+      "observation": 104,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "5.65",
+      "caom_group": 233637651,
+      "scheduled_start_ut": "Jul 23, 2023 07:32:28",
+      "scheduled_end_ut": "Jul 23, 2023 12:22:22"
+    }
+  ],
+  "joint_status": [
+    {
+      "programme": 6456,
+      "observation": 1,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "10.79",
+      "caom_group": 233637993,
+      "caom_catalogue_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 99827.024,
+      "caom_start_end_mjd": [
+        60496.07595940973,
+        60496.43208938657
+      ],
+      "instrument_keywords": null,
+      "scheduled_start_ut": "Jul 5, 2024 01:12:34",
+      "scheduled_end_ut": "Jul 5, 2024 10:23:43",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 6456,
+      "observation": 2,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "5.35",
+      "caom_group": null,
+      "caom_catalogue_uri": null,
+      "caom_t_exptime_seconds_never_charged_hours": null,
+      "caom_start_end_mjd": null,
+      "instrument_keywords": null,
+      "scheduled_start_ut": "Jun 17, 2025 16:41:32",
+      "scheduled_end_ut": "Jun 17, 2025 21:58:30",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 6456,
+      "observation": 3,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "9.2",
+      "caom_group": 233637779,
+      "caom_catalogue_uri": "mast:JWST/product/jw06456-o003_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 83588.736,
+      "caom_start_end_mjd": [
+        60502.16965892361,
+        60502.46867215278
+      ],
+      "instrument_keywords": null,
+      "scheduled_start_ut": "Jul 11, 2024 03:29:24",
+      "scheduled_end_ut": "Jul 11, 2024 11:16:21",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 6456,
+      "observation": 4,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "8.47",
+      "caom_group": null,
+      "caom_catalogue_uri": null,
+      "caom_t_exptime_seconds_never_charged_hours": null,
+      "caom_start_end_mjd": null,
+      "instrument_keywords": null,
+      "scheduled_start_ut": "Jun 5, 2025 11:56:05",
+      "scheduled_end_ut": "Jun 5, 2025 19:54:24",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 6456,
+      "observation": 5,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "6.89",
+      "caom_group": null,
+      "caom_catalogue_uri": null,
+      "caom_t_exptime_seconds_never_charged_hours": null,
+      "caom_start_end_mjd": null,
+      "instrument_keywords": null,
+      "scheduled_start_ut": "Jun 11, 2025 14:19:04",
+      "scheduled_end_ut": "Jun 11, 2025 20:55:53",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 6456,
+      "observation": 15,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "11.37",
+      "caom_group": 233498454,
+      "caom_catalogue_uri": "mast:JWST/product/jw06456-o015_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 105707.184,
+      "caom_start_end_mjd": [
+        60654.65499195602,
+        60655.05894137731
+      ],
+      "instrument_keywords": null,
+      "scheduled_start_ut": "Dec 10, 2024 15:07:35",
+      "scheduled_end_ut": "Dec 11, 2024 01:26:22",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 6,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "6.18",
+      "caom_group": 295129097,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o006_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 26483.336,
+      "caom_start_end_mjd": [
+        60855.88315952546,
+        60856.07978539352
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 11,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256006001_04101_00001",
+          "unique_nrs1_file_segments": 2,
+          "native_effexptm_seconds": 13241.668,
+          "native_duration_seconds": 16129.822,
+          "metadata_times_utc_mjd": [
+            60855.89309763889,
+            60856.07978539352
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 5,
+          "NRS2": 6
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 60855.89309763889,
+        "max_header_expend_mjd_utc": 60856.07978539352,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Jun 29, 2025 20:02:09",
+      "scheduled_end_ut": "Jun 30, 2025 01:56:23",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 7,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "15.28",
+      "caom_group": 355634388,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o007_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 218199.168,
+      "caom_start_end_mjd": [
+        60977.84223092593,
+        60978.39174391203
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 31,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256007001_04101_00001",
+          "unique_nrs1_file_segments": 6,
+          "native_effexptm_seconds": 36366.528,
+          "native_duration_seconds": 44298.47,
+          "metadata_times_utc_mjd": [
+            60977.87903013889,
+            60978.391743912034
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 13,
+          "NRS2": 18
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 60977.87903013889,
+        "max_header_expend_mjd_utc": 60978.391743912034,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Oct 29, 2025 19:34:48",
+      "scheduled_end_ut": "Oct 30, 2025 09:25:40",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 8,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "9.33",
+      "caom_group": 298436661,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o008_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 84900.464,
+      "caom_start_end_mjd": [
+        60867.97404974537,
+        60868.27927038194
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 21,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256008001_04101_00001",
+          "unique_nrs1_file_segments": 4,
+          "native_effexptm_seconds": 21225.116,
+          "native_duration_seconds": 25854.549,
+          "metadata_times_utc_mjd": [
+            60867.98002791667,
+            60868.27927038194
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 9,
+          "NRS2": 12
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 60867.98002791667,
+        "max_header_expend_mjd_utc": 60868.27927038194,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Jul 11, 2025 22:21:02",
+      "scheduled_end_ut": "Jul 12, 2025 06:43:39",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 9,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "10.91",
+      "caom_group": 298686669,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 101003.056,
+      "caom_start_end_mjd": [
+        60874.00856001157,
+        60874.3797531713
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 21,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256009001_04101_00001",
+          "unique_nrs1_file_segments": 4,
+          "native_effexptm_seconds": 25250.764,
+          "native_duration_seconds": 30758.235,
+          "metadata_times_utc_mjd": [
+            60874.02375508102,
+            60874.3797531713
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 9,
+          "NRS2": 12
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 60874.02375508102,
+        "max_header_expend_mjd_utc": 60874.3797531713,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Jul 17, 2025 23:03:52",
+      "scheduled_end_ut": "Jul 18, 2025 09:08:24",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 10,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "10.92",
+      "caom_group": 356837864,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o010_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 101093.52,
+      "caom_start_end_mjd": [
+        60984.05398138889,
+        60984.4240634375
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 21,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256010001_04101_00001",
+          "unique_nrs1_file_segments": 4,
+          "native_effexptm_seconds": 25273.38,
+          "native_duration_seconds": 30785.784,
+          "metadata_times_utc_mjd": [
+            60984.067746493056,
+            60984.4240634375
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 9,
+          "NRS2": 12
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 60984.06774575231,
+        "max_header_expend_mjd_utc": 60984.4240634375,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Nov 5, 2025 00:37:44",
+      "scheduled_end_ut": "Nov 5, 2025 10:12:13",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 11,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "7.75",
+      "caom_group": 361600733,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o011_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 51700.176,
+      "caom_start_end_mjd": [
+        60996.24602100695,
+        60996.51036908565
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 16,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256011001_04101_00001",
+          "unique_nrs1_file_segments": 3,
+          "native_effexptm_seconds": 17233.392,
+          "native_duration_seconds": 20992.186,
+          "metadata_times_utc_mjd": [
+            60996.267403969905,
+            60996.51036908565
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 7,
+          "NRS2": 9
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 60996.267403969905,
+        "max_header_expend_mjd_utc": 60996.51036908565,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Nov 17, 2025 05:11:08",
+      "scheduled_end_ut": "Nov 17, 2025 12:16:30",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 12,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "11.34",
+      "caom_group": 361654093,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o012_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 105426.744,
+      "caom_start_end_mjd": [
+        61002.27082549768,
+        61002.66521696759
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 21,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256012001_04101_00001",
+          "unique_nrs1_file_segments": 4,
+          "native_effexptm_seconds": 26356.686,
+          "native_duration_seconds": 32105.372,
+          "metadata_times_utc_mjd": [
+            61002.29362701389,
+            61002.665216967594
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 9,
+          "NRS2": 12
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 61002.29362701389,
+        "max_header_expend_mjd_utc": 61002.66521770833,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Nov 23, 2025 05:56:29",
+      "scheduled_end_ut": "Nov 23, 2025 15:59:28",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 13,
+      "visit": 1,
+      "status": "Archived",
+      "apt_hours": "10.6",
+      "caom_group": 408062819,
+      "caom_catalogue_uri": "mast:JWST/product/jw09256-o013_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "caom_t_exptime_seconds_never_charged_hours": 97701.12,
+      "caom_start_end_mjd": [
+        61197.32130969907,
+        61197.68911174768
+      ],
+      "instrument_keywords": {
+        "science_metadata_rows": 21,
+        "exploratory_segment_deduplication": {
+          "deduplicated_nrs1_exposure_filename_base": "jw09256013001_04101_00001",
+          "unique_nrs1_file_segments": 4,
+          "native_effexptm_seconds": 24425.28,
+          "native_duration_seconds": 29752.704,
+          "metadata_times_utc_mjd": [
+            61197.34475174768,
+            61197.689111747684
+          ],
+          "l3_caom_t_exptime_equals_segments_times_native_effexptm": true
+        },
+        "native_detector_rows": {
+          "NRS1": 9,
+          "NRS2": 12
+        },
+        "calibration_versions": [
+          "3.0.0"
+        ],
+        "min_header_expstart_mjd_utc": 61197.34475174768,
+        "max_header_expend_mjd_utc": 61197.689111747684,
+        "setup": "NRS_BRIGHTOBJ CLEAR PRISM SUB512 NRSRAPID"
+      },
+      "scheduled_start_ut": "Jun 6, 2026 06:45:45",
+      "scheduled_end_ut": "Jun 6, 2026 16:33:53",
+      "planet_event_midtimes_or_contacts": null
+    },
+    {
+      "programme": 9256,
+      "observation": 14,
+      "visit": 1,
+      "status": "Withdrawn",
+      "apt_hours": "7.08",
+      "caom_group": null,
+      "caom_catalogue_uri": null,
+      "caom_t_exptime_seconds_never_charged_hours": null,
+      "caom_start_end_mjd": null,
+      "instrument_keywords": null,
+      "scheduled_start_ut": null,
+      "scheduled_end_ut": null,
+      "planet_event_midtimes_or_contacts": null
+    }
+  ],
+  "instrument_9256_exp_type_counts": {
+    "NRS_BRIGHTOBJ": 163,
+    "NRS_TACONFIRM": 8,
+    "NRS_WATA": 8
+  },
+  "products_verified_metadata_only": {
+    "9256": {
+      "parent_obsid": 295129097,
+      "dataURI": "mast:JWST/product/jw09256-o006_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "prvversion": "3.0.0",
+      "size": 708128640
+    },
+    "1331": {
+      "parent_obsid": 233595071,
+      "dataURI": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "prvversion": "2.0.1",
+      "size": 634731840
+    }
+  },
+  "cost": {
+    "units": "APT charged visit-hours, as populated in STScI Visit Status; not actual elapsed",
+    "definition": "https://www.stsci.edu/public/help/visit-help-JWST.html",
+    "frozen_relative_tolerance": 0.1,
+    "annual_or_telescope_allocation_is_not_a_substitute": true,
+    "repeat_pairs": [
+      {
+        "observations": [
+          1,
+          2
+        ],
+        "apt_hours": "11.30"
+      },
+      {
+        "observations": [
+          1,
+          3
+        ],
+        "apt_hours": "11.30"
+      },
+      {
+        "observations": [
+          1,
+          104
+        ],
+        "apt_hours": "11.30"
+      },
+      {
+        "observations": [
+          2,
+          3
+        ],
+        "apt_hours": "11.30"
+      },
+      {
+        "observations": [
+          2,
+          104
+        ],
+        "apt_hours": "11.30"
+      },
+      {
+        "observations": [
+          3,
+          104
+        ],
+        "apt_hours": "11.30"
+      }
+    ],
+    "all_charge_screen_rows": [
+      {
+        "programme": 6456,
+        "joint_observation": 1,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.04513274,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 1,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.04513274,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 1,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.04513274,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 1,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.04513274,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 1,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.04513274,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 1,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.04513274,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 2,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.52654867,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 2,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.52654867,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 2,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.52654867,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 2,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.52654867,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 2,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.52654867,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 2,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.52654867,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 3,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.18584071,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 3,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.18584071,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 3,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.18584071,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 3,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.18584071,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 3,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.18584071,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 3,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.18584071,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 4,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.25044248,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 4,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.25044248,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 4,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.25044248,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 4,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.25044248,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 4,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.25044248,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 4,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.25044248,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 5,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.39026549,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 5,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.39026549,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 5,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.39026549,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 5,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.39026549,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 5,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.39026549,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 5,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.39026549,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 15,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": 0.00619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 15,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": 0.00619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 15,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.00619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 15,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": 0.00619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 15,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.00619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 6456,
+        "joint_observation": 15,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.00619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 6,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.45309735,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 6,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.45309735,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 6,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.45309735,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 6,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.45309735,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 6,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.45309735,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 6,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.45309735,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 7,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": 0.35221239,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 7,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": 0.35221239,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 7,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.35221239,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 7,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": 0.35221239,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 7,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.35221239,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 7,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.35221239,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 8,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.17433628,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 8,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.17433628,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 8,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.17433628,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 8,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.17433628,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 8,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.17433628,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 8,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.17433628,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 9,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.03451327,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 9,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.03451327,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 9,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.03451327,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 9,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.03451327,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 9,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.03451327,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 9,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.03451327,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 10,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.03362832,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 10,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.03362832,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 10,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.03362832,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 10,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.03362832,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 10,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.03362832,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 10,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.03362832,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 11,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.31415929,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 11,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.31415929,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 11,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.31415929,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 11,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.31415929,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 11,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.31415929,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 11,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.31415929,
+        "apt_charge_within_10pct": false
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 12,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": 0.00353982,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 12,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": 0.00353982,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 12,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.00353982,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 12,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": 0.00353982,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 12,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.00353982,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 12,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": 0.00353982,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 13,
+        "repeat_observations": [
+          1,
+          2
+        ],
+        "joint_to_repeat_minus_one": -0.0619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 13,
+        "repeat_observations": [
+          1,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.0619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 13,
+        "repeat_observations": [
+          1,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.0619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 13,
+        "repeat_observations": [
+          2,
+          3
+        ],
+        "joint_to_repeat_minus_one": -0.0619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 13,
+        "repeat_observations": [
+          2,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.0619469,
+        "apt_charge_within_10pct": true
+      },
+      {
+        "programme": 9256,
+        "joint_observation": 13,
+        "repeat_observations": [
+          3,
+          104
+        ],
+        "joint_to_repeat_minus_one": -0.0619469,
+        "apt_charge_within_10pct": true
+      }
+    ],
+    "cost_only_candidate_count": 6,
+    "cost_only_row_count": 36
+  },
+  "design": {
+    "archived_reference_count": 4,
+    "joint_status_archived_count": 14,
+    "reference_pair_options": 6,
+    "optimistic_disjoint_block_ceiling": 2,
+    "required_block_floor": 3,
+    "eligible_heldout_blocks": null,
+    "why_unresolved": [
+      "actual b/e event midtimes, contacts and common baseline not verified",
+      "full equivalence of exposure/masks/readout and close-epoch support not verified",
+      "no independent validation arm beyond the four reference visits was admitted",
+      "minimum disjoint-block floor cannot be reached in the frozen reference cohort"
+    ],
+    "gates": {
+      "confirmed_charge_screen": "APT only",
+      "empirical_superiority": "not tested",
+      "holdout_lhs_accessed": false,
+      "science_payloads_opened": false
+    }
+  }
+}
