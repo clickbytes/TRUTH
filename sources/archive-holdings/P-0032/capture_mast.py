@@ -12,15 +12,17 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "sources/archive-holdings/P-0032"
 API = "https://mast.stsci.edu/api/v0/invoke"
+MAX_METADATA_REQUESTS = 80
+MAX_METADATA_REQUESTS = 80
 
 # This third pass queries only proposal IDs linked to allowed P-0028 targets.
 # Host strings are retained for target-level filtering of the response. No LHS
 # 1140 identifier, alias, host, coordinate, or product is in the query set.
 OBS_QUERIES = [
-    {"id": "eps_ind_a_proposal_5037", "planet": "eps Ind A b", "target": "eps Ind A", "collection": "JWST", "proposal_id": "5037"},
-    {"id": "ltt1445a_proposal_2708", "planet": "LTT 1445 A b", "target": "LTT 1445 A", "collection": "JWST", "proposal_id": "2708"},
-    {"id": "gj486_proposal_1743", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST", "proposal_id": "1743"},
-    {"id": "gj486_proposal_1981", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST", "proposal_id": "1981"},
+    {"id": "eps_ind_a_proposal_5037_only", "planet": "eps Ind A b", "target": "eps Ind A", "collection": "JWST", "proposal_id": "5037"},
+    {"id": "ltt1445a_proposal_2708_only", "planet": "LTT 1445 A b", "target": "LTT 1445 A", "collection": "JWST", "proposal_id": "2708"},
+    {"id": "gj486_proposal_1743_only", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST", "proposal_id": "1743"},
+    {"id": "gj486_proposal_1981_only", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST", "proposal_id": "1981"},
 ]
 
 def mast_post(request_obj):
@@ -44,6 +46,10 @@ def capture(name, request_obj):
     stem = OUT / name
     if stem.with_suffix(".json").exists() or stem.with_suffix(".meta.json").exists():
         raise FileExistsError(f"refusing to overwrite immutable capture {name}")
+    if len(list(OUT.glob("*.meta.json"))) >= MAX_METADATA_REQUESTS:
+        raise RuntimeError(f"P-0032 request budget reached ({MAX_METADATA_REQUESTS})")
+    if len(list(OUT.glob("*.meta.json"))) >= MAX_METADATA_REQUESTS:
+        raise RuntimeError(f"P-0032 request budget reached ({MAX_METADATA_REQUESTS})")
     body, meta = mast_post(request_obj)
     if meta.get("truncatedOverLimit"):
         meta["status"] = "response_over_1MiB_truncated"
@@ -62,10 +68,7 @@ def main():
     captures = []
     seen_product_groups = set()
     for spec in OBS_QUERIES:
-        filters = [
-            {"paramName": "target_name", "values": [spec["target"]]},
-            {"paramName": "obs_collection", "values": [spec["collection"]]},
-        ]
+        filters = [{"paramName": "obs_collection", "values": [spec["collection"]]}]
         if "proposal_id" in spec:
             filters.append({"paramName": "proposal_id", "values": [spec["proposal_id"]]})
         request = {"service": "Mast.Caom.Filtered", "params": {"columns": "*", "filters": filters}, "format": "json", "pagesize": 1000, "page": 1, "timeout": 180}
