@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "seedSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
+  "p0030Sha256": "ba2896b779cacc642ce481a2a59e4f16f6cf6cd744dfa7f04802392970eed17f",
+  "p0035Sha256": "1fa5724b6c969e488343f7dbc84f1de4edbe67f5f5bc861b77df75d323181eb0",
+  "cards": [
+    {
+      "targetId": "nasa-exoplanet-archive:TRAPPIST-1 e",
+      "protocol": "P-0030 / P-0035",
+      "question": "Which windows in a follow-up visit help separate planetary and stellar signals?",
+      "status": "unresolved",
+      "scope": "Forecast uses wavelength grids and reported errors from four archived TRAPPIST-1 e visits. Signal shapes are synthetic. The metric shows the registered middle scenario and the range across all nine covariance/prior scenarios. These ranges describe sensitivity, not confidence intervals. The matched visit cost is a model assumption.",
+      "explanations": [
+        "A planetary spectral contrast contributes to the overlapping feature.",
+        "Stellar contamination contributes to the same feature with a different signature in the second window."
+      ],
+      "options": [
+        {
+          "id": "repeat_3.15_3.55",
+          "label": "Retain only 3.15\u20133.55 \u00B5m",
+          "cost": 1,
+          "costUnit": "modeled visit-equivalent",
+          "summary": "Repeat-band information ablation.",
+          "metrics": [
+            {
+              "label": "Posterior SD of planetary amplitude",
+              "estimate": 80.18875,
+              "lower": 54.779755,
+              "upper": 92.170705,
+              "unit": "ppm"
+            }
+          ]
+        },
+        {
+          "id": "add_2.20_2.50",
+          "label": "Retain only 2.20\u20132.50 \u00B5m",
+          "cost": 1,
+          "costUnit": "modeled visit-equivalent",
+          "summary": "Second-band information ablation.",
+          "metrics": [
+            {
+              "label": "Posterior SD of planetary amplitude",
+              "estimate": 81.839111,
+              "lower": 56.352832,
+              "upper": 92.931193,
+              "unit": "ppm"
+            }
+          ]
+        },
+        {
+          "id": "joint_windows",
+          "label": "Retain both PRISM windows",
+          "cost": 1,
+          "costUnit": "modeled visit-equivalent",
+          "summary": "Both windows come from the same additional PRISM visit.",
+          "metrics": [
+            {
+              "label": "Posterior SD of planetary amplitude",
+              "estimate": 80.129464,
+              "lower": 54.675873,
+              "upper": 91.867607,
+              "unit": "ppm"
+            }
+          ]
+        }
+      ],
+      "preferredOptionId": null,
+      "decision": "Keep both windows when processing a PRISM visit. There is no robust new observing recommendation: the fixed-input calibration gate failed. The joint precision gain also did not reach 1 ppm in every case. Before a scheduling decision, measure cross-band covariance and validate a stellar reference from close b/e transits.",
+      "references": [
+        {
+          "label": "Published transit spectra and reductions",
+          "url": "https://doi.org/10.3847/2041-8213/adf42e",
+          "evidence": "archival observation"
+        },
+        {
+          "label": "Observation audit for the four visits",
+          "url": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0020.md",
+          "evidence": "archival observation"
+        },
+        {
+          "label": "Single-band comparison and calibration controls",
+          "url": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0030.md",
+          "evidence": "synthetic analysis"
+        },
+        {
+          "label": "Joint-window calculation",
+          "url": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0035.md",
+          "evidence": "synthetic analysis"
+        },
+        {
+          "label": "Measured repeatability audit",
+          "url": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0033.md",
+          "evidence": "archival observation"
+        },
+        {
+          "label": "Close-transit reference break-even",
+          "url": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0036.md",
+          "evidence": "synthetic analysis"
+        }
+      ],
+      "scenarios": {
+        "label": "Posterior SD of planetary amplitude",
+        "unit": "ppm",
+        "rows": [
+          {
+            "label": "Within-band \u03C1 0.0, amplitude prior r -0.5",
+            "byOption": {
+              "repeat_3.15_3.55": 92.170705,
+              "add_2.20_2.50": 92.931193,
+              "joint_windows": 91.867607
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.0, amplitude prior r 0.0",
+            "byOption": {
+              "repeat_3.15_3.55": 84.066437,
+              "add_2.20_2.50": 85.546046,
+              "joint_windows": 84.064795
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.0, amplitude prior r 0.5",
+            "byOption": {
+              "repeat_3.15_3.55": 68.295575,
+              "add_2.20_2.50": 69.594435,
+              "joint_windows": 68.08902
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.4, amplitude prior r -0.5",
+            "byOption": {
+              "repeat_3.15_3.55": 88.518071,
+              "add_2.20_2.50": 89.442036,
+              "joint_windows": 88.020158
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.4, amplitude prior r 0.0",
+            "byOption": {
+              "repeat_3.15_3.55": 80.18875,
+              "add_2.20_2.50": 81.839111,
+              "joint_windows": 80.129464
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.4, amplitude prior r 0.5",
+            "byOption": {
+              "repeat_3.15_3.55": 64.183427,
+              "add_2.20_2.50": 65.66119,
+              "joint_windows": 64.122108
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.8, amplitude prior r -0.5",
+            "byOption": {
+              "repeat_3.15_3.55": 73.679842,
+              "add_2.20_2.50": 74.854892,
+              "joint_windows": 72.476447
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.8, amplitude prior r 0.0",
+            "byOption": {
+              "repeat_3.15_3.55": 67.589286,
+              "add_2.20_2.50": 69.271887,
+              "joint_windows": 66.98184
+            }
+          },
+          {
+            "label": "Within-band \u03C1 0.8, amplitude prior r 0.5",
+            "byOption": {
+              "repeat_3.15_3.55": 54.779755,
+              "add_2.20_2.50": 56.352832,
+              "joint_windows": 54.675873
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "protocol": "protocols/P-0034.md",
+  "base_commit": "db4b8eb77b572e227c437ddd34f33b1b08dbd46f",
+  "branch": "work/next-earth-titan",
+  "command": "python analysis/P-0034-independent-check.py",
+  "python": "3.14.7",
+  "dependencies": "Python standard library only",
+  "networked_metadata_only": true,
+  "product_arrays_opened": false,
+  "total_saved_P-0034_source_bytes_cap": 1048576,
+  "per_metadata_response_bytes_cap": 262144
+}

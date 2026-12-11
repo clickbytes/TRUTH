@@ -1,0 +1,3337 @@
+{
+  "protocol": "P-0030",
+  "initial_protocol_commit": "3627d4a933079c7478935eb8d82787368a33870a",
+  "final_covariance_and_sign_amendment_commit": "870aea258ee9f4bac5e160624250b3e9f2bcfc74",
+  "final_scope_interpretation_commit": "5ca97b89fcd1fdd392492cc331897603df23b6ac",
+  "final_classification_rule_commit": "532b744",
+  "evidence_type": "synthetic design forecast using reported per-bin errors; measured depths excluded",
+  "recommendation_status": "conditional_no_robust_band_preference",
+  "matched_visit_equivalents": 1,
+  "interpretation": "single-band information ablation; both PRISM windows are simultaneous within a P-0020 visit",
+  "delta_convention": "SD(additional-band arm) - SD(repeat-band arm); negative favors the added-band ablation",
+  "fixed_cost_assumption": "visit-equivalent reported-error scale; this is not a feasible choice between PRISM observing schedules",
+  "reproduction_command": "dotnet run --project analysis/TransitBandChoice/TransitBandChoice.csproj -c Release -- ..\\truth-run-spectra\\runs\\P-0020 results/P-0030-transit-band-choice.json",
+  "runtime_version": "10.0.14",
+  "dotnet_sdk": "10.0.403",
+  "source_code_sha256": "b94dfb37c520e4131202df0f0663064d946677e9f0a58ef52869a24efe09387f",
+  "inputs": [
+    {
+      "file": "visit1.txt",
+      "bytes": 3216,
+      "git_blob_sha1": "70a7bcc110a8582d30e6a87487cf32f441b1a0c1",
+      "expected_git_blob_sha1": "70a7bcc110a8582d30e6a87487cf32f441b1a0c1",
+      "sha256": "4df7eb3f1c0c6e8d07156077b6eb16f3f0e6672a57ad81a88e302c01ceea2366"
+    },
+    {
+      "file": "visit2.txt",
+      "bytes": 3229,
+      "git_blob_sha1": "ec5b7a8293ca727427e97dd3ba1293ac6f0edd76",
+      "expected_git_blob_sha1": "ec5b7a8293ca727427e97dd3ba1293ac6f0edd76",
+      "sha256": "75c67ce331de8ec85485bd18dbde7549adb24ae96d4314964c87b9dd68ebbeae"
+    },
+    {
+      "file": "visit3.txt",
+      "bytes": 3212,
+      "git_blob_sha1": "94a89b49696c3f77a40bc3e134467516f865be53",
+      "expected_git_blob_sha1": "94a89b49696c3f77a40bc3e134467516f865be53",
+      "sha256": "2f9209a690ddbd90bd2cf3736f0ea03b5c735126ee84f77007ee96cfc7ab2369"
+    },
+    {
+      "file": "visit4.txt",
+      "bytes": 3214,
+      "git_blob_sha1": "1bc7315f77ff439670b2516dd4873801d1fc32fb",
+      "expected_git_blob_sha1": "1bc7315f77ff439670b2516dd4873801d1fc32fb",
+      "sha256": "a5f6de55da17dcac87f0e8749c73c96abf1066406c0cde5ba1c2355f2b2a17ac"
+    }
+  ],
+  "input_protocol": "P-0020",
+  "input_run_reference": "../truth-run-spectra/runs/P-0020",
+  "input_validation": "all four files: 67 rows, finite increasing wavelength centres and finite positive errors; depth field not parsed or used",
+  "coverage_by_visit": [
+    {
+      "visit": 1,
+      "bins_1_60_1_75": 2,
+      "bins_2_20_2_50": 4,
+      "bins_3_15_3_55": 4
+    },
+    {
+      "visit": 2,
+      "bins_1_60_1_75": 2,
+      "bins_2_20_2_50": 4,
+      "bins_3_15_3_55": 4
+    },
+    {
+      "visit": 3,
+      "bins_1_60_1_75": 2,
+      "bins_2_20_2_50": 4,
+      "bins_3_15_3_55": 4
+    },
+    {
+      "visit": 4,
+      "bins_1_60_1_75": 2,
+      "bins_2_20_2_50": 4,
+      "bins_3_15_3_55": 4
+    }
+  ],
+  "target": "TRAPPIST-1 e",
+  "holdout": "LHS 1140 b: sealed, not accessed",
+  "wavelengths_um": {
+    "repeat_band": [
+      3.15,
+      3.55
+    ],
+    "added_band": [
+      2.2,
+      2.5
+    ]
+  },
+  "trials": 8192,
+  "seed": 300030,
+  "within_band_rho": [
+    0,
+    0.4,
+    0.8
+  ],
+  "cross_band_rho": 0.3,
+  "atmosphere_stellar_prior_correlations": [
+    -0.5,
+    0,
+    0.5
+  ],
+  "atmospheric_template": "g(3.30,0.12)\u002B0.35*g(2.35,0.08)",
+  "stellar_template": "g(3.30,0.12)\u002B0.90*g(2.35,0.08)",
+  "template_amplitude_controls_ppm": [
+    100,
+    100
+  ],
+  "calibration_controls": [
+    "null",
+    "atmosphere_only_100ppm",
+    "stellar_only_100ppm",
+    "mixed_100_plus_100ppm"
+  ],
+  "classification_rule": "balanced 100 ppm atmosphere-only versus 100 ppm stellar-only; equal priors; paired one-dimensional Gaussian LRT after GLS continuum projection; mixed 100\u002B100 ppm ambiguous when separation \u003C 1.96",
+  "preserved_preanalysis_failures": [
+    "unscaled constant pairwise cross-band rho=0.30 produced a non-positive-definite covariance; aborted before any score or depth read",
+    "constant cross block scaled by sqrt(nA*nB) remained non-positive-definite at rho=0.8; aborted before any score or depth read",
+    "first implementation used wrong cross-block row offset; detected at covariance factorization before any score or depth read"
+  ],
+  "paired_pooled_diagnostics": [
+    {
+      "scenario": 1,
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "repeat_sd_ppm": 92.1707051604421,
+      "added_band_sd_ppm": 92.93119280071694,
+      "delta_band_minus_repeat_ppm": 0.7604876402748459,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 92.47449144757262,
+          "added_band_sd_ppm": 92.96950408563634,
+          "delta_band_minus_repeat_ppm": 0.4950126380637272
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 92.19263902765212,
+          "added_band_sd_ppm": 92.99794604186569,
+          "delta_band_minus_repeat_ppm": 0.8053070142135681
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 91.5781769345346,
+          "added_band_sd_ppm": 92.73722113594708,
+          "delta_band_minus_repeat_ppm": 1.1590442014124847
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 92.0610622982114,
+          "added_band_sd_ppm": 92.89864183570636,
+          "delta_band_minus_repeat_ppm": 0.8375795374949604
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 0.8242358477961851,
+        "sample_sd_delta_ppm": 0.2714288797416214,
+        "min_delta_ppm": 0.4950126380637272,
+        "max_delta_ppm": 1.1590442014124847
+      }
+    },
+    {
+      "scenario": 2,
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": 0,
+      "repeat_sd_ppm": 84.06643718947632,
+      "added_band_sd_ppm": 85.54604608258185,
+      "delta_band_minus_repeat_ppm": 1.4796088931055351,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 84.50610151423663,
+          "added_band_sd_ppm": 85.54623373882855,
+          "delta_band_minus_repeat_ppm": 1.0401322245919147
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 84.098054185179,
+          "added_band_sd_ppm": 85.54637324512225,
+          "delta_band_minus_repeat_ppm": 1.448319059943259
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 83.21971883304941,
+          "added_band_sd_ppm": 85.54510050396696,
+          "delta_band_minus_repeat_ppm": 2.325381670917551
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 83.90868574844185,
+          "added_band_sd_ppm": 85.54588687430163,
+          "delta_band_minus_repeat_ppm": 1.6372011258597752
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.612758520328125,
+        "sample_sd_delta_ppm": 0.5364607492387539,
+        "min_delta_ppm": 1.0401322245919147,
+        "max_delta_ppm": 2.325381670917551
+      }
+    },
+    {
+      "scenario": 3,
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "repeat_sd_ppm": 68.2955745110533,
+      "added_band_sd_ppm": 69.59443489540297,
+      "delta_band_minus_repeat_ppm": 1.2988603843496662,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 68.76691380832625,
+          "added_band_sd_ppm": 69.63879174339054,
+          "delta_band_minus_repeat_ppm": 0.8718779350642905
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 68.3294365948027,
+          "added_band_sd_ppm": 69.67174124799814,
+          "delta_band_minus_repeat_ppm": 1.3423046531954412
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 67.39058492806782,
+          "added_band_sd_ppm": 69.37031251439154,
+          "delta_band_minus_repeat_ppm": 1.979727586323719
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 68.12669645505095,
+          "added_band_sd_ppm": 69.55677086145484,
+          "delta_band_minus_repeat_ppm": 1.4300744064038895
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.405996145246835,
+        "sample_sd_delta_ppm": 0.4542709902502554,
+        "min_delta_ppm": 0.8718779350642905,
+        "max_delta_ppm": 1.979727586323719
+      }
+    },
+    {
+      "scenario": 4,
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "repeat_sd_ppm": 88.51807124490021,
+      "added_band_sd_ppm": 89.4420363250921,
+      "delta_band_minus_repeat_ppm": 0.9239650801918913,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 88.9361094994417,
+          "added_band_sd_ppm": 89.50801692574538,
+          "delta_band_minus_repeat_ppm": 0.5719074263036816
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 88.54337111839169,
+          "added_band_sd_ppm": 89.54280730348809,
+          "delta_band_minus_repeat_ppm": 0.9994361850963998
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 87.74240030320719,
+          "added_band_sd_ppm": 89.14356028473101,
+          "delta_band_minus_repeat_ppm": 1.4011599815238185
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 88.3423387531341,
+          "added_band_sd_ppm": 89.4209589086502,
+          "delta_band_minus_repeat_ppm": 1.0786201555161057
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.0127809371100014,
+        "sample_sd_delta_ppm": 0.34142867471704397,
+        "min_delta_ppm": 0.5719074263036816,
+        "max_delta_ppm": 1.4011599815238185
+      }
+    },
+    {
+      "scenario": 5,
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": 0,
+      "repeat_sd_ppm": 80.1887503725821,
+      "added_band_sd_ppm": 81.83911057894115,
+      "delta_band_minus_repeat_ppm": 1.6503602063590392,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 80.70784802485984,
+          "added_band_sd_ppm": 81.84295006248568,
+          "delta_band_minus_repeat_ppm": 1.1351020376258418
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 80.22004842257391,
+          "added_band_sd_ppm": 81.84497530148012,
+          "delta_band_minus_repeat_ppm": 1.6249268789062086
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 79.23644984228353,
+          "added_band_sd_ppm": 81.82176520770741,
+          "delta_band_minus_repeat_ppm": 2.585315365423881
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 79.97177105236018,
+          "added_band_sd_ppm": 81.83788445307192,
+          "delta_band_minus_repeat_ppm": 1.8661134007117397
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.8028644206669178,
+        "sample_sd_delta_ppm": 0.6038206917621365,
+        "min_delta_ppm": 1.1351020376258418,
+        "max_delta_ppm": 2.585315365423881
+      }
+    },
+    {
+      "scenario": 6,
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "repeat_sd_ppm": 64.18342725470764,
+      "added_band_sd_ppm": 65.66118953737353,
+      "delta_band_minus_repeat_ppm": 1.4777622826658927,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 64.67745658158216,
+          "added_band_sd_ppm": 65.68002292202569,
+          "delta_band_minus_repeat_ppm": 1.002566340443522
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 64.21320194379223,
+          "added_band_sd_ppm": 65.6899431786463,
+          "delta_band_minus_repeat_ppm": 1.4767412348540745
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 63.278186644585325,
+          "added_band_sd_ppm": 65.57567415960331,
+          "delta_band_minus_repeat_ppm": 2.297487515017984
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 63.977050308526024,
+          "added_band_sd_ppm": 65.65516786927684,
+          "delta_band_minus_repeat_ppm": 1.6781175607508132
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.6137281627665985,
+        "sample_sd_delta_ppm": 0.5366429718935357,
+        "min_delta_ppm": 1.002566340443522,
+        "max_delta_ppm": 2.297487515017984
+      }
+    },
+    {
+      "scenario": 7,
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "repeat_sd_ppm": 73.67984196726864,
+      "added_band_sd_ppm": 74.854891593277,
+      "delta_band_minus_repeat_ppm": 1.1750496260083594,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 74.38271780319197,
+          "added_band_sd_ppm": 75.02991853489885,
+          "delta_band_minus_repeat_ppm": 0.6472007317068886
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 73.7180596264855,
+          "added_band_sd_ppm": 75.13079651738884,
+          "delta_band_minus_repeat_ppm": 1.4127368909033464
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 72.47394267997493,
+          "added_band_sd_ppm": 74.19857883154462,
+          "delta_band_minus_repeat_ppm": 1.7246361515696975
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 73.45906773372991,
+          "added_band_sd_ppm": 74.95078730917281,
+          "delta_band_minus_repeat_ppm": 1.4917195754429002
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.3190733374057082,
+        "sample_sd_delta_ppm": 0.46707371983565066,
+        "min_delta_ppm": 0.6472007317068886,
+        "max_delta_ppm": 1.7246361515696975
+      }
+    },
+    {
+      "scenario": 8,
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": 0,
+      "repeat_sd_ppm": 67.58928605032315,
+      "added_band_sd_ppm": 69.27188740585159,
+      "delta_band_minus_repeat_ppm": 1.6826013555284334,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 68.27178608116115,
+          "added_band_sd_ppm": 69.35118899021401,
+          "delta_band_minus_repeat_ppm": 1.0794029090528596
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 67.62633968526004,
+          "added_band_sd_ppm": 69.3968169742812,
+          "delta_band_minus_repeat_ppm": 1.7704772890211586
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 66.42340148905966,
+          "added_band_sd_ppm": 68.97299316414416,
+          "delta_band_minus_repeat_ppm": 2.5495916750845
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 67.37536189967808,
+          "added_band_sd_ppm": 69.31535732067111,
+          "delta_band_minus_repeat_ppm": 1.9399954209930286
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.8348668235378867,
+        "sample_sd_delta_ppm": 0.6046363572885592,
+        "min_delta_ppm": 1.0794029090528596,
+        "max_delta_ppm": 2.5495916750845
+      }
+    },
+    {
+      "scenario": 9,
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "repeat_sd_ppm": 54.77975464459645,
+      "added_band_sd_ppm": 56.35283230424939,
+      "delta_band_minus_repeat_ppm": 1.573077659652938,
+      "per_visit": [
+        {
+          "visit": 1,
+          "repeat_sd_ppm": 55.29778024946623,
+          "added_band_sd_ppm": 56.36136287380355,
+          "delta_band_minus_repeat_ppm": 1.0635826243373216
+        },
+        {
+          "visit": 2,
+          "repeat_sd_ppm": 54.807924675449044,
+          "added_band_sd_ppm": 56.366254212575484,
+          "delta_band_minus_repeat_ppm": 1.5583295371264398
+        },
+        {
+          "visit": 3,
+          "repeat_sd_ppm": 53.89070043456876,
+          "added_band_sd_ppm": 56.320340645591614,
+          "delta_band_minus_repeat_ppm": 2.429640211022857
+        },
+        {
+          "visit": 4,
+          "repeat_sd_ppm": 54.617015783829814,
+          "added_band_sd_ppm": 56.35751304984559,
+          "delta_band_minus_repeat_ppm": 1.7404972660157796
+        }
+      ],
+      "across_four_matched_visits": {
+        "mean_delta_ppm": 1.6980124096255995,
+        "sample_sd_delta_ppm": 0.5654192132481368,
+        "min_delta_ppm": 1.0635826243373216,
+        "max_delta_ppm": 2.429640211022857
+      }
+    }
+  ],
+  "all_registered_control_coverages_in_93_97_percent": false,
+  "added_band_better_in_every_pooled_scenario": false,
+  "independent_check_reference": "results/P-0030-independent-check.json",
+  "scenarios": [
+    {
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 92.47449144757262,
+          "posterior_amp_correlation": -0.6815978451630675,
+          "atmospheric_vs_stellar_classification_accuracy": 0.62957763671875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.29885224772897856
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9984130859375,
+              "bias_ppm": -81.78470305287539
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 6.833370177655437
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9993896484375,
+              "bias_ppm": -74.70976074063901
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 92.19263902765212,
+          "posterior_amp_correlation": -0.6858967043951786,
+          "atmospheric_vs_stellar_classification_accuracy": 0.634033203125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.7270764344810456
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.997314453125,
+              "bias_ppm": -80.56251346986767
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 8.111749405703067
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9989013671875,
+              "bias_ppm": -74.10546145640443
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 91.5781769345346,
+          "posterior_amp_correlation": -0.6953419404731521,
+          "atmospheric_vs_stellar_classification_accuracy": 0.62908935546875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.5191901613322428
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.997314453125,
+              "bias_ppm": -79.57700661476339
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 9.326984750582179
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9981689453125,
+              "bias_ppm": -70.83811095607041
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 92.0610622982114,
+          "posterior_amp_correlation": -0.6879107441938662,
+          "atmospheric_vs_stellar_classification_accuracy": 0.62890625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.5430501689503882
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9979248046875,
+              "bias_ppm": -80.84136033028112
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 6.964364723210231
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999267578125,
+              "bias_ppm": -72.99269389084391
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 92.1707051604421,
+        "atmospheric_stellar_posterior_correlation": -0.6862321254964402,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.6725142144713552,
+        "atmospheric_vs_stellar_classification_accuracy": 0.63372802734375,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.20472762734622127
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.998291015625,
+            "bias_ppm": -80.76285475189961
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 1,
+            "bias_ppm": 7.714953177741501
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9990234375,
+            "bias_ppm": -73.72429495394022
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 92.96950408563634,
+          "posterior_amp_correlation": -0.675426042891491,
+          "atmospheric_vs_stellar_classification_accuracy": 0.64019775390625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.2933827366484119
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.99853515625,
+              "bias_ppm": -84.0044591180552
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 4.241291306061841
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999267578125,
+              "bias_ppm": -79.52601686372418
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 92.99794604186569,
+          "posterior_amp_correlation": -0.6747782446195216,
+          "atmospheric_vs_stellar_classification_accuracy": 0.64385986328125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.7032635530051052
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9976806640625,
+              "bias_ppm": -83.5568341774248
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 5.130471438544143
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9989013671875,
+              "bias_ppm": -80.02686622383433
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 92.73722113594708,
+          "posterior_amp_correlation": -0.6812695647932654,
+          "atmospheric_vs_stellar_classification_accuracy": 0.65460205078125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.4989602347493503
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9974365234375,
+              "bias_ppm": -84.52873487177594
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 3.66690862581214
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9971923828125,
+              "bias_ppm": -81.42700080664864
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 92.89864183570636,
+          "posterior_amp_correlation": -0.6771016121874337,
+          "atmospheric_vs_stellar_classification_accuracy": 0.64508056640625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.5261837560059188
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.99853515625,
+              "bias_ppm": -84.28554878779391
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 3.200996045233527
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999267578125,
+              "bias_ppm": -80.22771625655741
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 92.93119280071694,
+        "atmospheric_stellar_posterior_correlation": -0.6763208282540298,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.7420799870674983,
+        "atmospheric_vs_stellar_classification_accuracy": 0.64715576171875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.1988292527013838
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.998291015625,
+            "bias_ppm": -83.87841536096603
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 1,
+            "bias_ppm": 4.318435028193883
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.99853515625,
+            "bias_ppm": -80.216886252005
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": 0,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 84.50610151423663,
+          "posterior_amp_correlation": -0.4933151637705101,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6322021484375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.18540682618773674
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.997314453125,
+              "bias_ppm": -71.53924869933138
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 28.685032794418984
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999755859375,
+              "bias_ppm": -43.097982342537165
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 84.098054185179,
+          "posterior_amp_correlation": -0.5012776450046144,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6346435546875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.004925716712686395
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.99609375,
+              "bias_ppm": -70.55184656920575
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 28.52125803143767
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -42.43477034078853
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 83.21971883304941,
+          "posterior_amp_correlation": -0.5186399219047486,
+          "atmospheric_vs_stellar_classification_accuracy": 0.63201904296875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.5122319534987146
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9940185546875,
+              "bias_ppm": -69.97897525352154
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 28.83639143046645
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": -39.78320144338948
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 83.90868574844185,
+          "posterior_amp_correlation": -0.504995056578517,
+          "atmospheric_vs_stellar_classification_accuracy": 0.63104248046875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.2218946492605278
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9951171875,
+              "bias_ppm": -69.4684231603672
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 28.70073017223936
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -41.777442519061616
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 84.06643718947632,
+        "atmospheric_stellar_posterior_correlation": -0.5018973240316917,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.6725142144713536,
+        "atmospheric_vs_stellar_classification_accuracy": 0.63232421875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.38535474589174595
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.995849609375,
+            "bias_ppm": -70.527715644755
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 1,
+            "bias_ppm": 28.447006221967392
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9998779296875,
+            "bias_ppm": -41.982300469135744
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": 0,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 85.54623373882855,
+          "posterior_amp_correlation": -0.4882692690846799,
+          "atmospheric_vs_stellar_classification_accuracy": 0.642578125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.18223137274187962
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.998291015625,
+              "bias_ppm": -73.30585236076345
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 28.021264181355587
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -45.52417964143834
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 85.54637324512225,
+          "posterior_amp_correlation": -0.4862123724141573,
+          "atmospheric_vs_stellar_classification_accuracy": 0.64373779296875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.004817203247523048
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.996826171875,
+              "bias_ppm": -73.01264990600828
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 27.574653255351674
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -45.833274334630076
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 85.54510050396696,
+          "posterior_amp_correlation": -0.5058959581536674,
+          "atmospheric_vs_stellar_classification_accuracy": 0.65838623046875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.49529541713744113
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9951171875,
+              "bias_ppm": -73.87947091430594
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 27.38036794303351
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -45.184667473472985
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 85.54588687430163,
+          "posterior_amp_correlation": -0.4934868732953805,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6463623046875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.21636780571029507
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.99609375,
+              "bias_ppm": -72.26610486071293
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 27.654204024169935
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -45.596500019322946
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 85.54604608258185,
+        "atmospheric_stellar_posterior_correlation": -0.4910734398724292,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.7420799870674961,
+        "atmospheric_vs_stellar_classification_accuracy": 0.64581298828125,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.376542669102107
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.99658203125,
+            "bias_ppm": -73.04060863845045
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 1,
+            "bias_ppm": 27.502006204242637
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9998779296875,
+            "bias_ppm": -45.442443841465085
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 68.76691380832625,
+          "posterior_amp_correlation": -0.17821363505989132,
+          "atmospheric_vs_stellar_classification_accuracy": 0.62957763671875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -0.46580380518660297
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9715576171875,
+              "bias_ppm": -67.33348241003235
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.996826171875,
+              "bias_ppm": 40.75385070149727
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9991455078125,
+              "bias_ppm": -26.67138836853492
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 68.3294365948027,
+          "posterior_amp_correlation": -0.18971773529670102,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6302490234375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.12790614213769808
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9691162109375,
+              "bias_ppm": -67.75514363849348
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9959716796875,
+              "bias_ppm": 40.91349424242893
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -26.280299885082826
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 67.39058492806782,
+          "posterior_amp_correlation": -0.21495107366793173,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6341552734375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -0.06532261020724894
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9677734375,
+              "bias_ppm": -66.27556768306422
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9957275390625,
+              "bias_ppm": 41.464307555587
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9990234375,
+              "bias_ppm": -24.644612643388584
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 68.12669645505095,
+          "posterior_amp_correlation": -0.19510326191541622,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6336669921875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.999755859375,
+              "bias_ppm": 0.32104482093608877
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.968994140625,
+              "bias_ppm": -66.66195854433596
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9964599609375,
+              "bias_ppm": 41.192739188184994
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9990234375,
+              "bias_ppm": -26.295360083146463
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 68.2955745110533,
+        "atmospheric_stellar_posterior_correlation": -0.19061483485254307,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.6725142144713532,
+        "atmospheric_vs_stellar_classification_accuracy": 0.63677978515625,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.4308120940515217
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.9674072265625,
+            "bias_ppm": -67.75448556707822
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.99609375,
+            "bias_ppm": 40.35623221400618
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.998779296875,
+            "bias_ppm": -25.940681815741243
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 69.63879174339054,
+          "posterior_amp_correlation": -0.17547321295203247,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6395263671875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.45990573830628523
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.974609375,
+              "bias_ppm": -68.84003793265295
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9974365234375,
+              "bias_ppm": 41.34508819101981
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9991455078125,
+              "bias_ppm": -27.585544567161833
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 69.67174124799814,
+          "posterior_amp_correlation": -0.17191984969966378,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6400146484375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.12715362766469313
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9708251953125,
+              "bias_ppm": -69.79314219651584
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9969482421875,
+              "bias_ppm": 41.29186806003055
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -27.943227231808123
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 69.37031251439154,
+          "posterior_amp_correlation": -0.2057111605700696,
+          "atmospheric_vs_stellar_classification_accuracy": 0.65789794921875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -0.06376317845681351
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9718017578125,
+              "bias_ppm": -69.5725606234027
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9970703125,
+              "bias_ppm": 42.64944252717124
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9993896484375,
+              "bias_ppm": -26.760448949459715
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 69.55677086145484,
+          "posterior_amp_correlation": -0.18446305680650382,
+          "atmospheric_vs_stellar_classification_accuracy": 0.64886474609375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.3164913703314611
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9716796875,
+              "bias_ppm": -68.99644416656548
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.997314453125,
+              "bias_ppm": 41.91391865878605
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -27.896948895800534
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 69.59443489540297,
+        "atmospheric_stellar_posterior_correlation": -0.1803089540628029,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.7420799870674987,
+        "atmospheric_vs_stellar_classification_accuracy": 0.65020751953125,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.42546965425052424
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.96923828125,
+            "bias_ppm": -69.85460943917396
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.9970703125,
+            "bias_ppm": 40.99763530781023
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9991455078125,
+            "bias_ppm": -27.417477732361604
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 88.9361094994417,
+          "posterior_amp_correlation": -0.7271747746878362,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6572265625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.24195058986930473
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.993408203125,
+              "bias_ppm": -74.12129410409683
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 8.122354162516963
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9969482421875,
+              "bias_ppm": -66.57463234323191
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 88.54337111839169,
+          "posterior_amp_correlation": -0.732008982829366,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6575927734375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.054154950675636304
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9931640625,
+              "bias_ppm": -73.81358349259185
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 8.402523386545413
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9959716796875,
+              "bias_ppm": -64.74697186434165
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 87.74240030320719,
+          "posterior_amp_correlation": -0.7419812980026662,
+          "atmospheric_vs_stellar_classification_accuracy": 0.65472412109375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.25762321822977147
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9920654296875,
+              "bias_ppm": -71.77239038530001
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 9.940207234914867
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9970703125,
+              "bias_ppm": -60.69223481770175
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 88.3423387531341,
+          "posterior_amp_correlation": -0.7344975211943375,
+          "atmospheric_vs_stellar_classification_accuracy": 0.658447265625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.000694584423429729
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9918212890625,
+              "bias_ppm": -74.28673654785275
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 9.44277123010358
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.996826171875,
+              "bias_ppm": -63.803277343429336
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 88.51807124490021,
+        "atmospheric_stellar_posterior_correlation": -0.732321639557592,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.8181031117392824,
+        "atmospheric_vs_stellar_classification_accuracy": 0.65789794921875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9998779296875,
+            "bias_ppm": 0.4417955211275222
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.992919921875,
+            "bias_ppm": -74.10132982184246
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 1,
+            "bias_ppm": 8.770326877084848
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.996826171875,
+            "bias_ppm": -65.49458941118155
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 89.50801692574538,
+          "posterior_amp_correlation": -0.7199624479502718,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6693115234375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.23968182221048595
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.992919921875,
+              "bias_ppm": -76.58492820402455
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 5.253294602058753
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99560546875,
+              "bias_ppm": -71.90192774315886
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 89.54280730348809,
+          "posterior_amp_correlation": -0.7195240790619766,
+          "atmospheric_vs_stellar_classification_accuracy": 0.66943359375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.05302906620922716
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.99365234375,
+              "bias_ppm": -77.25212210492516
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 5.101146656839214
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9949951171875,
+              "bias_ppm": -71.50069363822796
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 89.14356028473101,
+          "posterior_amp_correlation": -0.7251901142644039,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6822509765625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.25203068082853775
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9920654296875,
+              "bias_ppm": -77.3582449803062
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 3.7360367111568897
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.994873046875,
+              "bias_ppm": -72.50700616753069
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 89.4209589086502,
+          "posterior_amp_correlation": -0.7211032963070823,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6756591796875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.0006806211240031953
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9918212890625,
+              "bias_ppm": -78.2534607973808
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 1,
+              "bias_ppm": 5.3053280221049866
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99560546875,
+              "bias_ppm": -71.92836585432931
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 89.4420363250921,
+        "atmospheric_stellar_posterior_correlation": -0.7208212243194865,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.904700605355472,
+        "atmospheric_vs_stellar_classification_accuracy": 0.6737060546875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.4343363484715851
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.992919921875,
+            "bias_ppm": -77.63186731099883
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 1,
+            "bias_ppm": 4.993372954115148
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.995361328125,
+            "bias_ppm": -72.79931886751828
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": 0,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 80.70784802485984,
+          "posterior_amp_correlation": -0.5887523637971349,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6573486328125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.4400999173470388
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9954833984375,
+              "bias_ppm": -64.48172254310063
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9993896484375,
+              "bias_ppm": 29.141960358704626
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -35.21897857490063
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 80.22004842257391,
+          "posterior_amp_correlation": -0.5970420545949694,
+          "atmospheric_vs_stellar_classification_accuracy": 0.66162109375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.07573059800813134
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9921875,
+              "bias_ppm": -64.08775447754047
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": 29.78754525567501
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -33.93198631660616
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 79.23644984228353,
+          "posterior_amp_correlation": -0.6140022416238273,
+          "atmospheric_vs_stellar_classification_accuracy": 0.65924072265625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.4383647458292501
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9927978515625,
+              "bias_ppm": -62.48391315745962
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.999267578125,
+              "bias_ppm": 30.24243471010151
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9989013671875,
+              "bias_ppm": -32.38599584767367
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 79.97177105236018,
+          "posterior_amp_correlation": -0.601291949155475,
+          "atmospheric_vs_stellar_classification_accuracy": 0.66033935546875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.36265794641422044
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9925537109375,
+              "bias_ppm": -64.14604937205831
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": 30.162717805773426
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -33.48037913976471
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 80.1887503725821,
+        "atmospheric_stellar_posterior_correlation": -0.5975766537876938,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.8181031117392814,
+        "atmospheric_vs_stellar_classification_accuracy": 0.65966796875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.3674648378947374
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.9931640625,
+            "bias_ppm": -64.27319228084832
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.9993896484375,
+            "bias_ppm": 29.855496125982235
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.999267578125,
+            "bias_ppm": -33.962212209455814
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": 0,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 81.84295006248568,
+          "posterior_amp_correlation": -0.5821169985731777,
+          "atmospheric_vs_stellar_classification_accuracy": 0.67071533203125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": -0.43814105008667165
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9957275390625,
+              "bias_ppm": -66.3297591034684
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": 28.347680220535135
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -37.86183287648882
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 81.84497530148012,
+          "posterior_amp_correlation": -0.5807820317174528,
+          "atmospheric_vs_stellar_classification_accuracy": 0.673095703125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.07506622895750922
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9932861328125,
+              "bias_ppm": -66.72351570885749
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": 28.805926774676102
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -37.55259637317357
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 81.82176520770741,
+          "posterior_amp_correlation": -0.5970215821289783,
+          "atmospheric_vs_stellar_classification_accuracy": 0.68902587890625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.4351304524561422
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.993896484375,
+              "bias_ppm": -66.64999111085643
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.999755859375,
+              "bias_ppm": 28.505385506742
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9989013671875,
+              "bias_ppm": -38.28805674243035
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 81.83788445307192,
+          "posterior_amp_correlation": -0.5855216743531868,
+          "atmospheric_vs_stellar_classification_accuracy": 0.677490234375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.35968138932703386
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9930419921875,
+              "bias_ppm": -67.16403167759279
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 28.97044635470845
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -37.69476093664142
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 81.83911057894115,
+        "atmospheric_stellar_posterior_correlation": -0.5846888380375841,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.9047006053554729,
+        "atmospheric_vs_stellar_classification_accuracy": 0.67498779296875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": 0.3648414100790486
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.993896484375,
+            "bias_ppm": -66.9474438348063
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.99951171875,
+            "bias_ppm": 28.777094964124696
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9993896484375,
+            "bias_ppm": -37.718116744571674
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 64.67745658158216,
+          "posterior_amp_correlation": -0.3301716955253374,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6580810546875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.46513172571136524
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.97509765625,
+              "bias_ppm": -62.836413234325995
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.994140625,
+              "bias_ppm": 43.002311629195276
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9993896484375,
+              "bias_ppm": -20.672938097616935
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 64.21320194379223,
+          "posterior_amp_correlation": -0.34272606253533494,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6624755859375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.7728718161449459
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9736328125,
+              "bias_ppm": -62.311862251392164
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99462890625,
+              "bias_ppm": 42.31332219967356
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": -19.75887876395211
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 63.278186644585325,
+          "posterior_amp_correlation": -0.3685337776367066,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6597900390625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.999755859375,
+              "bias_ppm": 0.08156742645207882
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.971435546875,
+              "bias_ppm": -61.18095677518004
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99365234375,
+              "bias_ppm": 42.81552308136659
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": -18.84196454002455
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 63.977050308526024,
+          "posterior_amp_correlation": -0.34917757479513584,
+          "atmospheric_vs_stellar_classification_accuracy": 0.65850830078125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.999755859375,
+              "bias_ppm": -0.2274623406083787
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9754638671875,
+              "bias_ppm": -62.53409080943403
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9937744140625,
+              "bias_ppm": 42.724162386021135
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999267578125,
+              "bias_ppm": -20.085913315014096
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 64.18342725470764,
+        "atmospheric_stellar_posterior_correlation": -0.3435370384818231,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.8181031117392807,
+        "atmospheric_vs_stellar_classification_accuracy": 0.6607666015625,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9998779296875,
+            "bias_ppm": -0.1546941284940336
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.9765625,
+            "bias_ppm": -62.12713046602502
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.9949951171875,
+            "bias_ppm": 42.480306322908135
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.999267578125,
+            "bias_ppm": -19.798427739575274
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.4,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 65.68002292202569,
+          "posterior_amp_correlation": -0.3247690400602765,
+          "atmospheric_vs_stellar_classification_accuracy": 0.67138671875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 1,
+              "bias_ppm": 0.4623064353474485
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9771728515625,
+              "bias_ppm": -64.39892873997381
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9947509765625,
+              "bias_ppm": 43.507470849376226
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999755859375,
+              "bias_ppm": -21.72519914548083
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 65.6899431786463,
+          "posterior_amp_correlation": -0.322299998125374,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6748046875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.7732981090918114
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9747314453125,
+              "bias_ppm": -64.45408098111284
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.995361328125,
+              "bias_ppm": 42.761179252804986
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": -21.45310825055323
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 65.57567415960331,
+          "posterior_amp_correlation": -0.35196550540793414,
+          "atmospheric_vs_stellar_classification_accuracy": 0.6866455078125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": 0.08088942423044028
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.974609375,
+              "bias_ppm": -64.66348723714887
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.994873046875,
+              "bias_ppm": 43.85532439398374
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999755859375,
+              "bias_ppm": -21.280732684518952
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 65.65516786927684,
+          "posterior_amp_correlation": -0.33104039072571684,
+          "atmospheric_vs_stellar_classification_accuracy": 0.67645263671875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.999755859375,
+              "bias_ppm": -0.22683693671434882
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9769287109375,
+              "bias_ppm": -65.0233551759047
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9957275390625,
+              "bias_ppm": 43.35325642397801
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.999267578125,
+              "bias_ppm": -21.9453248276932
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 65.66118953737353,
+        "atmospheric_stellar_posterior_correlation": -0.3295096792759735,
+        "atmospheric_vs_stellar_control_separation_sigma": 0.9047006053554718,
+        "atmospheric_vs_stellar_classification_accuracy": 0.67730712890625,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 1,
+            "bias_ppm": -0.15407055036143502
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.97802734375,
+            "bias_ppm": -64.34763833479636
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.99609375,
+            "bias_ppm": 43.08124821674516
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.999267578125,
+            "bias_ppm": -21.41738259443379
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 74.38271780319197,
+          "posterior_amp_correlation": -0.824584946902803,
+          "atmospheric_vs_stellar_classification_accuracy": 0.75836181640625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.997314453125,
+              "bias_ppm": 1.1970250078089764
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9735107421875,
+              "bias_ppm": -51.019902256656465
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99609375,
+              "bias_ppm": 8.061080801515258
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9794921875,
+              "bias_ppm": -43.422910880984446
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 73.7180596264855,
+          "posterior_amp_correlation": -0.8286185164933326,
+          "atmospheric_vs_stellar_classification_accuracy": 0.7576904296875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9979248046875,
+              "bias_ppm": 1.5253872911529114
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9732666015625,
+              "bias_ppm": -50.05966033636655
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9962158203125,
+              "bias_ppm": 8.504667885879023
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.981689453125,
+              "bias_ppm": -40.77402376312194
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 72.47394267997493,
+          "posterior_amp_correlation": -0.8364442887170899,
+          "atmospheric_vs_stellar_classification_accuracy": 0.7607421875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9967041015625,
+              "bias_ppm": 0.10638673506231455
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9713134765625,
+              "bias_ppm": -47.89716527124587
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9962158203125,
+              "bias_ppm": 9.662480290460023
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.98291015625,
+              "bias_ppm": -37.61090611071769
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 73.45906773372991,
+          "posterior_amp_correlation": -0.8302176338583871,
+          "atmospheric_vs_stellar_classification_accuracy": 0.76055908203125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.996337890625,
+              "bias_ppm": 0.030732794227929204
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9732666015625,
+              "bias_ppm": -49.29899797863017
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.996337890625,
+              "bias_ppm": 8.50500774376994
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9842529296875,
+              "bias_ppm": -40.508755092305826
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 73.67984196726864,
+        "atmospheric_stellar_posterior_correlation": -0.8288535118064465,
+        "atmospheric_vs_stellar_control_separation_sigma": 1.4110496948522495,
+        "atmospheric_vs_stellar_classification_accuracy": 0.75836181640625,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9970703125,
+            "bias_ppm": -0.09381670746938713
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.9716796875,
+            "bias_ppm": -51.25356376135683
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.995849609375,
+            "bias_ppm": 8.939940326740881
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9825439453125,
+            "bias_ppm": -40.358038986716316
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": -0.5,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 75.02991853489885,
+          "posterior_amp_correlation": -0.8172187521602395,
+          "atmospheric_vs_stellar_classification_accuracy": 0.7781982421875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9976806640625,
+              "bias_ppm": 1.2012719073101699
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9715576171875,
+              "bias_ppm": -53.326422792872165
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99658203125,
+              "bias_ppm": 5.3800704020816426
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.976318359375,
+              "bias_ppm": -48.41208834961191
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 75.13079651738884,
+          "posterior_amp_correlation": -0.8169936273175884,
+          "atmospheric_vs_stellar_classification_accuracy": 0.77386474609375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9986572265625,
+              "bias_ppm": 1.528511534097628
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9718017578125,
+              "bias_ppm": -53.63291637771358
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.996826171875,
+              "bias_ppm": 5.563712055466457
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.977294921875,
+              "bias_ppm": -47.286636083131086
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 74.19857883154462,
+          "posterior_amp_correlation": -0.8198589034953165,
+          "atmospheric_vs_stellar_classification_accuracy": 0.7996826171875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9970703125,
+              "bias_ppm": 0.1072299871384767
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.966552734375,
+              "bias_ppm": -53.206654792964144
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.996826171875,
+              "bias_ppm": 4.105864788778236
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9747314453125,
+              "bias_ppm": -48.47206688212146
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 74.95078730917281,
+          "posterior_amp_correlation": -0.8174084816354824,
+          "atmospheric_vs_stellar_classification_accuracy": 0.78265380859375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9970703125,
+              "bias_ppm": 0.030831028076691254
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9725341796875,
+              "bias_ppm": -53.24286145245878
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.99658203125,
+              "bias_ppm": 5.042372080848114
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.979736328125,
+              "bias_ppm": -47.91434250766711
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 74.854891593277,
+        "atmospheric_stellar_posterior_correlation": -0.8176544038703627,
+        "atmospheric_vs_stellar_control_separation_sigma": 1.5692916628190248,
+        "atmospheric_vs_stellar_classification_accuracy": 0.783447265625,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9971923828125,
+            "bias_ppm": -0.09419248537982725
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.96826171875,
+            "bias_ppm": -54.751862615956654
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.9970703125,
+            "bias_ppm": 5.445562671729945
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.977294921875,
+            "bias_ppm": -47.342882505195895
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": 0,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 68.27178608116115,
+          "posterior_amp_correlation": -0.7721704561350164,
+          "atmospheric_vs_stellar_classification_accuracy": 0.75531005859375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9989013671875,
+              "bias_ppm": -0.4762672624219156
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9808349609375,
+              "bias_ppm": -46.68546578311624
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9942626953125,
+              "bias_ppm": 26.633878554071856
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9949951171875,
+              "bias_ppm": -20.11126468412222
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 67.62633968526004,
+          "posterior_amp_correlation": -0.7779413584158037,
+          "atmospheric_vs_stellar_classification_accuracy": 0.7572021484375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9991455078125,
+              "bias_ppm": -0.4320889374467796
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9805908203125,
+              "bias_ppm": -45.40213225585733
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9940185546875,
+              "bias_ppm": 25.818665244210976
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.996337890625,
+              "bias_ppm": -19.426266049622782
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 66.42340148905966,
+          "posterior_amp_correlation": -0.7890367291948721,
+          "atmospheric_vs_stellar_classification_accuracy": 0.75958251953125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9979248046875,
+              "bias_ppm": -0.15346145639026965
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9786376953125,
+              "bias_ppm": -44.12710170640491
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9923095703125,
+              "bias_ppm": 25.388383447376516
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9931640625,
+              "bias_ppm": -18.390003060166492
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 67.37536189967808,
+          "posterior_amp_correlation": -0.7802192497180626,
+          "atmospheric_vs_stellar_classification_accuracy": 0.7586669921875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.99755859375,
+              "bias_ppm": 0.18715757749657974
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9794921875,
+              "bias_ppm": -45.38562330945889
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9935302734375,
+              "bias_ppm": 25.999970434990026
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9954833984375,
+              "bias_ppm": -19.410664950327956
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 67.58928605032315,
+        "atmospheric_stellar_posterior_correlation": -0.7782764528143972,
+        "atmospheric_vs_stellar_control_separation_sigma": 1.4110496948522504,
+        "atmospheric_vs_stellar_classification_accuracy": 0.76092529296875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9979248046875,
+            "bias_ppm": 0.07678562893851103
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.9786376953125,
+            "bias_ppm": -46.557948250191494
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.9952392578125,
+            "bias_ppm": 26.97512039043079
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9962158203125,
+            "bias_ppm": -18.838985438928844
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": 0,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 69.35118899021401,
+          "posterior_amp_correlation": -0.7651019226333163,
+          "atmospheric_vs_stellar_classification_accuracy": 0.77587890625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9989013671875,
+              "bias_ppm": -0.48350852006411243
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.980712890625,
+              "bias_ppm": -48.172113984321584
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9945068359375,
+              "bias_ppm": 25.732991275181448
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9942626953125,
+              "bias_ppm": -22.499707511545438
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 69.3968169742812,
+          "posterior_amp_correlation": -0.764360430095967,
+          "atmospheric_vs_stellar_classification_accuracy": 0.77398681640625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.999267578125,
+              "bias_ppm": -0.4383996877435074
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9803466796875,
+              "bias_ppm": -47.823260545105185
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9945068359375,
+              "bias_ppm": 25.0852971604552
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9962158203125,
+              "bias_ppm": -22.578466469336064
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 68.97299316414416,
+          "posterior_amp_correlation": -0.7722216802987154,
+          "atmospheric_vs_stellar_classification_accuracy": 0.80194091796875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9981689453125,
+              "bias_ppm": -0.15847882848984388
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9775390625,
+              "bias_ppm": -47.579366781672725
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.993408203125,
+              "bias_ppm": 23.60143348060894
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9921875,
+              "bias_ppm": -23.617816972885677
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 69.31535732067111,
+          "posterior_amp_correlation": -0.7657006616216111,
+          "atmospheric_vs_stellar_classification_accuracy": 0.780517578125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.998046875,
+              "bias_ppm": 0.19054494837925573
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.978759765625,
+              "bias_ppm": -48.037258263860934
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.994140625,
+              "bias_ppm": 25.071129829302546
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9949951171875,
+              "bias_ppm": -22.991593204766417
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 69.27188740585159,
+        "atmospheric_stellar_posterior_correlation": -0.7664469765219138,
+        "atmospheric_vs_stellar_control_separation_sigma": 1.569291662819024,
+        "atmospheric_vs_stellar_classification_accuracy": 0.78533935546875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.998046875,
+            "bias_ppm": 0.07826026991274818
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.977783203125,
+            "bias_ppm": -48.87757705752183
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.995361328125,
+            "bias_ppm": 25.92910365122784
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.9954833984375,
+            "bias_ppm": -22.190345753612135
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "followup_choice": "repeat_3.15_3.55",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 55.29778024946623,
+          "posterior_amp_correlation": -0.6487618248782129,
+          "atmospheric_vs_stellar_classification_accuracy": 0.76617431640625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -0.2623601036827962
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9720458984375,
+              "bias_ppm": -50.213614794706444
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9871826171875,
+              "bias_ppm": 40.65473664032353
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": -10.790996445723366
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 54.807924675449044,
+          "posterior_amp_correlation": -0.6580620464737302,
+          "atmospheric_vs_stellar_classification_accuracy": 0.75787353515625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9990234375,
+              "bias_ppm": -0.027374780838801897
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9710693359375,
+              "bias_ppm": -49.86951429352281
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.988525390625,
+              "bias_ppm": 39.71233737961919
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -10.410202296888286
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 53.89070043456876,
+          "posterior_amp_correlation": -0.6758514601774209,
+          "atmospheric_vs_stellar_classification_accuracy": 0.76025390625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9990234375,
+              "bias_ppm": 0.2356377252771923
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9696044921875,
+              "bias_ppm": -48.91548642010653
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9862060546875,
+              "bias_ppm": 39.168741122988614
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9993896484375,
+              "bias_ppm": -9.84610310893369
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 54.617015783829814,
+          "posterior_amp_correlation": -0.6617238738650403,
+          "atmospheric_vs_stellar_classification_accuracy": 0.76312255859375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.99951171875,
+              "bias_ppm": 0.06700658875352268
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9671630859375,
+              "bias_ppm": -49.67540715466336
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9866943359375,
+              "bias_ppm": 39.80570388176908
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9990234375,
+              "bias_ppm": -10.25885224022798
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 54.77975464459645,
+        "atmospheric_stellar_posterior_correlation": -0.6586010484419502,
+        "atmospheric_vs_stellar_control_separation_sigma": 1.4110496948522495,
+        "atmospheric_vs_stellar_classification_accuracy": 0.76043701171875,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9996337890625,
+            "bias_ppm": 0.04602771417656374
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.967529296875,
+            "bias_ppm": -50.39095857480193
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.987548828125,
+            "bias_ppm": 39.40740455658594
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.99951171875,
+            "bias_ppm": -10.484568519087773
+          }
+        ]
+      }
+    },
+    {
+      "within_band_rho": 0.8,
+      "atmospheric_stellar_prior_correlation": 0.5,
+      "followup_choice": "add_2.20_2.50",
+      "matched_cost": "one P-0020 visit-equivalent",
+      "visits": [
+        {
+          "visit": 1,
+          "followup_sigma_source": "visit1",
+          "atmospheric_sd_ppm": 56.36136287380355,
+          "posterior_amp_correlation": -0.6413787516637532,
+          "atmospheric_vs_stellar_classification_accuracy": 0.78607177734375,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9998779296875,
+              "bias_ppm": -0.26652629567788294
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9715576171875,
+              "bias_ppm": -51.52190085458929
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9881591796875,
+              "bias_ppm": 40.91811803975853
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9996337890625,
+              "bias_ppm": -11.85546673863729
+            }
+          ]
+        },
+        {
+          "visit": 2,
+          "followup_sigma_source": "visit2",
+          "atmospheric_sd_ppm": 56.366254212575484,
+          "posterior_amp_correlation": -0.6397121264575562,
+          "atmospheric_vs_stellar_classification_accuracy": 0.77691650390625,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.999267578125,
+              "bias_ppm": -0.02786189975606543
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.97119140625,
+              "bias_ppm": -51.878248382209385
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9898681640625,
+              "bias_ppm": 40.26580149694141
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.99951171875,
+              "bias_ppm": -11.869974713453146
+            }
+          ]
+        },
+        {
+          "visit": 3,
+          "followup_sigma_source": "visit3",
+          "atmospheric_sd_ppm": 56.320340645591614,
+          "posterior_amp_correlation": -0.6565070184595231,
+          "atmospheric_vs_stellar_classification_accuracy": 0.8016357421875,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.9991455078125,
+              "bias_ppm": 0.24415635438847474
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.968505859375,
+              "bias_ppm": -51.926788647477174
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9874267578125,
+              "bias_ppm": 39.814983650838286
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9991455078125,
+              "bias_ppm": -12.214754730534281
+            }
+          ]
+        },
+        {
+          "visit": 4,
+          "followup_sigma_source": "visit4",
+          "atmospheric_sd_ppm": 56.35751304984559,
+          "posterior_amp_correlation": -0.6427098460989625,
+          "atmospheric_vs_stellar_classification_accuracy": 0.78399658203125,
+          "mixed_case_ambiguous": true,
+          "control_coverage": [
+            {
+              "control": "null",
+              "coverage": 0.99951171875,
+              "bias_ppm": 0.0684344677407334
+            },
+            {
+              "control": "atmosphere_only_100ppm",
+              "coverage": 0.9671630859375,
+              "bias_ppm": -51.89812685297458
+            },
+            {
+              "control": "stellar_only_100ppm",
+              "coverage": 0.9881591796875,
+              "bias_ppm": 40.390582088165054
+            },
+            {
+              "control": "mixed_100_plus_100ppm",
+              "coverage": 0.9990234375,
+              "bias_ppm": -11.904986314166877
+            }
+          ]
+        }
+      ],
+      "equal_visit_pooled": {
+        "followup_sigma_source": "per-bin RMS across four visits",
+        "atmospheric_sd_ppm": 56.35283230424939,
+        "atmospheric_stellar_posterior_correlation": -0.6443516817532262,
+        "atmospheric_vs_stellar_control_separation_sigma": 1.5692916628190254,
+        "atmospheric_vs_stellar_classification_accuracy": 0.78265380859375,
+        "mixed_case_ambiguous": true,
+        "control_coverage": [
+          {
+            "control": "null",
+            "coverage": 0.9996337890625,
+            "bias_ppm": 0.047010000863978545
+          },
+          {
+            "control": "atmosphere_only_100ppm",
+            "coverage": 0.96728515625,
+            "bias_ppm": -52.378406328232245
+          },
+          {
+            "control": "stellar_only_100ppm",
+            "coverage": 0.988037109375,
+            "bias_ppm": 39.856913162522666
+          },
+          {
+            "control": "mixed_100_plus_100ppm",
+            "coverage": 0.99951171875,
+            "bias_ppm": -12.011858716882315
+          }
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "no future exposure ledger exists; unit cost is a visit-equivalent precision proxy",
+    "synthetic template shapes and nuisance prior are not measured TRAPPIST-1 e or stellar spectra",
+    "P-0020 reported diagonal errors are used; covariance is an assumed sensitivity axis, not measured",
+    "four visits are one host/program and not four planet replications",
+    "no inference about atmospheric composition or methane presence"
+  ]
+}

@@ -1,0 +1,1403 @@
+{
+  "protocol": "P-0032",
+  "question": "Q-0032",
+  "buildUtc": "2026-12-11",
+  "reproductionCommand": "python sources/archive-holdings/P-0032/build_catalog.py",
+  "pythonVersion": "3.14.7",
+  "dependencies": "Python standard library only",
+  "rawMetadataResponsesRetainedLocally": true,
+  "rawResponseFilesCommitted": false,
+  "responseCount": 52,
+  "catalogSha256": "7648bbb47b35a0bff677f89da8d807a37224054e40a03a6f1bd919a08007119d",
+  "catalog": "results/archive-holdings/P-0032/catalog.json",
+  "sourceCaptureHashes": [
+    {
+      "metadataFile": "eps_ind_a_host_jwst.meta.json",
+      "responseFile": "eps_ind_a_host_jwst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "eps Ind A"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:16:03.045120+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "eps_ind_a_proposal_5037.meta.json",
+      "responseFile": "eps_ind_a_proposal_5037.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "eps Ind A"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "5037"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:21:22.160479+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "eps_ind_a_proposal_5037_only.meta.json",
+      "responseFile": "eps_ind_a_proposal_5037_only.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "5037"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:22:41.928830+00:00",
+      "httpStatus": 200,
+      "byteCount": 7458,
+      "responseSha256": "7a9d53d0feb61c8c91e12b1fe487d457674d8d9117db0a3ef3c08c8292bdf38f",
+      "responseStatus": "captured",
+      "responseFileBytes": 7458
+    },
+    {
+      "metadataFile": "eps_ind_ab_jwst.meta.json",
+      "responseFile": "eps_ind_ab_jwst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "eps Ind A b"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:08:50.486973+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "gj486_host_jwst.meta.json",
+      "responseFile": "gj486_host_jwst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "GJ 486"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:16:11.759732+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "gj486_proposal_1743.meta.json",
+      "responseFile": "gj486_proposal_1743.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "GJ 486"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "1743"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:21:23.394391+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "gj486_proposal_1743_only.meta.json",
+      "responseFile": "gj486_proposal_1743_only.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "1743"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:25:12.788546+00:00",
+      "httpStatus": 200,
+      "byteCount": 3796,
+      "responseSha256": "64e42898f188661e5597e1c9214a15ff5e2a16e25d39233da7215ff3dd1ad1fe",
+      "responseStatus": "captured",
+      "responseFileBytes": 3796
+    },
+    {
+      "metadataFile": "gj486_proposal_1981.meta.json",
+      "responseFile": "gj486_proposal_1981.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "GJ 486"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "1981"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:21:23.939376+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "gj486b_jwst.meta.json",
+      "responseFile": "gj486b_jwst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "GJ 486 b"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:08:52.790476+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "ltt1445a_host_jwst.meta.json",
+      "responseFile": "ltt1445a_host_jwst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "LTT 1445 A"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:16:07.164179+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "ltt1445a_proposal_2708.meta.json",
+      "responseFile": "ltt1445a_proposal_2708.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "LTT 1445 A"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "2708"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:21:22.758950+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "ltt1445a_proposal_2708_only.meta.json",
+      "responseFile": "ltt1445a_proposal_2708_only.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "2708"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:24:07.918624+00:00",
+      "httpStatus": 200,
+      "byteCount": 5145,
+      "responseSha256": "3b8df4635e1ec1ea57d36e0fef652ed7912c8072e0e24d5d89fa341550904427",
+      "responseStatus": "captured",
+      "responseFileBytes": 5145
+    },
+    {
+      "metadataFile": "ltt1445ab_hst.meta.json",
+      "responseFile": "ltt1445ab_hst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "LTT 1445 A b"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "HST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:08:52.083308+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "ltt1445ab_jwst.meta.json",
+      "responseFile": "ltt1445ab_jwst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "LTT 1445 A b"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:08:51.346529+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "products_eps_ind_a_proposal_5037_only_263953737.meta.json",
+      "responseFile": "products_eps_ind_a_proposal_5037_only_263953737.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "263953737"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:23:59.889442+00:00",
+      "httpStatus": 200,
+      "byteCount": 7160,
+      "responseSha256": "095b9199b0f9d8b680964ac6044df9fbf8c8e4deb4914b5a6b769862c9f95321",
+      "responseStatus": "captured",
+      "responseFileBytes": 7160
+    },
+    {
+      "metadataFile": "products_eps_ind_a_proposal_5037_only_263953738.meta.json",
+      "responseFile": "products_eps_ind_a_proposal_5037_only_263953738.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "263953738"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:23:00.087640+00:00",
+      "httpStatus": 200,
+      "byteCount": 7160,
+      "responseSha256": "3b9fbbe2652c773f3b409ef0ec37e53e351f4ce0b1344a01b94b44a0c6d6d3ac",
+      "responseStatus": "captured",
+      "responseFileBytes": 7160
+    },
+    {
+      "metadataFile": "products_eps_ind_a_proposal_5037_only_263954104.meta.json",
+      "responseFile": "products_eps_ind_a_proposal_5037_only_263954104.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "263954104"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:22:42.544393+00:00",
+      "httpStatus": 200,
+      "byteCount": 7160,
+      "responseSha256": "f5282ede48b93a49027ba0c76c4b33d2705422e60d6a7b522620cd68df6797da",
+      "responseStatus": "captured",
+      "responseFileBytes": 7160
+    },
+    {
+      "metadataFile": "products_eps_ind_a_proposal_5037_only_263954106.meta.json",
+      "responseFile": "products_eps_ind_a_proposal_5037_only_263954106.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "263954106"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:23:13.238771+00:00",
+      "httpStatus": 200,
+      "byteCount": 7160,
+      "responseSha256": "81579811322b31fba6b5275dda2d224b3759392eb85a2b037dd3da11c8736f68",
+      "responseStatus": "captured",
+      "responseFileBytes": 7160
+    },
+    {
+      "metadataFile": "products_eps_ind_a_proposal_5037_only_344575576.meta.json",
+      "responseFile": "products_eps_ind_a_proposal_5037_only_344575576.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "344575576"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:23:30.535586+00:00",
+      "httpStatus": 200,
+      "byteCount": 72433,
+      "responseSha256": "dbf9782dc3f92cb3f5bf6e502870268cc5242d7d6a73dca2e88995c87e9ebf2b",
+      "responseStatus": "captured",
+      "responseFileBytes": 72433
+    },
+    {
+      "metadataFile": "products_gj486_proposal_1743_only_140374788.meta.json",
+      "responseFile": "products_gj486_proposal_1743_only_140374788.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "140374788"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:25:13.371587+00:00",
+      "httpStatus": 200,
+      "byteCount": 78944,
+      "responseSha256": "1120509360fdce9bcbb159d2bdabbfa7389a54c68aa457d3bfc8ecbb660ceab9",
+      "responseStatus": "captured",
+      "responseFileBytes": 78944
+    },
+    {
+      "metadataFile": "products_ltt1445a_proposal_2708_only_107449901.meta.json",
+      "responseFile": "products_ltt1445a_proposal_2708_only_107449901.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "107449901"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:24:30.105842+00:00",
+      "httpStatus": 200,
+      "byteCount": 78947,
+      "responseSha256": "76e1820990a3499ad37e34901ee0148c9ff359719fc28fb63ce0e57ce3b601c3",
+      "responseStatus": "captured",
+      "responseFileBytes": 78947
+    },
+    {
+      "metadataFile": "products_ltt1445a_proposal_2708_only_163100503.meta.json",
+      "responseFile": "products_ltt1445a_proposal_2708_only_163100503.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "163100503"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:24:08.513689+00:00",
+      "httpStatus": 200,
+      "byteCount": 78947,
+      "responseSha256": "e0561a19f3b09745e8812a9aea18a1f89fb691652e936f9c379b7c3ec10ce36a",
+      "responseStatus": "captured",
+      "responseFileBytes": 78947
+    },
+    {
+      "metadataFile": "products_ltt1445a_proposal_2708_only_90390407.meta.json",
+      "responseFile": "products_ltt1445a_proposal_2708_only_90390407.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "90390407"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:24:47.926917+00:00",
+      "httpStatus": 200,
+      "byteCount": 108552,
+      "responseSha256": "07f685e89c12c043bf73eec5ee9440557ce650989b73c6b18727b57c6f29f183",
+      "responseStatus": "captured",
+      "responseFileBytes": 108552
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_148761276.meta.json",
+      "responseFile": "products_trappist1_host_hst_148761276.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "148761276"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:14:22.819362+00:00",
+      "httpStatus": 200,
+      "byteCount": 29170,
+      "responseSha256": "481dcd1cfc2f4faf301bb26bad000aa3fbc02dc47176cdd32b4c553a48454e56",
+      "responseStatus": "captured",
+      "responseFileBytes": 29170
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_148843132.meta.json",
+      "responseFile": "products_trappist1_host_hst_148843132.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "148843132"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:14:19.411286+00:00",
+      "httpStatus": 200,
+      "byteCount": 26828,
+      "responseSha256": "1356d1f5d5be11209c2e59c7f4fd922ff76cc8bd550d700a49966dc2d86c6403",
+      "responseStatus": "captured",
+      "responseFileBytes": 26828
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_148843133.meta.json",
+      "responseFile": "products_trappist1_host_hst_148843133.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "148843133"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:14:15.624238+00:00",
+      "httpStatus": 200,
+      "byteCount": 26828,
+      "responseSha256": "0bd7f72e85a8e4d869175c17c5951aae83d0b49874f456f0c829a7ce17f8e126",
+      "responseStatus": "captured",
+      "responseFileBytes": 26828
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_149017039.meta.json",
+      "responseFile": "products_trappist1_host_hst_149017039.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "149017039"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:51.171283+00:00",
+      "httpStatus": 200,
+      "byteCount": 44211,
+      "responseSha256": "a3e90699d1da1715c3f4af233521501f526c579dca48f2388d33afc6b40fbf14",
+      "responseStatus": "captured",
+      "responseFileBytes": 44211
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_149017040.meta.json",
+      "responseFile": "products_trappist1_host_hst_149017040.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "149017040"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:45.207265+00:00",
+      "httpStatus": 200,
+      "byteCount": 65770,
+      "responseSha256": "9c77e3b8a519379e75826819edf3ddd3d08c2e24c0ac8cce4435f8f0db0847bb",
+      "responseStatus": "captured",
+      "responseFileBytes": 65770
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_149017041.meta.json",
+      "responseFile": "products_trappist1_host_hst_149017041.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "149017041"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:39.909836+00:00",
+      "httpStatus": 200,
+      "byteCount": 44211,
+      "responseSha256": "7f3528ffd208f26d9b743c36943eaf7793cf1cc231366ffc350b185e1f08f3d0",
+      "responseStatus": "captured",
+      "responseFileBytes": 44211
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_150336327.meta.json",
+      "responseFile": "products_trappist1_host_hst_150336327.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "150336327"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:14:09.177411+00:00",
+      "httpStatus": 200,
+      "byteCount": 26829,
+      "responseSha256": "b806d5cc432415c48f1607543928e76f68d35ac80313d8f974a5652b267ecf3a",
+      "responseStatus": "captured",
+      "responseFileBytes": 26829
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_150336430.meta.json",
+      "responseFile": "products_trappist1_host_hst_150336430.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "150336430"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:14:05.603206+00:00",
+      "httpStatus": 200,
+      "byteCount": 26829,
+      "responseSha256": "910d20ffe658ac05b7a125d38599212568588e041aa44883a0f390f8af3803d4",
+      "responseStatus": "captured",
+      "responseFileBytes": 26829
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_150961599.meta.json",
+      "responseFile": "products_trappist1_host_hst_150961599.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "150961599"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:58.350224+00:00",
+      "httpStatus": 200,
+      "byteCount": 26829,
+      "responseSha256": "d05829dc1d4ac2fe7ef055b0e72db7add80f4ac51c9944adb062ec6e4cc7982a",
+      "responseStatus": "captured",
+      "responseFileBytes": 26829
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_150961600.meta.json",
+      "responseFile": "products_trappist1_host_hst_150961600.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "150961600"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:14:02.388108+00:00",
+      "httpStatus": 200,
+      "byteCount": 26828,
+      "responseSha256": "1e67eb8153fff02beff5e6c848cca75c68a5f99de23dbf3d693af905a0fad00e",
+      "responseStatus": "captured",
+      "responseFileBytes": 26828
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_199065186.meta.json",
+      "responseFile": "products_trappist1_host_hst_199065186.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "199065186"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:55.692861+00:00",
+      "httpStatus": 200,
+      "byteCount": 29614,
+      "responseSha256": "46ec844462940fe8243b08630bd447544be7e04e18c3af6cb7e4e2f4f95e1cc6",
+      "responseStatus": "captured",
+      "responseFileBytes": 29614
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_233002494.meta.json",
+      "responseFile": "products_trappist1_host_hst_233002494.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "233002494"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:31.268046+00:00",
+      "httpStatus": 200,
+      "byteCount": 35050,
+      "responseSha256": "d02b1d1d3c083b391cf7bcef7fd6b87fdb7cb8714415a4b74f6e80c1c7043d4a",
+      "responseStatus": "captured",
+      "responseFileBytes": 35050
+    },
+    {
+      "metadataFile": "products_trappist1_host_hst_233002495.meta.json",
+      "responseFile": "products_trappist1_host_hst_233002495.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "233002495"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:35.377811+00:00",
+      "httpStatus": 200,
+      "byteCount": 35049,
+      "responseSha256": "e964d0c5d237bfed69b886713d55a20e544ba7f291f49c52cb2dab91d0578ed6",
+      "responseStatus": "captured",
+      "responseFileBytes": 35049
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_149244306.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_149244306.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "149244306"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:10.326633+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "341033ae306d207ddec6525bcfd5b15aca94927ab60c70a1fbd59b35fff7da5c",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_149244331.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_149244331.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "149244331"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:15.681593+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "b1d0b1c987106ff7e75c28fcad1fcf2e05a8c9b2483556cddd53c4fdd20c739d",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_150334011.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_150334011.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "150334011"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:58.006125+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "69d46b729a4552e540c2bd5b7a6f2c189138ec0f2d4d339d933cc54ef3c3e727",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_150334012.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_150334012.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "150334012"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:55.106805+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "1a4f0f0f64d9a8a0cea19a7f128e614511a77d895c99bae45ecc52fe5c24eaeb",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_155453574.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_155453574.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "155453574"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:25.461839+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "44e2d59106309a7195fe5bbd843bd80005cbf19c70141ec901e628ec37e4f4f7",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_156122379.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_156122379.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "156122379"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:18.416320+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "fb257c15050160311b96e347c4047c42c3e4825ebced37805af3a9ce299677db",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_186655705.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_186655705.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "186655705"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:13.175933+00:00",
+      "httpStatus": 200,
+      "byteCount": 5975,
+      "responseSha256": "41cc811f613e7e8c0f73b21a0593ef71630b512454bc714e149086e94cc739b7",
+      "responseStatus": "captured",
+      "responseFileBytes": 5975
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_186655707.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_186655707.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "186655707"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:04.154368+00:00",
+      "httpStatus": 200,
+      "byteCount": 110,
+      "responseSha256": "f4b43744dc5ba9b4af312b8a670902e00e0c63b012ccc66b50fcbc6631d4edf1",
+      "responseStatus": "captured",
+      "responseFileBytes": 110
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_233595071.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_233595071.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "233595071"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:51.589572+00:00",
+      "httpStatus": 200,
+      "byteCount": 38878,
+      "responseSha256": "1b9ba907c680af7a1b225cae0d645c5df3f8cddf6243bce7e10ae9fa3f10dfa9",
+      "responseStatus": "captured",
+      "responseFileBytes": 38878
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_233595615.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_233595615.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "233595615"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:48.887108+00:00",
+      "httpStatus": 200,
+      "byteCount": 38878,
+      "responseSha256": "a9e8f2de65e2f11e5ae61f743e2656ee855e9d1d2f085509d7becf6a50fd0fa9",
+      "responseStatus": "captured",
+      "responseFileBytes": 38878
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_233637651.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_233637651.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "233637651"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:14.227128+00:00",
+      "httpStatus": 200,
+      "byteCount": 38878,
+      "responseSha256": "ac773409fdb75116d6a252b924f4db1a96af0c06be9a0613a913729d5b339e44",
+      "responseStatus": "captured",
+      "responseFileBytes": 38878
+    },
+    {
+      "metadataFile": "products_trappist1_host_jwst_1331_233637653.meta.json",
+      "responseFile": "products_trappist1_host_jwst_1331_233637653.json",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "params": {
+          "obsid": "233637653"
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:11.456761+00:00",
+      "httpStatus": 200,
+      "byteCount": 38878,
+      "responseSha256": "4a3628e94726d6810f2927ba0eeeb1ea00d9c9803e55c6232c6ab5c14859c05e",
+      "responseStatus": "captured",
+      "responseFileBytes": 38878
+    },
+    {
+      "metadataFile": "trappist1_host_hst.meta.json",
+      "responseFile": "trappist1_host_hst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "TRAPPIST-1"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "HST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:13:30.159803+00:00",
+      "httpStatus": 200,
+      "byteCount": 63129,
+      "responseSha256": "ec599d1146a62c3098dcace7fcbefaccfbfc75595c5927c83dd5f5907651f253",
+      "responseStatus": "captured",
+      "responseFileBytes": 63129
+    },
+    {
+      "metadataFile": "trappist1_host_jwst_1331.meta.json",
+      "responseFile": "trappist1_host_jwst_1331.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "TRAPPIST-1"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "1331"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:12:10.601457+00:00",
+      "httpStatus": 200,
+      "byteCount": 15143,
+      "responseSha256": "128c89edc429740738e853fd285c6c5e4790313bc37d02ee5105ec9e4a262045",
+      "responseStatus": "captured",
+      "responseFileBytes": 15143
+    },
+    {
+      "metadataFile": "trappist1e_hst.meta.json",
+      "responseFile": "trappist1e_hst.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "TRAPPIST-1 e"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "HST"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:08:49.739131+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    },
+    {
+      "metadataFile": "trappist1e_jwst_1331.meta.json",
+      "responseFile": "trappist1e_jwst_1331.json",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "params": {
+          "columns": "*",
+          "filters": [
+            {
+              "paramName": "target_name",
+              "values": [
+                "TRAPPIST-1 e"
+              ]
+            },
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "1331"
+              ]
+            }
+          ]
+        },
+        "format": "json",
+        "pagesize": 1000,
+        "page": 1,
+        "timeout": 180
+      },
+      "requestUrl": "https://mast.stsci.edu/api/v0/invoke",
+      "utc": "2026-12-11T00:08:48.798628+00:00",
+      "httpStatus": 200,
+      "byteCount": 1481,
+      "responseSha256": "0a0cc9ce2b44c1e3b78da75446514a8566ceafed21f7fe9eaaf934df1a9546ab",
+      "responseStatus": "captured",
+      "responseFileBytes": 1481
+    }
+  ],
+  "observedEmptyQueries": [
+    "Exact planet-name MAST queries for the four allowed targets (six target/collection requests)",
+    "Exact seed-host MAST queries for eps Ind A, LTT 1445 A and GJ 486",
+    "MAST query for GJ 486 b / proposal 1981 with exact target, JWST collection and proposal filters"
+  ],
+  "failedHttpRequests": [],
+  "accessBoundary": "No P-0028 spectral payloads or data arrays were downloaded or opened. No LHS 1140 b identifier or product was queried.",
+  "note": "Raw MAST JSON responses remain in the local ignored source directory. The compact catalog includes response hashes and selected metadata only."
+}
