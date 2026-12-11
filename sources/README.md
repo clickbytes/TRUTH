@@ -30,6 +30,10 @@ Evidence classes: primary paper/official documentation, sibling proposal or comp
 | S022 | [P-0034 bounded archive source record](P-0034-source.md) | Metadata-only EPOXI Earth HRII, EPOXI transit photometry, and Cassini Titan solar-occultation records; no spectra or image arrays retrieved. |
 | S023 | [P-0032 archive holdings protocol](../protocols/P-0032.md), [Q-0032](../questions/Q-0032.md) | Prospective, metadata-only MAST holdings lookup for four P-0023 matches; LHS 1140 b and all associated identifiers are excluded. |
 | S024 | [MAST CAOM field guide](https://mast.stsci.edu/api/v0/_c_a_o_mfields.html), [MAST API services](https://mast.stsci.edu/api/v0/_services.html), [P-0032 catalog](../results/archive-holdings/P-0032/catalog.json), [I-0032](../iterations/I-0032.md) | Public observation and product metadata; no science payloads downloaded. Response bodies remain local with checksums in the manifest. |
+| S025 | [P-0039 archive metadata](P-0039.md) | CAOM, NIRSpec keyword and APT visit-charge records for the paired comparison. |
+| S026 | [P-0041 host matches](P-0041.md), [P-0043 residual designs](P-0043.md) | Numbered public Phase II observation scope. Planning roles are not measured contacts. |
+| S027 | [P-0042 clock and forecast provenance](P-0042.md) | Barycentric keyword records with a separately identified 2024 transit forecast. |
+| S028 | [P-0045 sparse clock slices](P-0045.md), [P-0047 cadence diagnostics](P-0047.md) | Exact FITS header and INT_TIMES ranges only; no spectral or data-quality arrays. |
 
 ## Claim ledger
 The [claim ledger](../claims/development.md) identifies the scope and falsifier of each development result. The archival extraction uses observed astronomical data. Instrument and timing comparisons use simulations. The [P-0001 development subset](../iterations/I-0002.md) has been executed. The full held-out evaluation and physical validation of the [research hypotheses](../HYPOTHESIS.md) remain open.
