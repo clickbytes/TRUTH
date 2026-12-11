@@ -1,0 +1,6 @@
+Initial implementation failures, preserved before correction. Command: `dotnet run --file analysis/P-0029-solar-cube.cs`.
+
+1. Compile failure CS1061: geometryRows was inferred as object[] because Ray returned object, so accessing anonymous properties failed. No scientific outcomes were produced. Corrective change: compare the independently specified Earth/Titan impact parameters directly from frozen constants; reported geometry records remain serialized for inspection.
+2. Runtime failure: file-based .NET execution disables reflection-based JSON serialization by default. No JSON outcome was produced. Corrective change: configure `DefaultJsonTypeInfoResolver` explicitly for this deterministic manifest serializer.
+
+The protocol geometry and scientific calculations have not been changed. Successful execution must still satisfy P-0029 controls.

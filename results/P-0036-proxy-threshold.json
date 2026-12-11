@@ -1,0 +1,201 @@
+{
+  "protocol": "P-0036",
+  "evidence": "illustrative planning model",
+  "readoutScalePpm": 89.05,
+  "measuredErrors": 16,
+  "scenarioCount": 288,
+  "proxyImprovementCount": 62,
+  "zeroOffsetBreakEven": [
+    {
+      "stellarToReadout": 0.5,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 2.23606797749979,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 0.5,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 2.1213203435596424,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 0.5,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 3.5355339059327378,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 0.5,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 3.3541019662496847,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 0.5,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 6.519202405202649,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 0.5,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 6.18465843842649,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 1,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 1.118033988749895,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 1,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.9682458365518543,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 1,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 1.4142135623730951,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 1,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 1.224744871391589,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 1,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 2.23606797749979,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 1,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 1.9364916731037085,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 2,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 0.8149003006503311,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 2,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.6312190586476298,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 2,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 0.8838834764831844,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 2,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.6846531968814576,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 2,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 1.118033988749895,
+      "improvementPossible": false
+    },
+    {
+      "stellarToReadout": 2,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.8660254037844386,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 3,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 0.7556372504853024,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 3,
+      "proxyToReadout": 0.5,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.5603955833842227,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 3,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 0.7856742013183862,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 3,
+      "proxyToReadout": 1,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.5826715823167509,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 3,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0,
+      "minimumProxyCorrelation": 0.8958064164776166,
+      "improvementPossible": true
+    },
+    {
+      "stellarToReadout": 3,
+      "proxyToReadout": 2,
+      "repeatCorrelation": 0.5,
+      "minimumProxyCorrelation": 0.6643478190611888,
+      "improvementPossible": true
+    }
+  ],
+  "illustration": [
+    {
+      "offsetToReadout": 0,
+      "repeatRmsPpm": 199.12185339635627,
+      "proxyRmsPpm": 195.42366908847046,
+      "gainPpm": 3.6981843078858105,
+      "relativeGain": 0.018572468289176136
+    },
+    {
+      "offsetToReadout": 0.25,
+      "repeatRmsPpm": 199.12185339635627,
+      "proxyRmsPpm": 196.07993084709105,
+      "gainPpm": 3.041922549265223,
+      "relativeGain": 0.015276688607403721
+    },
+    {
+      "offsetToReadout": 0.5,
+      "repeatRmsPpm": 199.12185339635627,
+      "proxyRmsPpm": 198.03566800957853,
+      "gainPpm": 1.0861853867777427,
+      "relativeGain": 0.005454877846158168
+    }
+  ]
+}
