@@ -1,0 +1,619 @@
+{
+  "protocol": "P-0046",
+  "inputSha256": {
+    "results/P-0039-readiness.json": "3bea7de56273876ed500f4a99805ece0aa9e6b2473aede943cf298485356afed",
+    "results/P-0042-transit-clock.json": "958e8e63983e508a789100e33e19d115eaf2c47e14679b4895b42fc2b8abe6d9"
+  },
+  "units": "days between native exposure span midpoints; b/e lag is forecast hours",
+  "earliestJointOffsetToAnyReferenceDays": 250.22882116865003,
+  "earliestJointOffsetToNearestRepeatPairDays": 347.823893065648,
+  "referencePairs": [
+    {
+      "repeatObservations": [
+        1,
+        2
+      ],
+      "spanMidpointsBjdTdbMinus2450000Days": [
+        10124.546397442013,
+        10246.530854045352
+      ],
+      "calendarLagDays": 121.98445660333891
+    },
+    {
+      "repeatObservations": [
+        1,
+        3
+      ],
+      "spanMidpointsBjdTdbMinus2450000Days": [
+        10124.546397442013,
+        10118.44204889016
+      ],
+      "calendarLagDays": 6.104348551853036
+    },
+    {
+      "repeatObservations": [
+        1,
+        104
+      ],
+      "spanMidpointsBjdTdbMinus2450000Days": [
+        10124.546397442013,
+        10148.935782148354
+      ],
+      "calendarLagDays": 24.389384706340934
+    },
+    {
+      "repeatObservations": [
+        2,
+        3
+      ],
+      "spanMidpointsBjdTdbMinus2450000Days": [
+        10246.530854045352,
+        10118.44204889016
+      ],
+      "calendarLagDays": 128.08880515519195
+    },
+    {
+      "repeatObservations": [
+        2,
+        104
+      ],
+      "spanMidpointsBjdTdbMinus2450000Days": [
+        10246.530854045352,
+        10148.935782148354
+      ],
+      "calendarLagDays": 97.59507189699798
+    },
+    {
+      "repeatObservations": [
+        3,
+        104
+      ],
+      "spanMidpointsBjdTdbMinus2450000Days": [
+        10118.44204889016,
+        10148.935782148354
+      ],
+      "calendarLagDays": 30.49373325819397
+    }
+  ],
+  "costAndTimingRows": [
+    {
+      "programme": 6456,
+      "jointObservation": 1,
+      "repeatObservations": [
+        1,
+        2
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10496.759675214002,
+      "jointForecastLagHours": 5.618728319968795,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        372.21327777198894,
+        250.22882116865003
+      ],
+      "farthestReferenceAbsoluteDays": 372.21327777198894
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 1,
+      "repeatObservations": [
+        1,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10496.759675214002,
+      "jointForecastLagHours": 5.618728319968795,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        372.21327777198894,
+        378.317626323842
+      ],
+      "farthestReferenceAbsoluteDays": 378.317626323842
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 1,
+      "repeatObservations": [
+        1,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10496.759675214002,
+      "jointForecastLagHours": 5.618728319968795,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        372.21327777198894,
+        347.823893065648
+      ],
+      "farthestReferenceAbsoluteDays": 372.21327777198894
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 1,
+      "repeatObservations": [
+        2,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10496.759675214002,
+      "jointForecastLagHours": 5.618728319968795,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        250.22882116865003,
+        378.317626323842
+      ],
+      "farthestReferenceAbsoluteDays": 378.317626323842
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 1,
+      "repeatObservations": [
+        2,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10496.759675214002,
+      "jointForecastLagHours": 5.618728319968795,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        250.22882116865003,
+        347.823893065648
+      ],
+      "farthestReferenceAbsoluteDays": 347.823893065648
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 1,
+      "repeatObservations": [
+        3,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10496.759675214002,
+      "jointForecastLagHours": 5.618728319968795,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        378.317626323842,
+        347.823893065648
+      ],
+      "farthestReferenceAbsoluteDays": 378.317626323842
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 15,
+      "repeatObservations": [
+        1,
+        2
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10655.37309301853,
+      "jointForecastLagHours": 6.081239759980235,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        530.8266955765175,
+        408.8422389731786
+      ],
+      "farthestReferenceAbsoluteDays": 530.8266955765175
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 15,
+      "repeatObservations": [
+        1,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10655.37309301853,
+      "jointForecastLagHours": 6.081239759980235,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        530.8266955765175,
+        536.9310441283706
+      ],
+      "farthestReferenceAbsoluteDays": 536.9310441283706
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 15,
+      "repeatObservations": [
+        1,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10655.37309301853,
+      "jointForecastLagHours": 6.081239759980235,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        530.8266955765175,
+        506.4373108701766
+      ],
+      "farthestReferenceAbsoluteDays": 530.8266955765175
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 15,
+      "repeatObservations": [
+        2,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10655.37309301853,
+      "jointForecastLagHours": 6.081239759980235,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        408.8422389731786,
+        536.9310441283706
+      ],
+      "farthestReferenceAbsoluteDays": 536.9310441283706
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 15,
+      "repeatObservations": [
+        2,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10655.37309301853,
+      "jointForecastLagHours": 6.081239759980235,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        408.8422389731786,
+        506.4373108701766
+      ],
+      "farthestReferenceAbsoluteDays": 506.4373108701766
+    },
+    {
+      "programme": 6456,
+      "jointObservation": 15,
+      "repeatObservations": [
+        3,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10655.37309301853,
+      "jointForecastLagHours": 6.081239759980235,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        536.9310441283706,
+        506.4373108701766
+      ],
+      "farthestReferenceAbsoluteDays": 536.9310441283706
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 9,
+      "repeatObservations": [
+        1,
+        2
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10874.706310217105,
+      "jointForecastLagHours": 5.803862880013185,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        750.1599127750924,
+        628.1754561717535
+      ],
+      "farthestReferenceAbsoluteDays": 750.1599127750924
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 9,
+      "repeatObservations": [
+        1,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10874.706310217105,
+      "jointForecastLagHours": 5.803862880013185,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        750.1599127750924,
+        756.2642613269454
+      ],
+      "farthestReferenceAbsoluteDays": 756.2642613269454
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 9,
+      "repeatObservations": [
+        1,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10874.706310217105,
+      "jointForecastLagHours": 5.803862880013185,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        750.1599127750924,
+        725.7705280687514
+      ],
+      "farthestReferenceAbsoluteDays": 750.1599127750924
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 9,
+      "repeatObservations": [
+        2,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10874.706310217105,
+      "jointForecastLagHours": 5.803862880013185,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        628.1754561717535,
+        756.2642613269454
+      ],
+      "farthestReferenceAbsoluteDays": 756.2642613269454
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 9,
+      "repeatObservations": [
+        2,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10874.706310217105,
+      "jointForecastLagHours": 5.803862880013185,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        628.1754561717535,
+        725.7705280687514
+      ],
+      "farthestReferenceAbsoluteDays": 725.7705280687514
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 9,
+      "repeatObservations": [
+        3,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10874.706310217105,
+      "jointForecastLagHours": 5.803862880013185,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        756.2642613269454,
+        725.7705280687514
+      ],
+      "farthestReferenceAbsoluteDays": 756.2642613269454
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 10,
+      "repeatObservations": [
+        1,
+        2
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10984.74981843058,
+      "jointForecastLagHours": 5.796802079988993,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        860.2034209885678,
+        738.2189643852289
+      ],
+      "farthestReferenceAbsoluteDays": 860.2034209885678
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 10,
+      "repeatObservations": [
+        1,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10984.74981843058,
+      "jointForecastLagHours": 5.796802079988993,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        860.2034209885678,
+        866.3077695404208
+      ],
+      "farthestReferenceAbsoluteDays": 866.3077695404208
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 10,
+      "repeatObservations": [
+        1,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10984.74981843058,
+      "jointForecastLagHours": 5.796802079988993,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        860.2034209885678,
+        835.8140362822269
+      ],
+      "farthestReferenceAbsoluteDays": 860.2034209885678
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 10,
+      "repeatObservations": [
+        2,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10984.74981843058,
+      "jointForecastLagHours": 5.796802079988993,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        738.2189643852289,
+        866.3077695404208
+      ],
+      "farthestReferenceAbsoluteDays": 866.3077695404208
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 10,
+      "repeatObservations": [
+        2,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10984.74981843058,
+      "jointForecastLagHours": 5.796802079988993,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        738.2189643852289,
+        835.8140362822269
+      ],
+      "farthestReferenceAbsoluteDays": 835.8140362822269
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 10,
+      "repeatObservations": [
+        3,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 10984.74981843058,
+      "jointForecastLagHours": 5.796802079988993,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        866.3077695404208,
+        835.8140362822269
+      ],
+      "farthestReferenceAbsoluteDays": 866.3077695404208
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 13,
+      "repeatObservations": [
+        1,
+        2
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 11198.017708076142,
+      "jointForecastLagHours": 5.29737864001072,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        1073.4713106341296,
+        951.4868540307907
+      ],
+      "farthestReferenceAbsoluteDays": 1073.4713106341296
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 13,
+      "repeatObservations": [
+        1,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 11198.017708076142,
+      "jointForecastLagHours": 5.29737864001072,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        1073.4713106341296,
+        1079.5756591859827
+      ],
+      "farthestReferenceAbsoluteDays": 1079.5756591859827
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 13,
+      "repeatObservations": [
+        1,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 11198.017708076142,
+      "jointForecastLagHours": 5.29737864001072,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        1073.4713106341296,
+        1049.0819259277887
+      ],
+      "farthestReferenceAbsoluteDays": 1073.4713106341296
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 13,
+      "repeatObservations": [
+        2,
+        3
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 11198.017708076142,
+      "jointForecastLagHours": 5.29737864001072,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        951.4868540307907,
+        1079.5756591859827
+      ],
+      "farthestReferenceAbsoluteDays": 1079.5756591859827
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 13,
+      "repeatObservations": [
+        2,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 11198.017708076142,
+      "jointForecastLagHours": 5.29737864001072,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        951.4868540307907,
+        1049.0819259277887
+      ],
+      "farthestReferenceAbsoluteDays": 1049.0819259277887
+    },
+    {
+      "programme": 9256,
+      "jointObservation": 13,
+      "repeatObservations": [
+        3,
+        104
+      ],
+      "jointSpanMidpointBjdTdbMinus2450000Days": 11198.017708076142,
+      "jointForecastLagHours": 5.29737864001072,
+      "signedDaysAfterReferenceSpanMidpoints": [
+        1079.5756591859827,
+        1049.0819259277887
+      ],
+      "farthestReferenceAbsoluteDays": 1079.5756591859827
+    }
+  ],
+  "radiusSensitivity": [
+    {
+      "epochRadiusDays": 30,
+      "eligibleRows": 0,
+      "distinctJointLeads": 0,
+      "optimalDisjointBlockCount": 0,
+      "oneWitness": []
+    },
+    {
+      "epochRadiusDays": 90,
+      "eligibleRows": 0,
+      "distinctJointLeads": 0,
+      "optimalDisjointBlockCount": 0,
+      "oneWitness": []
+    },
+    {
+      "epochRadiusDays": 180,
+      "eligibleRows": 0,
+      "distinctJointLeads": 0,
+      "optimalDisjointBlockCount": 0,
+      "oneWitness": []
+    },
+    {
+      "epochRadiusDays": 365,
+      "eligibleRows": 1,
+      "distinctJointLeads": 1,
+      "optimalDisjointBlockCount": 1,
+      "oneWitness": [
+        {
+          "programme": 6456,
+          "jointObservation": 1,
+          "repeatObservations": [
+            2,
+            104
+          ]
+        }
+      ]
+    },
+    {
+      "epochRadiusDays": 730,
+      "eligibleRows": 13,
+      "distinctJointLeads": 3,
+      "optimalDisjointBlockCount": 2,
+      "oneWitness": [
+        {
+          "programme": 6456,
+          "jointObservation": 1,
+          "repeatObservations": [
+            1,
+            2
+          ]
+        },
+        {
+          "programme": 6456,
+          "jointObservation": 15,
+          "repeatObservations": [
+            3,
+            104
+          ]
+        }
+      ]
+    },
+    {
+      "epochRadiusDays": null,
+      "eligibleRows": 30,
+      "distinctJointLeads": 5,
+      "optimalDisjointBlockCount": 2,
+      "oneWitness": [
+        {
+          "programme": 6456,
+          "jointObservation": 1,
+          "repeatObservations": [
+            1,
+            2
+          ]
+        },
+        {
+          "programme": 6456,
+          "jointObservation": 15,
+          "repeatObservations": [
+            3,
+            104
+          ]
+        }
+      ]
+    }
+  ],
+  "observationalSuperiorityTested": false,
+  "lhs1140bAccessed": false
+}
