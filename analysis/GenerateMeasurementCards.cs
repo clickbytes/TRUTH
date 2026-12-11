@@ -1,9 +1,10 @@
+using System.Globalization;
 using System.Security.Cryptography;
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-if (args.Length != 4)
-    throw new ArgumentException("Supply the frozen seed, the P-0030 report, the P-0035 report and an unused card output path.");
+if (args.Length is < 4 or > 6)
+    throw new ArgumentException("Supply the frozen seed, P-0030, P-0035 and an unused output path, optionally followed by P-0039 and P-0040.");
 
 byte[] seedBytes = File.ReadAllBytes(args[0]);
 string seedHash = Sha256(seedBytes);
@@ -54,6 +55,11 @@ if (!controlsPassed && !meaningfulJointGain)
     decision += " The joint precision gain also did not reach 1 ppm in every case.";
 decision += " Before a scheduling decision, measure cross-band covariance and validate a stellar reference from close b/e transits.";
 
+ArchiveReadiness? readiness = args.Length >= 5 ? ReadArchiveReadiness(args[4]) : null;
+SyntheticVisitPlanning? planning = args.Length == 6 ? ReadSyntheticPlanning(args[5], readiness!) : null;
+if (readiness is not null && preferred)
+    throw new InvalidDataException("This readiness record belongs to an unresolved comparison.");
+
 var card = new Card(target, "P-0030 / P-0035", "Which windows in a follow-up visit help separate planetary and stellar signals?",
     preferred ? "conditional" : "unresolved",
     "Forecast uses wavelength grids and reported errors from four archived TRAPPIST-1 e visits. Signal shapes are synthetic. " +
@@ -67,7 +73,7 @@ var card = new Card(target, "P-0030 / P-0035", "Which windows in a follow-up vis
      new("Single-band comparison and calibration controls", Link("iterations/I-0030.md"), "synthetic analysis"),
      new("Joint-window calculation", Link("iterations/I-0035.md"), "synthetic analysis"),
      new("Measured repeatability audit", Link("iterations/I-0033.md"), "archival observation"),
-     new("Close-transit reference break-even", Link("iterations/I-0036.md"), "synthetic analysis")], scenarioTable);
+     new("Close-transit reference break-even", Link("iterations/I-0036.md"), "synthetic analysis")], scenarioTable, readiness, planning);
 
 using var output = File.Open(args[3], FileMode.CreateNew);
 var format = new CardsJson(new JsonSerializerOptions(CardsJson.Default.Options) { NewLine = "\n" });
@@ -86,14 +92,79 @@ static double MetricValue(JsonElement row, string option) => row.GetProperty("po
 static string Sha256(byte[] bytes) => Convert.ToHexStringLower(SHA256.HashData(bytes));
 static string Link(string path) => "https://github.com/clickbytes/TRUTH/blob/main/" + path;
 
+static ArchiveReadiness ReadArchiveReadiness(string path)
+{
+    const string expected = "3bea7de56273876ed500f4a99805ece0aa9e6b2473aede943cf298485356afed";
+    byte[] bytes = File.ReadAllBytes(path);
+    if (Sha256(bytes) != expected)
+        throw new InvalidDataException("The archive readiness result does not match the frozen P-0039 digest.");
+    using var document = JsonDocument.Parse(bytes);
+    JsonElement source = document.RootElement, cost = source.GetProperty("cost"), design = source.GetProperty("design");
+    string? status = source.GetProperty("status").GetString();
+    JsonElement gates = design.GetProperty("gates");
+    if (source.GetProperty("protocol").GetString() != "P-0039" || status != "unresolved_metadata_or_design" ||
+        gates.GetProperty("confirmed_charge_screen").GetString() != "APT only" ||
+        gates.GetProperty("empirical_superiority").GetString() != "not tested" ||
+        gates.GetProperty("science_payloads_opened").GetBoolean() ||
+        gates.GetProperty("holdout_lhs_accessed").GetBoolean() ||
+        design.GetProperty("eligible_heldout_blocks").ValueKind != JsonValueKind.Null)
+        throw new InvalidDataException("Expected an unresolved archival-metadata-only P-0039 record.");
+
+    decimal repeatHours = cost.GetProperty("repeat_pairs").EnumerateArray().Select(row =>
+        decimal.Parse(row.GetProperty("apt_hours").GetString()!, CultureInfo.InvariantCulture)).Distinct().Single();
+    string[] unresolved = design.GetProperty("why_unresolved").EnumerateArray().Select(value => value.GetString()!).ToArray();
+    return new("P-0039", "archival metadata", expected, status,
+        repeatHours, cost.GetProperty("frozen_relative_tolerance").GetDouble(),
+        cost.GetProperty("cost_only_candidate_count").GetInt32(), design.GetProperty("joint_status_archived_count").GetInt32(),
+        design.GetProperty("archived_reference_count").GetInt32(), design.GetProperty("optimistic_disjoint_block_ceiling").GetInt32(),
+        design.GetProperty("required_block_floor").GetInt32(), unresolved, Link("iterations/I-0039.md"));
+}
+
+static SyntheticVisitPlanning ReadSyntheticPlanning(string path, ArchiveReadiness readiness)
+{
+    const string expected = "9dc645d295898f9abaae12794a033d15a027186de88ac00f63b817b388a52434";
+    byte[] bytes = File.ReadAllBytes(path);
+    if (Sha256(bytes) != expected)
+        throw new InvalidDataException("The synthetic visit planning result does not match the verified P-0040 digest.");
+    using var document = JsonDocument.Parse(bytes);
+    JsonElement source = document.RootElement;
+    if (source.GetProperty("protocol").GetString() != "P-0040" ||
+        source.GetProperty("readinessInputSha256").GetString() != readiness.SourceSha256 ||
+        source.GetProperty("referenceVisitBlockCeiling").GetInt32() != readiness.OptimisticDisjointBlockCeiling)
+        throw new InvalidDataException("P-0040 is detached from the P-0039 readiness record.");
+
+    var central = source.GetProperty("rows").EnumerateArray().Where(IsCentral).ToArray();
+    var largest = central.MaxBy(row => row.GetProperty("blocks").GetInt32());
+    JsonElement firstAdequate = source.GetProperty("firstAdequateBlocks").EnumerateArray().Single(IsCentral)
+        .GetProperty("firstAdequateGridBlocks");
+    return new("P-0040", "synthetic analysis", expected, largest.GetProperty("gain").GetDouble(),
+        largest.GetProperty("rho").GetDouble(), largest.GetProperty("referenceSdPpm").GetDouble(),
+        largest.GetProperty("blocks").GetInt32(), largest.GetProperty("analyticPower").GetDouble(),
+        source.GetProperty("targetPower").GetDouble(),
+        firstAdequate.ValueKind == JsonValueKind.Null ? null : firstAdequate.GetInt32(),
+        Link("iterations/I-0040.md"));
+
+    static bool IsCentral(JsonElement row) => row.GetProperty("gain").GetDouble() == .10 &&
+        row.GetProperty("rho").GetDouble() == .50 && row.GetProperty("referenceSdPpm").GetDouble() == 100 &&
+        !row.GetProperty("heterogeneous").GetBoolean();
+}
+
 record Document(int SchemaVersion, string SeedSha256, string P0030Sha256, string P0035Sha256, Card[] Cards);
 record Card(string TargetId, string Protocol, string Question, string Status, string Scope, string[] Explanations,
-    Option[] Options, string? PreferredOptionId, string Decision, Reference[] References, ScenarioTable Scenarios);
+    Option[] Options, string? PreferredOptionId, string Decision, Reference[] References, ScenarioTable Scenarios,
+    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] ArchiveReadiness? ArchiveReadiness,
+    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] SyntheticVisitPlanning? SyntheticVisitPlanning);
 record Option(string Id, string Label, double Cost, string CostUnit, string Summary, Metric[] Metrics);
 record Metric(string Label, double Estimate, double Lower, double Upper, string Unit);
 record Reference(string Label, string Url, string Evidence);
 record ScenarioTable(string Label, string Unit, ScenarioRow[] Rows);
 record ScenarioRow(string Label, Dictionary<string, double> ByOption);
+record ArchiveReadiness(string Protocol, string Evidence, string SourceSha256, string Status, decimal RepeatPairAptHours,
+    double ChargeMatchTolerance, int CostMatchedJointVisits, int ArchivedJointVisits, int ArchivedRepeatVisits,
+    int OptimisticDisjointBlockCeiling, int RequiredBlockFloor, string[] UnresolvedGaps, string SourceUrl);
+record SyntheticVisitPlanning(string Protocol, string Evidence, string SourceSha256, double HypotheticalRmsGain,
+    double ArmErrorCorrelation, double ValidatorSdPpm, int LargestTestedBlockCount, double ExactModelPowerAtLargestCount,
+    double TargetPower, int? FirstAdequateBlockCount, string SourceUrl);
 
 [JsonSourceGenerationOptions(PropertyNamingPolicy = JsonKnownNamingPolicy.CamelCase, WriteIndented = true)]
 [JsonSerializable(typeof(Document))]

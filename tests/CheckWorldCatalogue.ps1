@@ -3,7 +3,9 @@ param(
     [string] $Seed = 'sources/world-catalogue/seed.json',
     [string] $RunRoot = 'runs',
     [string] $Cards = '',
-    [string] $AppBinary = ''
+    [string] $AppBinary = '',
+    [switch] $ExpectArchiveReadiness,
+    [switch] $ExpectSyntheticVisitPlanning
 )
 
 $ErrorActionPreference = 'Stop'
@@ -93,10 +95,46 @@ try {
                 Assert-Equal (@($case.byOption.PSObject.Properties.Name).Count) $reference.card.options.Count 'Options per scenario'
             }
         }
+        Assert-Equal ($null -ne $reference.card.archiveReadiness) $ExpectArchiveReadiness.IsPresent 'Optional archive-readiness section'
+        Assert-Equal ($null -ne $reference.card.syntheticVisitPlanning) $ExpectSyntheticVisitPlanning.IsPresent 'Optional synthetic planning section'
+        if ($ExpectArchiveReadiness) {
+            $archive = $reference.card.archiveReadiness
+            Assert-Equal $reference.card.status 'unresolved' 'Decision state unchanged'
+            Assert-Equal $reference.card.preferredOptionId $null 'No preferred option added'
+            Assert-Equal ($reference.card.options.id -join ',') 'repeat_3.15_3.55,add_2.20_2.50,joint_windows' 'PRISM options unchanged'
+            Assert-Equal ($reference.card.options[0].costUnit) 'modeled visit-equivalent' 'APT hours not mixed into model costs'
+            Assert-Equal @($reference.card.references | Where-Object url -Match 'I-0039\.md|I-0040\.md').Count 0 'Separate evidence not mixed into PRISM references'
+            Assert-Equal $archive.protocol 'P-0039' 'Readiness protocol'
+            Assert-Equal $archive.evidence 'archival metadata' 'Readiness evidence class'
+            Assert-Equal $archive.status 'unresolved_metadata_or_design' 'Readiness status'
+            Assert-Equal $archive.sourceSha256 (Get-FileHash results/P-0039-readiness.json).Hash.ToLowerInvariant() 'Readiness provenance'
+            Assert-Equal $archive.repeatPairAptHours 11.30 'APT charged time of two e-only visits'
+            Assert-Equal $archive.costMatchedJointVisits 6 'APT-screened joint leads'
+            Assert-Equal $archive.archivedJointVisits 14 'Archived joint leads'
+            Assert-Equal $archive.archivedRepeatVisits 4 'Archived repeat visits'
+            Assert-Equal $archive.optimisticDisjointBlockCeiling 2 'Optimistic metadata ceiling'
+            Assert-Equal $archive.requiredBlockFloor 3 'Design eligibility floor'
+            Assert-Equal @($archive.unresolvedGaps | Where-Object { $_ -match 'midtimes, contacts and common baseline not verified' }).Count 1 'Unverified event windows reported'
+            Assert-Equal ($archive.sourceUrl -match '/iterations/I-0039\.md$') $true 'Readiness source link'
+        }
+        if ($ExpectSyntheticVisitPlanning) {
+            $planning = $reference.card.syntheticVisitPlanning
+            Assert-Equal $planning.protocol 'P-0040' 'Planning protocol'
+            Assert-Equal $planning.evidence 'synthetic analysis' 'Planning evidence class'
+            Assert-Equal $planning.sourceSha256 (Get-FileHash results/P-0040-paired-power.json).Hash.ToLowerInvariant() 'Planning provenance'
+            Assert-Equal $planning.largestTestedBlockCount 768 'Largest synthetic visit count'
+            Assert-Equal ([math]::Round($planning.exactModelPowerAtLargestCount, 4)) .3677 'Central synthetic power'
+            Assert-Equal $planning.firstAdequateBlockCount $null 'No passing size in tested grid'
+            Assert-Equal ($planning.sourceUrl -match '/iterations/I-0040\.md$') $true 'Planning source link'
+        }
+        $page = (Invoke-WebRequest "$base/measurements.html").Content
+        Assert-Equal ($page -match 'id="archive-readiness".*hidden') $true 'Readiness panel hidden before data load'
+        Assert-Equal ($page -match 'id="synthetic-visit-planning".*hidden') $true 'Planning panel hidden before data load'
         $holdout = $measurement.targets | Where-Object id -eq 'nasa-exoplanet-archive:LHS 1140 b'
         if ($null -ne $holdout.card) { throw 'Holdout has a published comparison.' }
     }
-    elseif ($null -ne $measurement.contentSha256 -or @($measurement.targets | Where-Object card).Count -ne 0) {
+    elseif ($ExpectArchiveReadiness -or $ExpectSyntheticVisitPlanning -or $null -ne $measurement.contentSha256 -or
+            @($measurement.targets | Where-Object card).Count -ne 0) {
         throw 'Unexpected recommendations with no sidecar.'
     }
     $target = ($initial.objects | Where-Object kind -eq 'exoplanet' | Select-Object -Last 1).id
