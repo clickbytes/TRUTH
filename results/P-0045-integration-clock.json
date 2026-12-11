@@ -1,0 +1,1648 @@
+{
+  "protocol": "P-0045",
+  "protocol_freeze_git": "d512196",
+  "input_sha256": {
+    "results/P-0042-transit-clock.json": "958e8e63983e508a789100e33e19d115eaf2c47e14679b4895b42fc2b8abe6d9",
+    "results/P-0039-readiness.json": "3bea7de56273876ed500f4a99805ece0aa9e6b2473aede943cf298485356afed"
+  },
+  "synthetic_sparse_and_union_fixture": {
+    "passed": true,
+    "known_coverage_fraction": 0.96,
+    "known_largest_interior_gap_seconds": 4.0,
+    "expected_approved_reads": [
+      [
+        "header",
+        0,
+        2880,
+        0
+      ],
+      [
+        "header",
+        2880,
+        2880,
+        0
+      ],
+      [
+        "header",
+        5760,
+        2880,
+        1
+      ],
+      [
+        "header",
+        17280,
+        2880,
+        2
+      ],
+      [
+        "int_times_data",
+        20160,
+        156,
+        2
+      ]
+    ],
+    "non_timing_bytes_intentionally_unread": 6100
+  },
+  "lookup_failure": null,
+  "capture": {
+    "protocol": "P-0045",
+    "python": "3.14.7",
+    "requests": [
+      {
+        "kind": "lookup",
+        "url": "https://mast.stsci.edu/api/v0.1/path_lookup/?uri=mast%3AJWST%2Fproduct%2Fjw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits&uri=mast%3AJWST%2Fproduct%2Fjw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits&uri=mast%3AJWST%2Fproduct%2Fjw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits&use_cloud_path=True",
+        "mast_uri": null,
+        "hdu": null,
+        "range_inclusive": null,
+        "condition_if_match": null,
+        "object_total_pinned": null,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:12.004578+00:00",
+        "file": "receipt_01.raw",
+        "http": 200,
+        "bytes": 637,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:14 GMT",
+          "Content-Type": "application/json",
+          "Content-Length": "637"
+        },
+        "sha256": "a6e262cad1a8d02b27ac7d878d0029d4d426c83f4e8481c22ede8a5c71f0b84c",
+        "elapsed_seconds": 0.64054
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          0,
+          2879
+        ],
+        "condition_if_match": null,
+        "object_total_pinned": null,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:12.645586+00:00",
+        "file": "receipt_02.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:15 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 0-2879/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "b9ee20cc6068b3fbb5a8fcbe03d7423197dc45c33edf0cee79857e6e815aec11",
+        "elapsed_seconds": 0.6403
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          2880,
+          5759
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:13.286298+00:00",
+        "file": "receipt_03.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:16 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 2880-5759/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "5b8595e9ed254c9620280a7dd8a0d4c383232feaccd61317a938b4484ca1df26",
+        "elapsed_seconds": 0.55445
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          5760,
+          8639
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:13.841130+00:00",
+        "file": "receipt_04.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:17 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 5760-8639/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "2b3cbed634a35b57e1512b50ed465f90c389fdb236d4272bfc14e90a03f4cb2c",
+        "elapsed_seconds": 0.56813
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          8640,
+          11519
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:14.409740+00:00",
+        "file": "receipt_05.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:18 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 8640-11519/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "cd58fc001d2c627f848c881f87f647454c508f68b56843d274c6b4e2badcd816",
+        "elapsed_seconds": 0.56605
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          11520,
+          14399
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:14.976168+00:00",
+        "file": "receipt_06.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:18 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 11520-14399/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "8a8fcda87f29b2bf84143af05f7342314e7e1dbcdf158c8ac85b7b03f5acd96d",
+        "elapsed_seconds": 0.55241
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          14400,
+          17279
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:15.528936+00:00",
+        "file": "receipt_07.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:19 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 14400-17279/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "7f7f753ab53567a0fc4a910190e89377e9539a0298e4fa7be21fc5141fe980a4",
+        "elapsed_seconds": 0.53519
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          17280,
+          20159
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:16.064508+00:00",
+        "file": "receipt_08.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:19 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 17280-20159/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "9ace39c4782f5ce965472d43a6df8e61d7936dae3943015e4356c1ff1418d9ee",
+        "elapsed_seconds": 0.51639
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          20160,
+          23039
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:16.581617+00:00",
+        "file": "receipt_09.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:20 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 20160-23039/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "95be75c216a954a7640444f440c07da21f5f5daebc4c9df0c284b2ab7ff3c7db",
+        "elapsed_seconds": 0.50794
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 1,
+        "range_inclusive": [
+          23040,
+          25919
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:17.090140+00:00",
+        "file": "receipt_10.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:20 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 23040-25919/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "372e8871ab2ca90e7c2a200ad3337498adebc6846d6810d0226ee1f51eb97c14",
+        "elapsed_seconds": 0.52168
+      },
+      {
+        "kind": "int_times_data",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 1,
+        "range_inclusive": [
+          25920,
+          571763
+        ],
+        "condition_if_match": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total_pinned": 634798080,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:17.612238+00:00",
+        "file": "receipt_11.raw",
+        "http": 206,
+        "bytes": 545844,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:21 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "545844",
+          "Content-Range": "bytes 25920-571763/634798080",
+          "ETag": "\"90216d9a52552891d64670ac40b79235-13\"",
+          "Last-Modified": "Wed, 30 Sep 2026 20:11:19 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+        "object_total": 634798080,
+        "sha256": "01a3613ec0c8fbb844cd7f41d4a39c32f8266c81cdcde235a9f78a3e42fccdf2",
+        "elapsed_seconds": 1.11971
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          0,
+          2879
+        ],
+        "condition_if_match": null,
+        "object_total_pinned": null,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:18.763483+00:00",
+        "file": "receipt_12.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:22 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 0-2879/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "8b43550f7ce46350762963ae97fc2f14837f13824c109303b022fdbfbd1afb53",
+        "elapsed_seconds": 0.68025
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          2880,
+          5759
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:19.444248+00:00",
+        "file": "receipt_13.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:23 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 2880-5759/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "e4e1d5aeaa53fe036af6bac0d63ad07d6942e40c6ac8ed5c05635eca9ba233a7",
+        "elapsed_seconds": 0.64363
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          5760,
+          8639
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:20.088713+00:00",
+        "file": "receipt_14.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:23 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 5760-8639/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "e7aa491ce22092fc9edb4ecc07aae4a987720a419623959c4c86d9195f511e07",
+        "elapsed_seconds": 0.56419
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          8640,
+          11519
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:20.653676+00:00",
+        "file": "receipt_15.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:24 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 8640-11519/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "d051526d62200e8dc34d85af06cf09ae0789e8ff39be09f5ab24fb08c28e2973",
+        "elapsed_seconds": 0.54101
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          11520,
+          14399
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:21.195437+00:00",
+        "file": "receipt_16.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:24 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 11520-14399/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "66f5da0642c1048f8b50a1ac8a1751c1191c06643f17247e921904b56f03d584",
+        "elapsed_seconds": 0.52631
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          14400,
+          17279
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:21.722528+00:00",
+        "file": "receipt_17.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:25 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 14400-17279/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "19314112fbaff13cd6ded5d10cf80fe9a802dfa9321b6e59c484562019e67ddd",
+        "elapsed_seconds": 1.47542
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          17280,
+          20159
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:23.198833+00:00",
+        "file": "receipt_18.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:26 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 17280-20159/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "42c377cc835b2943f82dac616d27a6752784d6714c9761b63c4ad78d85467a8f",
+        "elapsed_seconds": 0.53683
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          20160,
+          23039
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:23.736544+00:00",
+        "file": "receipt_19.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:27 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 20160-23039/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "5c97331ed2d6a1033f2023ab795f1859763b57eae801e82094c13753934fb43c",
+        "elapsed_seconds": 0.54093
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 1,
+        "range_inclusive": [
+          23040,
+          25919
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:24.278291+00:00",
+        "file": "receipt_20.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:27 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 23040-25919/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "61da2a707cbf0dabf4dff18796ef70b82b0bcba79af2c56f8faa206444bd0c3b",
+        "elapsed_seconds": 0.52292
+      },
+      {
+        "kind": "int_times_data",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 1,
+        "range_inclusive": [
+          25920,
+          1173559
+        ],
+        "condition_if_match": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total_pinned": 1334462400,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:24.802081+00:00",
+        "file": "receipt_21.raw",
+        "http": 206,
+        "bytes": 1147640,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:28 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "1147640",
+          "Content-Range": "bytes 25920-1173559/1334462400",
+          "ETag": "\"2a38f305e056d95aff5233897095713c-26\"",
+          "Last-Modified": "Thu, 08 Oct 2026 20:13:58 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+        "object_total": 1334462400,
+        "sha256": "81dba1ff96406fe6c581efe3736a07bebfdc76563db915e02ac7808837ed7068",
+        "elapsed_seconds": 1.25315
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          0,
+          2879
+        ],
+        "condition_if_match": null,
+        "object_total_pinned": null,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:26.157533+00:00",
+        "file": "receipt_22.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:28 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 0-2879/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "497411b035b3d6a9e61611b2b34dd029b74fd2545877c56cf61f6c3e1c4b8919",
+        "elapsed_seconds": 0.61153
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          2880,
+          5759
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:26.770089+00:00",
+        "file": "receipt_23.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:30 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 2880-5759/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "9b9db2363cd860b69c84de43b3d5e78c74273cb0429f746d3655ccc58249fc9f",
+        "elapsed_seconds": 0.63097
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          5760,
+          8639
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:27.401984+00:00",
+        "file": "receipt_24.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:31 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 5760-8639/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "aca0add93962d2e909b3524fd064c765892d3f9d772c1353c2e500489950b5fa",
+        "elapsed_seconds": 0.53492
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          8640,
+          11519
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:27.937781+00:00",
+        "file": "receipt_25.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:31 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 8640-11519/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "1c248613800ef5b567041c8972e51941574a5f564123d8fb32c16b4c2d533b11",
+        "elapsed_seconds": 0.51882
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          11520,
+          14399
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:28.457552+00:00",
+        "file": "receipt_26.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:32 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 11520-14399/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "e5c49f5d213f05d9dab9040a4436be9f7c0d729454c5110540afef5316a05b47",
+        "elapsed_seconds": 0.5517
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          14400,
+          17279
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:29.010111+00:00",
+        "file": "receipt_27.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:32 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 14400-17279/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "257cf8501cbcdd062e33575254fd43628c88cb62ebbd09a9c087b71d56056a49",
+        "elapsed_seconds": 0.57955
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          17280,
+          20159
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:29.590591+00:00",
+        "file": "receipt_28.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:33 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 17280-20159/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "8d2b9796f5375bde1b1c0118a4bef804a28116b0552a03a7f728621f635d2d9f",
+        "elapsed_seconds": 0.52535
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 0,
+        "range_inclusive": [
+          20160,
+          23039
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:30.116972+00:00",
+        "file": "receipt_29.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:33 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 20160-23039/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "5c97331ed2d6a1033f2023ab795f1859763b57eae801e82094c13753934fb43c",
+        "elapsed_seconds": 0.51405
+      },
+      {
+        "kind": "header",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 1,
+        "range_inclusive": [
+          23040,
+          25919
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:30.631947+00:00",
+        "file": "receipt_30.raw",
+        "http": 206,
+        "bytes": 2880,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:34 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "2880",
+          "Content-Range": "bytes 23040-25919/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "02bae5e316c4361d0d83278e4e6257b9bc4549429d4ce0c3a4462e5f83a1137d",
+        "elapsed_seconds": 0.52362
+      },
+      {
+        "kind": "int_times_data",
+        "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+        "hdu": 1,
+        "range_inclusive": [
+          25920,
+          1187079
+        ],
+        "condition_if_match": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total_pinned": 1353312000,
+        "method": "GET",
+        "utc": "2026-12-11T01:36:31.156514+00:00",
+        "file": "receipt_31.raw",
+        "http": 206,
+        "bytes": 1161160,
+        "body_read": true,
+        "failure": null,
+        "response_headers": {
+          "Date": "Fri, 11 Dec 2026 01:36:34 GMT",
+          "Content-Type": "binary/octet-stream",
+          "Content-Length": "1161160",
+          "Content-Range": "bytes 25920-1187079/1353312000",
+          "ETag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+          "Last-Modified": "Sun, 11 Oct 2026 18:00:22 GMT",
+          "Accept-Ranges": "bytes"
+        },
+        "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+        "object_total": 1353312000,
+        "sha256": "86cc99d1cec085e8b60cef3329a069faf3ba71e2254408ae56bb6deaef9dc468",
+        "elapsed_seconds": 1.12073
+      }
+    ],
+    "request_cap": 56,
+    "total_bytes_cap": 6291456,
+    "wall_cap_seconds": 300,
+    "single_timing_transfer_cap": 1677721,
+    "captured_bytes": 2933041,
+    "elapsed_seconds": 20.36079
+  },
+  "objects": [
+    {
+      "programme": 1331,
+      "observation": 1,
+      "mast_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw01331/L3/t/o001/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "route": "resolved_public_s3",
+      "hdu_map": [
+        {
+          "extension_name": null,
+          "extension_type": "PRIMARY",
+          "bitpix": 8,
+          "dimensions": [],
+          "pcount": null,
+          "gcount": null,
+          "data_start": 23040,
+          "data_bytes": 0,
+          "next_header_start": 23040,
+          "hdu": 0,
+          "header_start": 0,
+          "header_end_exclusive": 23040
+        },
+        {
+          "extension_name": "INT_TIMES",
+          "extension_type": "BINTABLE",
+          "bitpix": 8,
+          "dimensions": [
+            52,
+            10497
+          ],
+          "pcount": 0,
+          "gcount": 1,
+          "data_start": 25920,
+          "data_bytes": 545844,
+          "next_header_start": 573120,
+          "hdu": 1,
+          "header_start": 23040,
+          "header_end_exclusive": 25920
+        }
+      ],
+      "status": "timing_table_verified_only",
+      "failure": null,
+      "primary": {
+        "TELESCOP": "JWST",
+        "INSTRUME": "NIRSPEC",
+        "PROGRAM": "01331",
+        "OBSERVTN": "001",
+        "VISIT": "001",
+        "OBS_ID": "V01331001001P0000000004101",
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "DATAMODL": "TSOMultiSpecModel",
+        "DETECTOR": "NRS1",
+        "NINTS": 10497,
+        "INTSTART": 1,
+        "INTEND": 10497,
+        "READPATT": "NRSRAPID",
+        "NFRAMES": 1,
+        "NGROUPS": 5,
+        "GROUPGAP": 0,
+        "NRESETS": 1,
+        "TFRAME": 0.22616,
+        "TGROUP": 0.226,
+        "EFFINTTM": 1.131,
+        "FILTER": "CLEAR",
+        "GRATING": "PRISM",
+        "SUBARRAY": "SUB512",
+        "EXP_TYPE": "NRS_BRIGHTOBJ"
+      },
+      "int_times_schema": {
+        "naxis1": 52,
+        "naxis2": 10497,
+        "fields": [
+          "integration_number",
+          "int_start_mjd_utc",
+          "int_mid_mjd_utc",
+          "int_end_mjd_utc",
+          "int_start_bjd_tdb",
+          "int_mid_bjd_tdb",
+          "int_end_bjd_tdb"
+        ],
+        "formats": [
+          "J",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "units": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "clock": {
+        "table_rows": 10497,
+        "table_sha256": "01a3613ec0c8fbb844cd7f41d4a39c32f8266c81cdcde235a9f78a3e42fccdf2",
+        "integration_id_bounds": [
+          1,
+          10497
+        ],
+        "missing_integration_id_ranges_within_bounds": [],
+        "missing_integration_id_count_within_bounds": 0,
+        "primary_nints": 10497,
+        "nints_equals_table_rows": true,
+        "first_and_last_int_times_rows": [
+          [
+            1,
+            60123.95981685323,
+            60123.95982349693,
+            60123.95983014062,
+            60123.96269359973,
+            60123.96270024403,
+            60123.962706888335
+          ],
+          [
+            10497,
+            60124.127174193316,
+            60124.12718083701,
+            60124.127187480706,
+            60124.13006623968,
+            60124.13007288398,
+            60124.13007952829
+          ]
+        ],
+        "barycentric_minus_utc_seconds_bounds": [
+          248.5508973710239,
+          249.8729110462591
+        ],
+        "barycentric_mjd_minus_days_for_forecast_scale": 49999.5,
+        "descriptive_barycentric_cadence_seconds": {
+          "median_timestamp_interval": 1.148135494440794,
+          "median_midpoint_step": 1.3777623418718576,
+          "median_signed_end_to_next_start": 0.22962684743106365
+        },
+        "integrations_union_runs": 10497,
+        "integrations_union_support_seconds": 12051.978224166669,
+        "integrations_outer_span_seconds": 14462.144227442332,
+        "largest_inter_integration_gap_seconds": 0.22962810471653938,
+        "p0042_first_last_barycentric_differences_seconds": [
+          -1.857050252147019,
+          -0.022668857127428055
+        ],
+        "p0042_first_last_utc_differences_seconds": [
+          -1.8568805186077952,
+          -0.02266697119921446
+        ],
+        "p0042_metadata_bound_discrepancy_above_60s": false,
+        "forecast_windows": {
+          "e": {
+            "epoch": 469.0,
+            "center_bjd_tdb_minus_2450000_days": 10124.55896872,
+            "quoted_sd_days": 5.306e-05,
+            "padding_minutes": 60,
+            "window_bjd_tdb_minus_2450000_days": [
+              10124.517142873334,
+              10124.600794566668
+            ],
+            "coverage_fraction": 0.8333278883192545,
+            "covered_seconds": 6022.882566181943,
+            "support_runs": 5247,
+            "largest_interior_gap_seconds": 0.22962810471653938,
+            "edge_no_support_seconds": [
+              0.0,
+              0.0
+            ],
+            "pass_95pct_and_30s": false
+          }
+        },
+        "all_required_forecast_windows_pass": false
+      },
+      "object_total": 634798080,
+      "etag": "\"90216d9a52552891d64670ac40b79235-13\"",
+      "range_audit": {
+        "accepted_header_ranges": 9,
+        "accepted_timing_data_ranges": 1,
+        "approved_nonoverlapping_bytes": 571764,
+        "non_timing_data_range_count": 0
+      },
+      "p0039_source_record": {
+        "catalogue_filename_receipt_size": 634731840,
+        "catalogue_cal_ver": "2.0.1",
+        "object_size_matches": false,
+        "cal_ver_matches": false
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 1,
+      "mast_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw06456/L3/t/o001/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "route": "resolved_public_s3",
+      "hdu_map": [
+        {
+          "extension_name": null,
+          "extension_type": "PRIMARY",
+          "bitpix": 8,
+          "dimensions": [],
+          "pcount": null,
+          "gcount": null,
+          "data_start": 23040,
+          "data_bytes": 0,
+          "next_header_start": 23040,
+          "hdu": 0,
+          "header_start": 0,
+          "header_end_exclusive": 23040
+        },
+        {
+          "extension_name": "INT_TIMES",
+          "extension_type": "BINTABLE",
+          "bitpix": 8,
+          "dimensions": [
+            52,
+            22070
+          ],
+          "pcount": 0,
+          "gcount": 1,
+          "data_start": 25920,
+          "data_bytes": 1147640,
+          "next_header_start": 1175040,
+          "hdu": 1,
+          "header_start": 23040,
+          "header_end_exclusive": 25920
+        }
+      ],
+      "status": "timing_table_verified_only",
+      "failure": null,
+      "primary": {
+        "TELESCOP": "JWST",
+        "INSTRUME": "NIRSPEC",
+        "PROGRAM": "06456",
+        "OBSERVTN": "001",
+        "VISIT": "001",
+        "OBS_ID": "V06456001001P0000000004101",
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "DATAMODL": "TSOMultiSpecModel",
+        "DETECTOR": "NRS1",
+        "NINTS": 22070,
+        "INTSTART": 1,
+        "INTEND": 22070,
+        "READPATT": "NRSRAPID",
+        "NFRAMES": 1,
+        "NGROUPS": 5,
+        "GROUPGAP": 0,
+        "NRESETS": 1,
+        "TFRAME": 0.22616,
+        "TGROUP": 0.226,
+        "EFFINTTM": 1.131,
+        "FILTER": "CLEAR",
+        "GRATING": "PRISM",
+        "SUBARRAY": "SUB512",
+        "EXP_TYPE": "NRS_BRIGHTOBJ"
+      },
+      "int_times_schema": {
+        "naxis1": 52,
+        "naxis2": 22070,
+        "fields": [
+          "integration_number",
+          "int_start_mjd_utc",
+          "int_mid_mjd_utc",
+          "int_end_mjd_utc",
+          "int_start_bjd_tdb",
+          "int_mid_bjd_tdb",
+          "int_end_bjd_tdb"
+        ],
+        "formats": [
+          "J",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "units": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "clock": {
+        "table_rows": 22070,
+        "table_sha256": "81dba1ff96406fe6c581efe3736a07bebfdc76563db915e02ac7808837ed7068",
+        "integration_id_bounds": [
+          1,
+          22070
+        ],
+        "missing_integration_id_ranges_within_bounds": [],
+        "missing_integration_id_count_within_bounds": 0,
+        "primary_nints": 22070,
+        "nints_equals_table_rows": true,
+        "first_and_last_int_times_rows": [
+          [
+            1,
+            60496.08018939527,
+            60496.080196038936,
+            60496.08020268261,
+            60496.08368647038,
+            60496.083693114626,
+            60496.08369975888
+          ],
+          [
+            22070,
+            60496.43207547171,
+            60496.43208211538,
+            60496.43208875906,
+            60496.435603067,
+            60496.435609711254,
+            60496.435616355506
+          ]
+        ],
+        "barycentric_minus_utc_seconds_bounds": [
+          302.14728992432356,
+          304.7843330539763
+        ],
+        "barycentric_mjd_minus_days_for_forecast_scale": 49999.5,
+        "descriptive_barycentric_cadence_seconds": {
+          "median_timestamp_interval": 1.148126064799726,
+          "median_midpoint_step": 1.377751026302576,
+          "median_signed_end_to_next_start": 0.22962496150285006
+        },
+        "integrations_union_runs": 22070,
+        "integrations_union_support_seconds": 25339.143159147352,
+        "integrations_outer_span_seconds": 30406.742074736394,
+        "largest_inter_integration_gap_seconds": 0.22962559014558792,
+        "p0042_first_last_barycentric_differences_seconds": [
+          -4.058601125143468,
+          -0.05422169342637062
+        ],
+        "p0042_first_last_utc_differences_seconds": [
+          -4.058249085210264,
+          -0.05421729292720556
+        ],
+        "p0042_metadata_bound_discrepancy_above_60s": false,
+        "forecast_windows": {
+          "b": {
+            "epoch": 2143.0,
+            "center_bjd_tdb_minus_2450000_days": 10496.8727661,
+            "quoted_sd_days": 9.449e-05,
+            "padding_minutes": 60,
+            "window_bjd_tdb_minus_2450000_days": [
+              10496.830815963332,
+              10496.914716236666
+            ],
+            "coverage_fraction": 0.8333162458589141,
+            "covered_seconds": 6040.695813205093,
+            "support_runs": 5263,
+            "largest_interior_gap_seconds": 0.22962559014558792,
+            "edge_no_support_seconds": [
+              0.0,
+              0.0
+            ],
+            "pass_95pct_and_30s": false
+          },
+          "e": {
+            "epoch": 530.0,
+            "center_bjd_tdb_minus_2450000_days": 10496.63865242,
+            "quoted_sd_days": 0.00108635,
+            "padding_minutes": 60,
+            "window_bjd_tdb_minus_2450000_days": [
+              10496.593726703333,
+              10496.683578136668
+            ],
+            "coverage_fraction": 0.833323337688823,
+            "covered_seconds": 6469.225602282677,
+            "support_runs": 5636,
+            "largest_interior_gap_seconds": 0.22962559014558792,
+            "edge_no_support_seconds": [
+              0.0,
+              0.0
+            ],
+            "pass_95pct_and_30s": false
+          }
+        },
+        "all_required_forecast_windows_pass": false
+      },
+      "object_total": 1334462400,
+      "etag": "\"2a38f305e056d95aff5233897095713c-26\"",
+      "range_audit": {
+        "accepted_header_ranges": 9,
+        "accepted_timing_data_ranges": 1,
+        "approved_nonoverlapping_bytes": 1173560,
+        "non_timing_data_range_count": 0
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 9,
+      "mast_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "url": "https://stpubdata.s3.amazonaws.com/jwst/public/jw09256/L3/t/o009/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "route": "resolved_public_s3",
+      "hdu_map": [
+        {
+          "extension_name": null,
+          "extension_type": "PRIMARY",
+          "bitpix": 8,
+          "dimensions": [],
+          "pcount": null,
+          "gcount": null,
+          "data_start": 23040,
+          "data_bytes": 0,
+          "next_header_start": 23040,
+          "hdu": 0,
+          "header_start": 0,
+          "header_end_exclusive": 23040
+        },
+        {
+          "extension_name": "INT_TIMES",
+          "extension_type": "BINTABLE",
+          "bitpix": 8,
+          "dimensions": [
+            52,
+            22330
+          ],
+          "pcount": 0,
+          "gcount": 1,
+          "data_start": 25920,
+          "data_bytes": 1161160,
+          "next_header_start": 1189440,
+          "hdu": 1,
+          "header_start": 23040,
+          "header_end_exclusive": 25920
+        }
+      ],
+      "status": "timing_table_verified_only",
+      "failure": null,
+      "primary": {
+        "TELESCOP": "JWST",
+        "INSTRUME": "NIRSPEC",
+        "PROGRAM": "09256",
+        "OBSERVTN": "009",
+        "VISIT": "001",
+        "OBS_ID": "V09256009001P0000000004101",
+        "CAL_VER": "3.0.0",
+        "CRDS_CTX": "jwst_1584.pmap",
+        "DATAMODL": "TSOMultiSpecModel",
+        "DETECTOR": "NRS1",
+        "NINTS": 22330,
+        "INTSTART": 1,
+        "INTEND": 22330,
+        "READPATT": "NRSRAPID",
+        "NFRAMES": 1,
+        "NGROUPS": 5,
+        "GROUPGAP": 0,
+        "NRESETS": 1,
+        "TFRAME": 0.22616,
+        "TGROUP": 0.226,
+        "EFFINTTM": 1.131,
+        "FILTER": "CLEAR",
+        "GRATING": "PRISM",
+        "SUBARRAY": "SUB512",
+        "EXP_TYPE": "NRS_BRIGHTOBJ"
+      },
+      "int_times_schema": {
+        "naxis1": 52,
+        "naxis2": 22330,
+        "fields": [
+          "integration_number",
+          "int_start_mjd_utc",
+          "int_mid_mjd_utc",
+          "int_end_mjd_utc",
+          "int_start_bjd_tdb",
+          "int_mid_bjd_tdb",
+          "int_end_bjd_tdb"
+        ],
+        "formats": [
+          "J",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D",
+          "D"
+        ],
+        "units": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "clock": {
+        "table_rows": 22330,
+        "table_sha256": "86cc99d1cec085e8b60cef3329a069faf3ba71e2254408ae56bb6deaef9dc468",
+        "integration_id_bounds": [
+          1,
+          22330
+        ],
+        "missing_integration_id_ranges_within_bounds": [],
+        "missing_integration_id_count_within_bounds": 0,
+        "primary_nints": 22330,
+        "nints_equals_table_rows": true,
+        "first_and_last_int_times_rows": [
+          [
+            1,
+            60874.0237067501,
+            60874.023713393806,
+            60874.02372003751,
+            60874.02824942774,
+            60874.02825607195,
+            60874.02826271616
+          ],
+          [
+            22330,
+            60874.37974020715,
+            60874.37974685086,
+            60874.379753494555,
+            60874.38430970678,
+            60874.38431635099,
+            60874.38432299519
+          ]
+        ],
+        "barycentric_minus_utc_seconds_bounds": [
+          392.4873482203111,
+          394.8048547608778
+        ],
+        "barycentric_mjd_minus_days_for_forecast_scale": 49999.5,
+        "descriptive_barycentric_cadence_seconds": {
+          "median_timestamp_interval": 1.1481185210868716,
+          "median_midpoint_step": 1.377742225304246,
+          "median_signed_end_to_next_start": 0.22962370421737432
+        },
+        "integrations_union_runs": 22330,
+        "integrations_union_support_seconds": 25637.488177022897,
+        "integrations_outer_span_seconds": 30764.75622744765,
+        "largest_inter_integration_gap_seconds": 0.2296243328601122,
+        "p0042_first_last_barycentric_differences_seconds": [
+          -4.176107025705278,
+          0.02793248277157545
+        ],
+        "p0042_first_last_utc_differences_seconds": [
+          -4.1757914470508695,
+          0.027929339557886124
+        ],
+        "p0042_metadata_bound_discrepancy_above_60s": false,
+        "forecast_windows": {
+          "b": {
+            "epoch": 2393.0,
+            "center_bjd_tdb_minus_2450000_days": 10874.58573768,
+            "quoted_sd_days": 0.00026867,
+            "padding_minutes": 60,
+            "window_bjd_tdb_minus_2450000_days": [
+              10874.543265003333,
+              10874.628210356666
+            ],
+            "coverage_fraction": 0.833334337925806,
+            "covered_seconds": 6116.072813014034,
+            "support_runs": 5328,
+            "largest_interior_gap_seconds": 0.2296243328601122,
+            "edge_no_support_seconds": [
+              0.0,
+              0.0
+            ],
+            "pass_95pct_and_30s": false
+          },
+          "e": {
+            "epoch": 592.0,
+            "center_bjd_tdb_minus_2450000_days": 10874.8275653,
+            "quoted_sd_days": 0.00119807,
+            "padding_minutes": 60,
+            "window_bjd_tdb_minus_2450000_days": [
+              10874.782304423334,
+              10874.872826176666
+            ],
+            "coverage_fraction": 0.8333515237391088,
+            "covered_seconds": 6517.708508565556,
+            "support_runs": 5677,
+            "largest_interior_gap_seconds": 0.2296243328601122,
+            "edge_no_support_seconds": [
+              0.0,
+              0.0269090523943305
+            ],
+            "pass_95pct_and_30s": false
+          }
+        },
+        "all_required_forecast_windows_pass": false
+      },
+      "object_total": 1353312000,
+      "etag": "\"87a81e3e1e6e09f6673cf360764473aa-26\"",
+      "range_audit": {
+        "accepted_header_ranges": 9,
+        "accepted_timing_data_ranges": 1,
+        "approved_nonoverlapping_bytes": 1187080,
+        "non_timing_data_range_count": 0
+      }
+    }
+  ],
+  "verified_timing_tables": 3,
+  "science_hdu_bodies_requested": 0,
+  "lhs_1140_b_accessed": false,
+  "empirical_superiority": "not tested",
+  "status_scope": "Timestamp support only, not detector integration live-time, DQ, observed contacts or photon evidence."
+}

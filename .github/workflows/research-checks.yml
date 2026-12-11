@@ -50,3 +50,8 @@ jobs:
       - run: python analysis/verify_p0040_power.py runs/ci-paired-power.json results/P-0039-readiness.json runs/ci-paired-power-verified.json
       - run: python analysis/verify_p0041_reference.py
       - run: python analysis/verify_p0042_transit_clock.py
+      - run: python analysis/verify_p0043_reference_tail.py
+      - run: dotnet run --file analysis/PairedLossRobustness.cs -- results/P-0039-readiness.json results/P-0040-paired-power.json runs/ci-paired-loss.json 2
+      - run: python analysis/verify_p0044_robustness.py runs/ci-paired-loss.json results/P-0040-paired-power.json runs/ci-paired-loss-verified.json
+      - run: python analysis/capture_p0045.py --self-test
+      - run: python analysis/verify_p0045_integration_clock.py
