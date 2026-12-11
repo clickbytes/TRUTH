@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "case": "equatorial_quarter_turn",
+      "interior_angles": {},
+      "sides": {
+        "AB": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        }
+      }
+    },
+    {
+      "case": "antimeridian_short_arc",
+      "interior_angles": {},
+      "sides": {
+        "AB": {
+          "abs_error_deg": 8.215650382226158e-15,
+          "actual_deg": 1.9999999999999918,
+          "expected_deg": 2.0
+        }
+      }
+    },
+    {
+      "case": "pole_to_equator",
+      "interior_angles": {},
+      "sides": {
+        "AB": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        }
+      }
+    },
+    {
+      "case": "octant_right_spherical_triangle",
+      "interior_angles": {
+        "A": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        },
+        "B": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        },
+        "C": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        }
+      },
+      "sides": {
+        "AB": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        },
+        "AC": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        },
+        "BC": {
+          "abs_error_deg": 0.0,
+          "actual_deg": 90.0,
+          "expected_deg": 90.0
+        }
+      }
+    }
+  ],
+  "coordinate_convention": "longitude positive east, latitude positive north, degrees on a unit sphere",
+  "method": "atan2(norm(cross(u,v)), dot(u,v)); tangent-plane interior angles",
+  "passed": true,
+  "protocol": "P-0048",
+  "python": "3.14.7",
+  "scope": "analytic geometry controls only; no GIZA site outcomes",
+  "tolerance_deg": 1e-08
+}
