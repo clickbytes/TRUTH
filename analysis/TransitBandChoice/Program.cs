@@ -122,8 +122,8 @@ static Fit Build(List<Datum>[] visits,double rho,double priorRho,string arm,int 
         int bo=0;for(int gj=0;gj<groups.Count;gj++){var b=groups[gj]; if(gj==gi)break;bo+=b.Rows.Count;}
         if(a.Follow||a.Visit>=4)continue;
         for(int gj=gi+1;gj<groups.Count;gj++){var b=groups[gj];if(b.Follow||b.Visit!=a.Visit||b.Band==a.Band)continue;
-            double block=CrossBandRho/Math.Sqrt(a.Rows.Count*b.Rows.Count);
-            for(int i=0;i<a.Rows.Count;i++)for(int j=0;j<b.Rows.Count;j++)cov[ao+i,bo+j]=cov[bo+j,ao+i]=block*a.Rows[i].E*b.Rows[j].E;
+            var qa=WhitenedConstantMode(a.Rows.Count,rho); var qb=WhitenedConstantMode(b.Rows.Count,rho);
+            for(int i=0;i<a.Rows.Count;i++)for(int j=0;j<b.Rows.Count;j++)cov[ao+i,bo+j]=cov[bo+j,ao+i]=CrossBandRho*a.Rows[i].E*b.Rows[j].E*qa[i]*qb[j];
         }
     }
     var inv=InverseSpd(cov);var xtw=Mul(Transpose(x),inv);var f=Mul(xtw,x);
@@ -149,6 +149,8 @@ static List<Cal> Calibrate(Fit fit,double rho,double rAs,string arm,int visit){
 static double Gauss(double x,double c,double w)=>Math.Exp(-.5*Math.Pow((x-c)/w,2));
 static List<Datum> dummy(List<Datum> x,Func<Datum,bool> f)=>x.Where(f).ToList();
 static double[,] Cholesky2(double[,] a){double[,] l=new double[2,2];l[0,0]=Math.Sqrt(a[0,0]);l[1,0]=a[1,0]/l[0,0];l[1,1]=Math.Sqrt(Math.Max(0,a[1,1]-l[1,0]*l[1,0]));return l;}
+static double[] WhitenedConstantMode(int n,double rho){var r=new double[n,n];for(int i=0;i<n;i++)for(int j=0;j<n;j++)r[i,j]=Math.Pow(rho,Math.Abs(i-j));var l=CholeskyLower(r);var q=new double[n];for(int i=0;i<n;i++)for(int j=0;j<=i;j++)q[i]+=l[i,j]/Math.Sqrt(n);return q;}
+static double[,] CholeskyLower(double[,] a){int n=a.GetLength(0);var l=new double[n,n];for(int i=0;i<n;i++)for(int j=0;j<=i;j++){double s=a[i,j];for(int k=0;k<j;k++)s-=l[i,k]*l[j,k];if(i==j){if(s<=1e-12)throw new Exception("within-band covariance not PD");l[i,j]=Math.Sqrt(s);}else l[i,j]=s/l[j,j];}return l;}
 static double[,] Transpose(double[,] a){int r=a.GetLength(0),c=a.GetLength(1);var b=new double[c,r];for(int i=0;i<r;i++)for(int j=0;j<c;j++)b[j,i]=a[i,j];return b;}
 static double[,] Mul(double[,] a,double[,] b){int r=a.GetLength(0),k=a.GetLength(1),c=b.GetLength(1);var o=new double[r,c];for(int i=0;i<r;i++)for(int t=0;t<k;t++)for(int j=0;j<c;j++)o[i,j]+=a[i,t]*b[t,j];return o;}
 static double[,] InverseSpd(double[,] a){int n=a.GetLength(0);var l=new double[n,n];for(int i=0;i<n;i++)for(int j=0;j<=i;j++){double s=a[i,j];for(int k=0;k<j;k++)s-=l[i,k]*l[j,k];if(i==j){if(s<=1e-12)throw new Exception($"not SPD ({s})");l[i,j]=Math.Sqrt(s);}else l[i,j]=s/l[j,j];}var inv=new double[n,n];for(int col=0;col<n;col++){var y=new double[n];for(int i=0;i<n;i++){double s=i==col?1:0;for(int k=0;k<i;k++)s-=l[i,k]*y[k];y[i]=s/l[i,i];}var z=new double[n];for(int i=n-1;i>=0;i--){double s=y[i];for(int k=i+1;k<n;k++)s-=l[k,i]*z[k];z[i]=s/l[i,i];}for(int i=0;i<n;i++)inv[i,col]=z[i];}return inv;}
