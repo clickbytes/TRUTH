@@ -1,0 +1,22 @@
+{
+  "protocol": "P-0029",
+  "command": "dotnet run --file analysis/P-0029-solar-cube.cs",
+  "dotnet_sdk": "10.0.403",
+  "runtime": ".NET 10.0.14",
+  "independent_check": {
+    "command": "python analysis/P-0029-independent-check.py",
+    "python": "3.14.7",
+    "implementation_sha256": "8795bbb55bd1539726f43e04b049c4220ad3179b5f7c18e534301bb15944ff7d"
+  },
+  "runtime_target": "net10.0",
+  "workers": 1,
+  "packages": [],
+  "inputs": {
+    "protocol_sha256": "4566469a4d15afae1b77becfbbbda3d56bd29f409bf13b71f5f83022c4e133ad",
+    "implementation_sha256": "940d8414359eedf1d988d219322ff85604ee96e52e25a9e4282d9617eb49e9d3",
+    "p0021_source_manifest_sha256": "dd3dcd0a37736dababc9d0faaf0e77efaed7b30ea013287eb42730091e732508",
+    "base_commit": "b5d58d70d596d6807bee6e547962b6f74094005b"
+  },
+  "random_seed": null,
+  "note": "Deterministic analytic calculation; no package restore or network input is part of the scientific model."
+}

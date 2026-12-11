@@ -1,0 +1,17 @@
+{
+  "method": "independent Python 3 standard-library evaluation of exp(-tau) and analytic slab intersections",
+  "outcome_read_from": "results\\P-0029-solar-cube.json",
+  "beer_lambert_and_recovery_checks_each_within_1e-12": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "earth_expected_path_ly": 0.5000158125074098,
+  "titan_expected_path_ly": 0.5,
+  "earth_expected_impact_parameter_ly": 0.0,
+  "titan_expected_impact_parameter_ly": 0.00015021882039329624,
+  "geometry_matches_within_1e-12": true,
+  "all_checks_pass": true
+}
