@@ -1,0 +1,5 @@
+# P-0029 source and input record
+
+This calculation introduces no new empirical data and copies no sibling-repository material. Its sole empirical context is the pinned Youngblood et al. (2025) LISM sightline table already recorded as S019 and in [P-0021-source.json](P-0021-source.json). The provenance JSON SHA-256 at protocol freeze is `dd3dcd0a37736dababc9d0faaf0e77efaed7b30ea013287eb42730091e732508`; the data-table SHA-256 is `06b22de81205b06a02669ec9c9750e7fd1a84b5ddd8b21c5ea8342647753803c`. The paper is CC BY 4.0 and upstream repository MIT; this run reads neither table rows nor the paper's interpolated map. The published endpoint audit in P-0021/I-0021 establishes that this input cannot ground-truth a 1 ly cube.
+
+The synthetic emissivity vector, grid, two optical-depth vectors, ray geometry, thresholds, and formulas are defined in [P-0029](../protocols/P-0029.md) before the deterministic calculation. They are declared assumptions and not measurements or inferred physical values. The solver is the repository's C# script implementation; no third-party package or external source is imported.

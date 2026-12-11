@@ -1,0 +1,149 @@
+{
+  "protocol": "P-0029",
+  "command": "dotnet run --file analysis/P-0029-solar-cube.cs",
+  "environment": {
+    "dotnet_sdk": "10.0.403",
+    "runtime": ".NET 10.0.14"
+  },
+  "provenance": {
+    "repository_base": "b5d58d7",
+    "empirical_reference": "Youngblood et al. (2025), LISM_map TargetTable.ecsv, pinned by P-0021; integrated stellar sightlines only",
+    "source_manifest_sha256": "dd3dcd0a37736dababc9d0faaf0e77efaed7b30ea013287eb42730091e732508",
+    "protocol_sha256": "4566469a4d15afae1b77becfbbbda3d56bd29f409bf13b71f5f83022c4e133ad",
+    "implementation_sha256": "940d8414359eedf1d988d219322ff85604ee96e52e25a9e4282d9617eb49e9d3",
+    "evidence_type": "deterministic synthetic calculation; not an astronomical observation"
+  },
+  "cube": {
+    "center": "Solar origin (0,0,0)",
+    "side_length_ly": 1,
+    "axes": "Galactic-oriented Cartesian",
+    "cells_per_axis": 33,
+    "cell_width_ly": 0.030303030303030304,
+    "voxel_volume_cubic_ly": 2.7826474107465842E-05,
+    "central_ray_cells": 33,
+    "intrinsic_line_flux_units": "normalized arbitrary units",
+    "intrinsic_line_flux": [
+      1,
+      0.8,
+      0.6,
+      0.4,
+      0.2
+    ],
+    "summed_voxel_ray_flux": [
+      0.9999999999999993,
+      0.8000000000000004,
+      0.6000000000000001,
+      0.4000000000000002,
+      0.2000000000000001
+    ],
+    "ray_sum_matches_registered_flux": true,
+    "common_inputs": "same cube, intrinsic spectrum, identity LSF, full-cube aperture, calibration, zero noise, parallel central ray"
+  },
+  "absorption_model": {
+    "law": "Fobs = Fintrinsic * exp(-tau)",
+    "foreground_tau_units": "dimensionless",
+    "only_varied_input": "foreground optical depth",
+    "indistinguishability_rule_absolute_flux_difference": 1E-06,
+    "added_measurement": "independent noiseless channel-specific foreground tau, then Fobs/exp(-tau)",
+    "recovery_tolerance": 1E-12,
+    "channels": [
+      {
+        "channel": "Ly-alpha",
+        "intrinsic_flux_normalized": 1,
+        "low_foreground_tau": 0.02,
+        "high_foreground_tau": 0.02,
+        "low_absorption_flux": 0.9801986733067553,
+        "high_absorption_flux": 0.9801986733067553,
+        "absolute_alternative_difference": 0,
+        "distinguishable_at_1e_6": false,
+        "high_tau_corrected_flux": 1,
+        "recovered_within_1e_12": true
+      },
+      {
+        "channel": "Mg II",
+        "intrinsic_flux_normalized": 0.8,
+        "low_foreground_tau": 0.02,
+        "high_foreground_tau": 0.02,
+        "low_absorption_flux": 0.7841589386454042,
+        "high_absorption_flux": 0.7841589386454042,
+        "absolute_alternative_difference": 0,
+        "distinguishable_at_1e_6": false,
+        "high_tau_corrected_flux": 0.8,
+        "recovered_within_1e_12": true
+      },
+      {
+        "channel": "Fe II",
+        "intrinsic_flux_normalized": 0.6,
+        "low_foreground_tau": 0.02,
+        "high_foreground_tau": 0.02,
+        "low_absorption_flux": 0.5881192039840532,
+        "high_absorption_flux": 0.5881192039840532,
+        "absolute_alternative_difference": 0,
+        "distinguishable_at_1e_6": false,
+        "high_tau_corrected_flux": 0.6,
+        "recovered_within_1e_12": true
+      },
+      {
+        "channel": "O I",
+        "intrinsic_flux_normalized": 0.4,
+        "low_foreground_tau": 0.02,
+        "high_foreground_tau": 0.02,
+        "low_absorption_flux": 0.3920794693227021,
+        "high_absorption_flux": 0.3920794693227021,
+        "absolute_alternative_difference": 0,
+        "distinguishable_at_1e_6": false,
+        "high_tau_corrected_flux": 0.4,
+        "recovered_within_1e_12": true
+      },
+      {
+        "channel": "H I 21 cm",
+        "intrinsic_flux_normalized": 0.2,
+        "low_foreground_tau": 0.02,
+        "high_foreground_tau": 2,
+        "low_absorption_flux": 0.19603973466135105,
+        "high_absorption_flux": 0.027067056647322542,
+        "absolute_alternative_difference": 0.16897267801402852,
+        "distinguishable_at_1e_6": true,
+        "high_tau_corrected_flux": 0.2,
+        "recovered_within_1e_12": true
+      }
+    ],
+    "all_corrected_channels_recovered": true
+  },
+  "observer_geometry_controls": {
+    "assumptions": "each has a separate distant backlight ray parallel to \u002BX from the -X side; straight path; cube spans [-0.5,\u002B0.5] ly; no atmospheres, Saturn, heliosphere or time variation",
+    "au_m": 149597870700,
+    "ly_m": 9460730472580800,
+    "controls": [
+      {
+        "observer": "Earth",
+        "observer_xyz_ly": [
+          1.581250740982066E-05,
+          0,
+          0
+        ],
+        "ray_direction": "\u002BX",
+        "impact_parameter_ly": 0,
+        "path_inside_cube_ly": 0.5000158125074098
+      },
+      {
+        "observer": "Titan",
+        "observer_xyz_ly": [
+          0,
+          0.00015021882039329624,
+          0
+        ],
+        "ray_direction": "\u002BX",
+        "impact_parameter_ly": 0.00015021882039329624,
+        "path_inside_cube_ly": 0.5
+      }
+    ],
+    "earth_titan_are_distinct_geometry": true,
+    "impact_and_path_independently_checkable": true
+  },
+  "empirical_reference_scope": {
+    "p0021_endpoint_count_inside_1ly": 0,
+    "p0021_endpoint_count_inside_4ly": 0,
+    "viability_for_1ly_voxel_validation": "not viable: published values are integrated stellar sightlines and no tabulated stellar endpoints lie within 4 ly"
+  }
+}
