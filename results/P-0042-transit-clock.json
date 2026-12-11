@@ -1,0 +1,3193 @@
+{
+  "protocol": "P-0042",
+  "protocol_freeze_git": "336450f",
+  "status": "timing_only_preflight",
+  "p0039_source": "results/P-0039-readiness.json",
+  "p0039_sha256": "3bea7de56273876ed500f4a99805ece0aa9e6b2473aede943cf298485356afed",
+  "capture": {
+    "protocol": "P-0042",
+    "python": "3.14.7",
+    "requests": [
+      {
+        "name": "nirspec9256",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Jwst.Filtered.Nirspec",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "program,observtn,visit,filename,cal_ver,expstart,expend,timesys,nints,effexptm,duration,detector,subarray,readpatt,filter,grating,exp_type,bartdelt,bstrtime,bmidtime,bendtime",
+            "filters": [
+              {
+                "paramName": "program",
+                "values": [
+                  "9256"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:20:31.470955+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:20:35 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 88706,
+        "sha256": "39895d6662c305740e86c0a310717a1ae8fb2f18ee9d6948b68231589ac9da8b",
+        "failure": null,
+        "api_status": "COMPLETE",
+        "api_row_count": 179,
+        "elapsed_seconds": 2.5354
+      },
+      {
+        "name": "nirspec6456",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Jwst.Filtered.Nirspec",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "program,observtn,visit,filename,cal_ver,expstart,expend,timesys,nints,effexptm,duration,detector,subarray,readpatt,filter,grating,exp_type,bartdelt,bstrtime,bmidtime,bendtime",
+            "filters": [
+              {
+                "paramName": "program",
+                "values": [
+                  "6456"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:20:34.006387+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:20:38 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 58747,
+        "sha256": "bddecaf8a7c9c0ff26ab2895f879271f6fdb4d8cac47210cb5f79cc84e1abd2b",
+        "failure": null,
+        "api_status": "COMPLETE",
+        "api_row_count": 118,
+        "elapsed_seconds": 2.3628
+      },
+      {
+        "name": "nirspec1331",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Jwst.Filtered.Nirspec",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "program,observtn,visit,filename,cal_ver,expstart,expend,timesys,nints,effexptm,duration,detector,subarray,readpatt,filter,grating,exp_type,bartdelt,bstrtime,bmidtime,bendtime",
+            "filters": [
+              {
+                "paramName": "program",
+                "values": [
+                  "1331"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:20:36.369259+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:20:40 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "bytes": 26378,
+        "sha256": "85d6443d120320efb1a1cffd666578845e3fffb63534e3cea20f5e0ae79f78a7",
+        "failure": null,
+        "api_status": "COMPLETE",
+        "api_row_count": 52,
+        "elapsed_seconds": 2.2954
+      },
+      {
+        "name": "publisher_figure1",
+        "url": "https://content.cld.iop.org/journals/2515-5172/8/10/274/revision1/rnaasad8b46f1.tar.gz",
+        "request": null,
+        "utc": "2026-12-11T01:20:38.664712+00:00",
+        "http": 200,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:20:41 GMT",
+          "Content-Type": "application/x-gzip",
+          "Content-Length": "147557",
+          "ETag": "\"ce8d3a1229d75c5c60b527d304364850\"",
+          "Last-Modified": "Wed, 30 Oct 2024 12:32:38 GMT"
+        },
+        "bytes": 147557,
+        "sha256": "fea83ea6e6ead90a449468978203fc8c87155c946d585bd8f68dec39b7f656d9",
+        "failure": null,
+        "elapsed_seconds": 0.3927
+      }
+    ],
+    "skipped": [],
+    "max_seconds": 120,
+    "max_bytes_each": 350000,
+    "elapsed_seconds": 7.5866,
+    "captured_bytes": 321388,
+    "retrieved_science_payloads": 0
+  },
+  "native_cohort_by_program": {
+    "1331": {
+      "archive_rows": 52,
+      "registered_archived_visits": 4,
+      "archive_status": "captured"
+    },
+    "6456": {
+      "archive_rows": 118,
+      "registered_archived_visits": 6,
+      "archive_status": "captured"
+    },
+    "9256": {
+      "archive_rows": 179,
+      "registered_archived_visits": 8,
+      "archive_status": "captured"
+    }
+  },
+  "forecast_source": {
+    "schema_member": "dbf1.txt",
+    "table_time_note": "Times are in BJD - 2,450,000.",
+    "article_model_coordinate": "Input timing fit explicitly BJD_TDB-2,450,000 days; forecast integration in same time coordinate, linked to Figure 1.",
+    "tdb_written_in_table_note": false,
+    "forecast_uncertainty": "The article propagates model covariance and inflates forecast uncertainty by 3.14; e_tfore is used as the published forecast SD without second inflation.",
+    "article_inflation_written_in_table_note": false,
+    "selected_columns_one_based": {
+      "planet": [
+        1,
+        3
+      ],
+      "epoch": [
+        5,
+        10
+      ],
+      "tfore_days": [
+        12,
+        25
+      ],
+      "e_tfore_days": [
+        54,
+        63
+      ]
+    },
+    "article": "https://doi.org/10.3847/2515-5172/ad8b46",
+    "ignored_columns": [
+      "tlin",
+      "ttv"
+    ],
+    "queried_planets": [
+      "b",
+      "e"
+    ],
+    "status": "admitted_article_and_table_timing_semantics",
+    "counts_by_planet": {
+      "b": 2886,
+      "e": 714
+    },
+    "coverage_bjd_tdb_minus_2450000_days": {
+      "b": [
+        7259.06122762,
+        11617.92076435
+      ],
+      "e": [
+        7263.92769169,
+        11612.91193523
+      ]
+    }
+  },
+  "clock_conversion": {
+    "description": "BSTRTIME/BENDTIME are native barycentric corrected MJD per STScI.",
+    "subtract_days_from_barycentric_mjd": 49999.5,
+    "time_keyword_definition": "https://mast.stsci.edu/api/v0/_jwst_inst_keywd.html",
+    "clock_time_system_definition": "https://jwst-docs.stsci.edu/jwst-observatory-characteristics/jwst-time-keeping-accuracy-and-precision",
+    "allowed_start_residual_seconds": 2,
+    "allowed_abs_barycentric_correction_seconds": 700,
+    "maximum_union_gap_seconds": 0.002,
+    "uses_apt_scheduled_times": false,
+    "uses_utc_missing_barycentric_sensitivity": false
+  },
+  "decision_rule": {
+    "quoted_sd_multiple": 3,
+    "nominal_sensitivity_padding_minutes": [
+      30,
+      60,
+      90
+    ],
+    "primary_padding_minutes": 60,
+    "maximum_upper_lag_hours": 8,
+    "near_search_days_on_either_side": 1
+  },
+  "status_counts_by_program_and_padding": {
+    "1331": {
+      "30": {
+        "not_both_full_forecast_windows": 4
+      },
+      "60": {
+        "not_both_full_forecast_windows": 4
+      },
+      "90": {
+        "not_both_full_forecast_windows": 4
+      }
+    },
+    "6456": {
+      "30": {
+        "both_full_but_lag_or_overlap_gate_failed": 1,
+        "two_forecast_windows_supported": 5
+      },
+      "60": {
+        "both_full_but_lag_or_overlap_gate_failed": 1,
+        "two_forecast_windows_supported": 5
+      },
+      "90": {
+        "not_both_full_forecast_windows": 6
+      }
+    },
+    "9256": {
+      "30": {
+        "two_forecast_windows_supported": 8
+      },
+      "60": {
+        "both_full_but_lag_or_overlap_gate_failed": 2,
+        "two_forecast_windows_supported": 6
+      },
+      "90": {
+        "both_full_but_lag_or_overlap_gate_failed": 1,
+        "not_both_full_forecast_windows": 7
+      }
+    }
+  },
+  "visits": [
+    {
+      "programme": 1331,
+      "observation": 1,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw01331001001_04101_00001",
+          "product_rows": 4,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 2,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            10497
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60123.959838344905,
+              "expend": 60124.127187743055,
+              "timesys": "UTC",
+              "bartdelt": 248.55106710456312,
+              "bstrtime": 60123.96271509337,
+              "bmidtime": 60124.04639744409,
+              "bendtime": 60124.13007979066
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 248.55106710456312,
+            "end_correction_seconds": 249.87291293218732,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 1.3218458276242018,
+            "utc_span_seconds": 14458.988000219688,
+            "barycentric_span_seconds": 14460.309846047312
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 8
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10124.462715093367,
+          10124.630079790659
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 2,
+          "overlap_candidates": []
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 469.0,
+              "center_bjd_tdb_minus_2450000_days": 10124.55896872,
+              "quoted_sd_days": 5.306e-05,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 72.17072254774394
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 42.17072254687082
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 12.17072254861705
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 1331,
+      "observation": 2,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw01331002001_04101_00001",
+          "product_rows": 4,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 2,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            10497
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60245.94266532407,
+              "expend": 60246.110014722224,
+              "timesys": "UTC",
+              "bartdelt": 390.5746435979381,
+              "bstrtime": 60245.94718586393,
+              "bmidtime": 60246.03085404926,
+              "bendtime": 60246.11452222677
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 390.5746435979381,
+            "end_correction_seconds": 389.44839304313064,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": -1.1262505548074841,
+            "utc_span_seconds": 14458.988000219688,
+            "barycentric_span_seconds": 14457.86174966488
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 8
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10246.44718586393,
+          10246.614522226773
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 2,
+          "overlap_candidates": []
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 489.0,
+              "center_bjd_tdb_minus_2450000_days": 10246.53928013,
+              "quoted_sd_days": 9.344e-05,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 77.94495855399873
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 47.944958553125616
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 17.9449585522525
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 1331,
+      "observation": 3,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw01331003001_04101_00001",
+          "product_rows": 4,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 2,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            10497
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60117.856057916666,
+              "expend": 60118.02340731482,
+              "timesys": "UTC",
+              "bartdelt": 199.44236143492162,
+              "bstrtime": 60117.85836627733,
+              "bmidtime": 60117.9420488917,
+              "bendtime": 60118.02573150299
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 199.44236143492162,
+            "end_correction_seconds": 200.80985804088414,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 1.3674966059625149,
+            "utc_span_seconds": 14458.988000219688,
+            "barycentric_span_seconds": 14460.35549682565
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 8
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10118.35836627733,
+          10118.525731502988
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 2,
+          "overlap_candidates": []
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 468.0,
+              "center_bjd_tdb_minus_2450000_days": 10118.45978008,
+              "quoted_sd_days": 6.15e-05,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 64.70436910400167
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 34.704369103128556
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 4.704369102255441
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 1331,
+      "observation": 104,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw01331104001_04101_00001",
+          "product_rows": 4,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 2,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            10497
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60148.347227858794,
+              "expend": 60148.514577256945,
+              "timesys": "UTC",
+              "bartdelt": 421.0908216191456,
+              "bstrtime": 60148.352101595156,
+              "bmidtime": 60148.43578215236,
+              "bendtime": 60148.51946270155
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 421.0908216191456,
+            "end_correction_seconds": 422.1024140249938,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 1.011592405848205,
+            "utc_span_seconds": 14458.988000219688,
+            "barycentric_span_seconds": 14459.999592625536
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 8
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10148.852101595156,
+          10149.019462701552
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 2,
+          "overlap_candidates": []
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 473.0,
+              "center_bjd_tdb_minus_2450000_days": 10148.95637387,
+              "quoted_sd_days": 8.515e-05,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 60.480069435434416
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 30.4800694345613
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 0.4800694336881861
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 0,
+              "no_overlap": 2
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 1,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw06456001001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            22070
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60496.08023636574,
+              "expend": 60496.43208938657,
+              "timesys": "UTC",
+              "bartdelt": 302.14764196425676,
+              "bstrtime": 60496.08373344493,
+              "bmidtime": 60496.259675225745,
+              "bendtime": 60496.43561698307
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 302.14764196425676,
+            "end_correction_seconds": 304.78433745447546,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 2.636695490218699,
+            "utc_span_seconds": 30400.10099981446,
+            "barycentric_span_seconds": 30402.737695304677
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10496.583733444932,
+          10496.935616983072
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2143.0,
+              "center_bjd_tdb_minus_2450000_days": 10496.8727661,
+              "quoted_sd_days": 9.449e-05,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 60.09707482473459
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 30.097074823861476
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 0.09707482298836112
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 530.0,
+              "center_bjd_tdb_minus_2450000_days": 10496.63865242,
+              "quoted_sd_days": 0.00108635,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 44.39029209926957
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 14.390292098396458
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 5.618728319968795,
+          "upper_lag_hours": 5.703748799968795,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2143.0,
+            "e": 530.0
+          },
+          "pair_min_edge_slack_minutes": 44.39029209926957
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 5.618728319968795,
+          "upper_lag_hours": 5.703748799968795,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2143.0,
+            "e": 530.0
+          },
+          "pair_min_edge_slack_minutes": 14.390292098396458
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 2,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw06456002001_04101_00001",
+          "product_rows": 4,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 2,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            9830
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60843.757845381944,
+              "expend": 60843.91456106481,
+              "timesys": "UTC",
+              "bartdelt": 163.01477788947523,
+              "bstrtime": 60843.75973212706,
+              "bmidtime": 60843.83809751274,
+              "bendtime": 60843.9164628965
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 163.01477788947523,
+            "end_correction_seconds": 164.3182579195127,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 1.3034800300374627,
+            "utc_span_seconds": 13540.23499977775,
+            "barycentric_span_seconds": 13541.538479807787
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 8
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10844.259732127059,
+          10844.4164628965
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2373.0,
+              "center_bjd_tdb_minus_2450000_days": 10844.3685716,
+              "quoted_sd_days": 0.00025279,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 37.87141416192753
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 7.8714141610544175
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 587.0,
+              "center_bjd_tdb_minus_2450000_days": 10844.32895604,
+              "quoted_sd_days": 0.00112623,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 64.81712103792233
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 34.81712103704922
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 4.817121036176104
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "both_full_but_lag_or_overlap_gate_failed",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 0.9507734399812762,
+          "upper_lag_hours": 1.0500628799812761,
+          "nonoverlapping_padded_windows": false,
+          "selected_epoch": {
+            "b": 2373.0,
+            "e": 587.0
+          },
+          "pair_min_edge_slack_minutes": 37.87141416192753
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "both_full_but_lag_or_overlap_gate_failed",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 0.9507734399812762,
+          "upper_lag_hours": 1.0500628799812761,
+          "nonoverlapping_padded_windows": false,
+          "selected_epoch": {
+            "b": 2373.0,
+            "e": 587.0
+          },
+          "pair_min_edge_slack_minutes": 7.8714141610544175
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 3,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw06456003001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            18480
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60502.17405304398,
+              "expend": 60502.468672152776,
+              "timesys": "UTC",
+              "bartdelt": 346.5954998508096,
+              "bstrtime": 60502.17806456597,
+              "bmidtime": 60502.32538616508,
+              "bendtime": 60502.472707744666
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 346.5954998508096,
+            "end_correction_seconds": 348.67513929493725,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 2.079639444127679,
+            "utc_span_seconds": 25455.0910001155,
+            "barycentric_span_seconds": 25457.170639559627
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10502.678064565967,
+          10502.972707744666
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2147.0,
+              "center_bjd_tdb_minus_2450000_days": 10502.91617061,
+              "quoted_sd_days": 9.762e-05,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 50.99175551935332
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 20.991755518480204
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 531.0,
+              "center_bjd_tdb_minus_2450000_days": 10502.73928715,
+              "quoted_sd_days": 0.00107969,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 53.49626020586584
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 23.496260207612067
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 4.245203040016349,
+          "upper_lag_hours": 4.329969360016349,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2147.0,
+            "e": 531.0
+          },
+          "pair_min_edge_slack_minutes": 50.99175551935332
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 4.245203040016349,
+          "upper_lag_hours": 4.329969360016349,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2147.0,
+            "e": 531.0
+          },
+          "pair_min_edge_slack_minutes": 20.991755518480204
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 4,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw06456004001_04101_00001",
+          "product_rows": 6,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 3,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            16840
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60831.559905347225,
+              "expend": 60831.82837861111,
+              "timesys": "UTC",
+              "bartdelt": 60.24109285790473,
+              "bstrtime": 60831.560602582096,
+              "bmidtime": 60831.694852380366,
+              "bendtime": 60831.82910217887
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 60.24109285790473,
+            "end_correction_seconds": 62.5162540236488,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 2.2751611657440662,
+            "utc_span_seconds": 23196.08999993652,
+            "barycentric_span_seconds": 23198.365161102265
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 11
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10832.060602582096,
+          10832.329102178868
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2365.0,
+              "center_bjd_tdb_minus_2450000_days": 10832.28180173,
+              "quoted_sd_days": 0.00024607,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 37.049623970815446
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 7.049623969942331
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 585.0,
+              "center_bjd_tdb_minus_2450000_days": 10832.13101604,
+              "quoted_sd_days": 0.00108139,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 66.723774583661
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 36.72377458278788
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 6.723774581914768
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 3.61885655997321,
+          "upper_lag_hours": 3.7144336799732103,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2365.0,
+            "e": 585.0
+          },
+          "pair_min_edge_slack_minutes": 37.049623970815446
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 3.61885655997321,
+          "upper_lag_hours": 3.7144336799732103,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2365.0,
+            "e": 585.0
+          },
+          "pair_min_edge_slack_minutes": 7.049623969942331
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 5,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw06456005001_04101_00001",
+          "product_rows": 6,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 3,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            13300
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60837.659045949076,
+              "expend": 60837.87108243055,
+              "timesys": "UTC",
+              "bartdelt": 111.8655544705689,
+              "bstrtime": 60837.66034068929,
+              "bmidtime": 60837.76636928534,
+              "bendtime": 60837.872397879706
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 111.8655544705689,
+            "end_correction_seconds": 113.6548068607226,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 1.789252390153706,
+            "utc_span_seconds": 18319.95199956,
+            "barycentric_span_seconds": 18321.741251950152
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 11
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10838.16034068929,
+          10838.372397879706
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2369.0,
+              "center_bjd_tdb_minus_2450000_days": 10838.32527739,
+              "quoted_sd_days": 0.0002483,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 36.780849177448545
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 6.78084917657543
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 586.0,
+              "center_bjd_tdb_minus_2450000_days": 10838.23017875,
+              "quoted_sd_days": 0.00109803,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 65.82331782148685
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 35.82331782323308
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 5.823317822359968
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 2.2823673600069014,
+          "upper_lag_hours": 2.3793031200069015,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2369.0,
+            "e": 586.0
+          },
+          "pair_min_edge_slack_minutes": 36.780849177448545
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 2.2823673600069014,
+          "upper_lag_hours": 2.3793031200069015,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2369.0,
+            "e": 586.0
+          },
+          "pair_min_edge_slack_minutes": 6.78084917657543
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 6456,
+      "observation": 15,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw06456015001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            23370
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60654.68636298611,
+              "expend": 60655.05894137731,
+              "timesys": "UTC",
+              "bartdelt": 39.710579719394445,
+              "bstrtime": 60654.6868225993,
+              "bmidtime": 60654.87309301664,
+              "bendtime": 60655.05936343776
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 39.710579719394445,
+            "end_correction_seconds": 36.46602253429592,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": -3.244557185098529,
+            "utc_span_seconds": 32190.77299979981,
+            "barycentric_span_seconds": 32187.528442614712
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10655.186822599302,
+          10655.559363437758
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2248.0,
+              "center_bjd_tdb_minus_2450000_days": 10655.51240611,
+              "quoted_sd_days": 0.00015786,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 36.936596772575285
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 6.93659677170217
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 556.0,
+              "center_bjd_tdb_minus_2450000_days": 10655.25902112,
+              "quoted_sd_days": 0.0008132,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 70.45284580613952
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 40.452845805266406
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 10.452845804393291
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 6.081239759980235,
+          "upper_lag_hours": 6.151156079980235,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2248.0,
+            "e": 556.0
+          },
+          "pair_min_edge_slack_minutes": 36.936596772575285
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 6.081239759980235,
+          "upper_lag_hours": 6.151156079980235,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2248.0,
+            "e": 556.0
+          },
+          "pair_min_edge_slack_minutes": 6.93659677170217
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 6,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256006001_04101_00001",
+          "product_rows": 4,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 2,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            11710
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60855.89309763889,
+              "expend": 60856.07978539352,
+              "timesys": "UTC",
+              "bartdelt": 261.3441178109497,
+              "bstrtime": 60855.896122455066,
+              "bmidtime": 60855.98947479087,
+              "bendtime": 60856.08282712127
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 261.3441178109497,
+            "end_correction_seconds": 262.80527715571225,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 1.4611593447625637,
+            "utc_span_seconds": 16129.82200041879,
+            "barycentric_span_seconds": 16131.283159763552
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 8
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10856.396122455066,
+          10856.582827121267
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2381.0,
+              "center_bjd_tdb_minus_2450000_days": 10856.45534065,
+              "quoted_sd_days": 0.0002593,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 54.15402470593108
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 24.154024705057964
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 589.0,
+              "center_bjd_tdb_minus_2450000_days": 10856.52840295,
+              "quoted_sd_days": 0.00116147,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 43.353256224654615
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 13.3532562237815
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 1.7534951999987243,
+          "upper_lag_hours": 1.8557906399987243,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2381.0,
+            "e": 589.0
+          },
+          "pair_min_edge_slack_minutes": 43.353256224654615
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "both_full_but_lag_or_overlap_gate_failed",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 1.7534951999987243,
+          "upper_lag_hours": 1.8557906399987243,
+          "nonoverlapping_padded_windows": false,
+          "selected_epoch": {
+            "b": 2381.0,
+            "e": 589.0
+          },
+          "pair_min_edge_slack_minutes": 13.3532562237815
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 7,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256007001_04101_00001",
+          "product_rows": 12,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 6,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            32160
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60977.87903013889,
+              "expend": 60978.391743912034,
+              "timesys": "UTC",
+              "bartdelt": 383.44180220738053,
+              "bstrtime": 60977.88346812271,
+              "bmidtime": 60978.13980469546,
+              "bendtime": 60978.39614119758
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 383.44180220738053,
+            "end_correction_seconds": 379.9254714511335,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": -3.5163307562470436,
+            "utc_span_seconds": 44298.469999898225,
+            "barycentric_span_seconds": 44294.95366914198
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 20
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10978.383468122709,
+          10978.896141197583
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2462.0,
+              "center_bjd_tdb_minus_2450000_days": 10978.83404355,
+              "quoted_sd_days": 0.00033004,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 57.994839721068274
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 27.99483972019516
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 609.0,
+              "center_bjd_tdb_minus_2450000_days": 10978.53300726,
+              "quoted_sd_days": 0.00110908,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 180.54513209994184
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 150.54513209906872
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 120.54513210081495
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 7.224870959966211,
+          "upper_lag_hours": 7.328487599966211,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2462.0,
+            "e": 609.0
+          },
+          "pair_min_edge_slack_minutes": 57.994839721068274
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 7.224870959966211,
+          "upper_lag_hours": 7.328487599966211,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2462.0,
+            "e": 609.0
+          },
+          "pair_min_edge_slack_minutes": 27.99483972019516
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 8,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256008001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            18770
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60867.98002791667,
+              "expend": 60868.27927038194,
+              "timesys": "UTC",
+              "bartdelt": 351.48194048088044,
+              "bstrtime": 60867.98409599468,
+              "bmidtime": 60868.13372939667,
+              "bendtime": 60868.2833627783
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 351.48194048088044,
+            "end_correction_seconds": 353.58304493129253,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 2.1011044504120946,
+            "utc_span_seconds": 25854.5489999,
+            "barycentric_span_seconds": 25856.65010435041
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10868.484095994681,
+          10868.783362778297
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2389.0,
+              "center_bjd_tdb_minus_2450000_days": 10868.54211505,
+              "quoted_sd_days": 0.00026571,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 52.399572458525654
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 22.399572460271884
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 591.0,
+              "center_bjd_tdb_minus_2450000_days": 10868.72732644,
+              "quoted_sd_days": 0.00119345,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 45.53662314807298
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 15.536623147199862
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 4.445073359966045,
+          "upper_lag_hours": 4.550132879966045,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2389.0,
+            "e": 591.0
+          },
+          "pair_min_edge_slack_minutes": 45.53662314807298
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 4.445073359966045,
+          "upper_lag_hours": 4.550132879966045,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2389.0,
+            "e": 591.0
+          },
+          "pair_min_edge_slack_minutes": 15.536623147199862
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 9,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256009001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            22330
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60874.02375508102,
+              "expend": 60874.3797531713,
+              "timesys": "UTC",
+              "bartdelt": 392.4876637989655,
+              "bstrtime": 60874.028297762314,
+              "bmidtime": 60874.206310233625,
+              "bendtime": 60874.3843226719
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 392.4876637989655,
+            "end_correction_seconds": 394.8048516176641,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 2.317187818698585,
+            "utc_span_seconds": 30758.235000120476,
+            "barycentric_span_seconds": 30760.552187939174
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10874.528297762314,
+          10874.884322671896
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2393.0,
+              "center_bjd_tdb_minus_2450000_days": 10874.58573768,
+              "quoted_sd_days": 0.00026867,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 51.55282706808066
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 21.552827067207545
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 592.0,
+              "center_bjd_tdb_minus_2450000_days": 10874.8275653,
+              "quoted_sd_days": 0.00119807,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 46.55495312938001
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 16.55495313112624
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 5.803862880013185,
+          "upper_lag_hours": 5.909468160013184,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2393.0,
+            "e": 592.0
+          },
+          "pair_min_edge_slack_minutes": 46.55495312938001
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 5.803862880013185,
+          "upper_lag_hours": 5.909468160013184,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2393.0,
+            "e": 592.0
+          },
+          "pair_min_edge_slack_minutes": 16.55495313112624
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 10,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256010001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            22350
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60984.067746493056,
+              "expend": 60984.4240634375,
+              "timesys": "UTC",
+              "bartdelt": 339.439384220168,
+              "bstrtime": 60984.07167518963,
+              "bmidtime": 60984.249818445256,
+              "bendtime": 60984.42796167153
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 339.439384220168,
+            "end_correction_seconds": 336.80741989519447,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": -2.6319643249735236,
+            "utc_span_seconds": 30785.784000135027,
+            "barycentric_span_seconds": 30783.152035810053
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10984.571675189633,
+          10984.927961671528
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2466.0,
+              "center_bjd_tdb_minus_2450000_days": 10984.87742726,
+              "quoted_sd_days": 0.00033405,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 41.326456599344965
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 11.326456601091195
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 610.0,
+              "center_bjd_tdb_minus_2450000_days": 10984.63589384,
+              "quoted_sd_days": 0.0010872,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 57.778152530954685
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 27.77815253008157
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 5.796802079988993,
+          "upper_lag_hours": 5.899132079988993,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2466.0,
+            "e": 610.0
+          },
+          "pair_min_edge_slack_minutes": 41.326456599344965
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 5.796802079988993,
+          "upper_lag_hours": 5.899132079988993,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2466.0,
+            "e": 610.0
+          },
+          "pair_min_edge_slack_minutes": 11.326456601091195
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 11,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256011001_04101_00001",
+          "product_rows": 6,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 3,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            15240
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 60996.267403969905,
+              "expend": 60996.51036908565,
+              "timesys": "UTC",
+              "bartdelt": 244.20503040309995,
+              "bstrtime": 60996.270230417016,
+              "bmidtime": 60996.39170146503,
+              "bendtime": 60996.5131725042
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 244.20503040309995,
+            "end_correction_seconds": 242.21536293625832,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": -1.989667466841638,
+            "utc_span_seconds": 20992.186000244692,
+            "barycentric_span_seconds": 20990.19633277785
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 11
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          10996.770230417016,
+          10997.013172504201
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2474.0,
+              "center_bjd_tdb_minus_2450000_days": 10996.96416106,
+              "quoted_sd_days": 0.00034012,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 39.10716125043109
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 9.107161249557976
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 612.0,
+              "center_bjd_tdb_minus_2450000_days": 10996.83564059,
+              "quoted_sd_days": 0.00106527,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 59.58868269663071
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 29.588682695757598
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 3.084491279994836,
+          "upper_lag_hours": 3.185679359994836,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2474.0,
+            "e": 612.0
+          },
+          "pair_min_edge_slack_minutes": 39.10716125043109
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 3.084491279994836,
+          "upper_lag_hours": 3.185679359994836,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2474.0,
+            "e": 612.0
+          },
+          "pair_min_edge_slack_minutes": 9.107161249557976
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 12,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256012001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            23308
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 61002.29362701389,
+              "expend": 61002.665216967594,
+              "timesys": "UTC",
+              "bartdelt": 194.03813481330872,
+              "bstrtime": 61002.295872825634,
+              "bmidtime": 61002.48164962047,
+              "bendtime": 61002.66742640067
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 194.03813481330872,
+            "end_correction_seconds": 190.8950179349631,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": -3.1431168783456087,
+            "utc_span_seconds": 32105.372000159696,
+            "barycentric_span_seconds": 32102.22888328135
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          11002.795872825634,
+          11003.167426400672
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2478.0,
+              "center_bjd_tdb_minus_2450000_days": 11003.00763836,
+              "quoted_sd_days": 0.00034212,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 198.61682016664417
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 168.6168201683904
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 138.6168201675173
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 613.0,
+              "center_bjd_tdb_minus_2450000_days": 11002.93810106,
+              "quoted_sd_days": 0.0010372,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 170.32795348553918
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 140.32795348466607
+                },
+                "90": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 110.3279534864123
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 1.6688952000404242,
+          "upper_lag_hours": 1.7682062400404241,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2478.0,
+            "e": 613.0
+          },
+          "pair_min_edge_slack_minutes": 170.32795348553918
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "both_full_but_lag_or_overlap_gate_failed",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 1.6688952000404242,
+          "upper_lag_hours": 1.7682062400404241,
+          "nonoverlapping_padded_windows": false,
+          "selected_epoch": {
+            "b": 2478.0,
+            "e": 613.0
+          },
+          "pair_min_edge_slack_minutes": 140.32795348466607
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "both_full_but_lag_or_overlap_gate_failed",
+          "forecast_order": "eb",
+          "nominal_center_lag_hours": 1.6688952000404242,
+          "upper_lag_hours": 1.7682062400404241,
+          "nonoverlapping_padded_windows": false,
+          "selected_epoch": {
+            "b": 2478.0,
+            "e": 613.0
+          },
+          "pair_min_edge_slack_minutes": 110.3279534864123
+        }
+      }
+    },
+    {
+      "programme": 9256,
+      "observation": 13,
+      "visit": 1,
+      "native_exposures": [
+        {
+          "physical_exposure": "jw09256013001_04101_00001",
+          "product_rows": 8,
+          "stages": [
+            "calints",
+            "x1dints"
+          ],
+          "distinct_segments": 4,
+          "calibration_versions": [
+            "3.0.0"
+          ],
+          "native_nints_values": [
+            21600
+          ],
+          "clock_keyword_tuples": [
+            {
+              "expstart": 61197.34475174768,
+              "expend": 61197.689111747684,
+              "timesys": "UTC",
+              "bartdelt": 65.61643020249903,
+              "bstrtime": 61197.345511197105,
+              "bmidtime": 61197.51770807612,
+              "bendtime": 61197.68990495518
+            }
+          ],
+          "status": "admitted_native_clock",
+          "diagnostic": {
+            "start_correction_seconds": 65.61643020249903,
+            "end_correction_seconds": 68.53312756866217,
+            "start_minus_bartdelt_seconds": 0.0,
+            "span_offset_seconds": 2.9166973661631346,
+            "utc_span_seconds": 29752.70400024019,
+            "barycentric_span_seconds": 29755.620697606355
+          }
+        }
+      ],
+      "excluded_rows_by_reason": {
+        "combined_product": 1,
+        "not_registered_setup": 14
+      },
+      "clock_mode": "native_barycentric_metadata",
+      "bjd_tdb_minus_2450000_span_union_days": [
+        [
+          11197.845511197105,
+          11198.18990495518
+        ]
+      ],
+      "forecast_neighborhood": {
+        "b": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 2607.0,
+              "center_bjd_tdb_minus_2450000_days": 11197.9063498,
+              "quoted_sd_days": 0.00043564,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 55.72562336776173
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 25.725623366888613
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        },
+        "e": {
+          "forecast_table_spans_near_search": true,
+          "near_forecast_centers": 1,
+          "overlap_candidates": [
+            {
+              "epoch": 645.0,
+              "center_bjd_tdb_minus_2450000_days": 11198.12707391,
+              "quoted_sd_days": 0.00127218,
+              "by_padding_minutes": {
+                "30": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 54.98088745720452
+                },
+                "60": {
+                  "support": "full",
+                  "min_edge_slack_minutes": 24.980887458950747
+                },
+                "90": {
+                  "support": "partial",
+                  "min_edge_slack_minutes": null
+                }
+              }
+            }
+          ]
+        }
+      },
+      "sensitivity_by_padding_minutes": {
+        "30": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 5.29737864001072,
+          "upper_lag_hours": 5.42034168001072,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2607.0,
+            "e": 645.0
+          },
+          "pair_min_edge_slack_minutes": 54.98088745720452
+        },
+        "60": {
+          "counts_by_planet": {
+            "b": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 1,
+              "partial": 0,
+              "no_overlap": 0
+            }
+          },
+          "status": "two_forecast_windows_supported",
+          "forecast_order": "be",
+          "nominal_center_lag_hours": 5.29737864001072,
+          "upper_lag_hours": 5.42034168001072,
+          "nonoverlapping_padded_windows": true,
+          "selected_epoch": {
+            "b": 2607.0,
+            "e": 645.0
+          },
+          "pair_min_edge_slack_minutes": 24.980887458950747
+        },
+        "90": {
+          "counts_by_planet": {
+            "b": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            },
+            "e": {
+              "full": 0,
+              "partial": 1,
+              "no_overlap": 0
+            }
+          },
+          "status": "not_both_full_forecast_windows"
+        }
+      }
+    }
+  ],
+  "remaining_unverified": [
+    "measured event identity and actual transit contact times",
+    "per-integration barycentric data quality, finite sampling and live coverage masks",
+    "cost/sensitivity equivalence or advantage of stellar proxy"
+  ],
+  "science_products_retrieved": 0,
+  "lhs1140b_accessed": false
+}
