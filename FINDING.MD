@@ -16,6 +16,8 @@ Ostatnia aktualizacja: 2026-12-11. Rejestr wskazuje wyniki, które zmieniają de
 
 | TRUTH-010 | Syntetyczny test z regułą powrotu | Próby kontrolne zmniejszyły stratę uczonej polityki po zmianie warunków o 11,06 pkt proc., przy koszcie w scenariuszu stabilnym. Względem reguły wspólnej strata po zmianie nadal wyniosła 2,27 pkt proc. przy progu 2 pkt proc. [Test](iterations/I-0031.md) | Zachować jawną regułę katalogu. Zmierzyć koszt monitorowania również dla innych sposobów i momentów zmiany warunków. |
 
+| TRUTH-011 | Zamrożony inwentarz metadanych archiwalnych | Pięć dokładnych dopasowań obejmuje 26 wierszy produktów. Wpisy opisują różne pasma, kampanie i redukcje, lecz nie dają kompletnej liczby wizyt. Informacje o błędach, czasie i koszcie pozostają brakujące. [Inwentarz](iterations/I-0028-product-metadata.md) | Przed analizą zamrozić identyfikatory ekspozycji i wersje redukcji. Porównanie dla odłożonego LHS 1140 b pozostaje niewykonane. |
+
 ## Aktualizacja w każdej iteracji
 
 W tym samym PR-ze co nowy wynik lub zmiana decyzji dopisz ustalenie albo zaktualizuj właściwy identyfikator. Zachowaj poprzedni wniosek w historii i wskaż, co go zmieniło. Uwzględnij wyniki dodatnie, negatywne i nierozstrzygnięte. Każdy wpis podaje rodzaj dowodu, zakres, liczbę i niepewność, jeśli są dostępne, wpływ na decyzję oraz odnośnik do źródłowej iteracji. [Raport pilotażu katalogu](iterations/I-0027-world-catalogue.md)
