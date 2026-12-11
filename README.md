@@ -43,6 +43,8 @@ H and M are the primary tracks. F is a gated research subtrack. The reference sc
 
 The [next-measurement sprint](iterations/I-0038-next-measurement-hour.md) adds an auditable TRAPPIST-1 e card to the [100-world catalogue](src/Truth.Catalogue/README.md). Current findings and negative results are tracked in [FINDING.MD](FINDING.MD).
 
+The [paired-visit follow-up](iterations/I-0048-paired-visit-hour.md) adds native JWST timing provenance and a separate readiness panel. The paired comparison remains unresolved. [Scoped evidence and falsifiers](claims/paired-visit-readiness.md)
+
 ## Run the reference checks
 
 From the repository root with .NET 10, these checks build the scientific programs, test deterministic scheduling and interrupted-run recovery, replay the timing controls and reproduce the archived H and M calculations.
