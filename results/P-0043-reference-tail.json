@@ -1,0 +1,308 @@
+{
+  "protocol": "P-0043",
+  "input_p0041_sha256": "01d64de358a7837ce28b686573be65d2dea996dc461853fa00fa2aa9853242fb",
+  "status": "no_admitted_extension_in_scope",
+  "capture": {
+    "protocol": "P-0043",
+    "requests": [
+      {
+        "name": "phase_2589",
+        "url": "https://www.stsci.edu/jwst/phase2-public/2589.pdf",
+        "method": "GET",
+        "request": null,
+        "utc": "2026-12-11T01:23:38.201517+00:00",
+        "http": 200,
+        "bytes": 57245,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:23:41 GMT",
+          "Content-Type": "application/pdf",
+          "ETag": "\"df9d-600c7a2051d40\"",
+          "Last-Modified": "Tue, 18 Jul 2023 19:07:57 GMT"
+        },
+        "sha256": "015d6224b455c5262966517ba80f2e672a2ae9063114673387326b3fffe516ec",
+        "elapsed_seconds": 0.89047
+      },
+      {
+        "name": "phase_12492",
+        "url": "https://www.stsci.edu/jwst/phase2-public/12492.pdf",
+        "method": "GET",
+        "request": null,
+        "utc": "2026-12-11T01:23:39.092045+00:00",
+        "http": 200,
+        "bytes": 19101,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:23:41 GMT",
+          "Content-Type": "application/pdf",
+          "ETag": "\"4a9d-64511a9c6a148\"",
+          "Last-Modified": "Wed, 03 Dec 2025 20:00:25 GMT"
+        },
+        "sha256": "e1ba1d896ad9c17a870be8cb7451e277cc5da6e3cf6229b04aee963fbb529978",
+        "elapsed_seconds": 0.71912
+      }
+    ],
+    "skipped": [
+      {
+        "programme": 2589,
+        "reason": "numbered Phase II visit design available; no explicit e-only label"
+      },
+      {
+        "programme": 12492,
+        "reason": "numbered Phase II visit design available; no explicit e-only label"
+      }
+    ],
+    "request_cap": 4,
+    "per_transfer_byte_cap": 340000,
+    "wall_cap_seconds": 120,
+    "python": "3.14.7",
+    "pypdf": "6.12.2",
+    "retrieved_science_payloads": 0,
+    "captured_bytes": 76346,
+    "elapsed_seconds": 1.71097
+  },
+  "programme_source_reviews": [
+    {
+      "programme": 2589,
+      "phase_ii": {
+        "programme": 2589,
+        "readable": true,
+        "page_count": 18,
+        "error": null,
+        "mappings": {
+          "6": {
+            "observation": 6,
+            "exact_numbered_design_pages": [
+              17,
+              18
+            ],
+            "observation_labels": [
+              "TRAPPIST-1g"
+            ],
+            "planned_setup_keywords": [
+              "CLEAR",
+              "NRSRAPID",
+              "PRISM",
+              "SUB512"
+            ],
+            "planet_labels": [
+              "g"
+            ],
+            "tentative_label_tokens": [],
+            "role_witness": "observation label",
+            "role_witness_pages": [
+              17,
+              18
+            ],
+            "role": "documented_other_planet_or_mixed_intent"
+          },
+          "7": {
+            "observation": 7,
+            "exact_numbered_design_pages": [
+              15,
+              16
+            ],
+            "observation_labels": [
+              "TRAPPIST-1g"
+            ],
+            "planned_setup_keywords": [
+              "CLEAR",
+              "NRSRAPID",
+              "PRISM",
+              "SUB512"
+            ],
+            "planet_labels": [
+              "g"
+            ],
+            "tentative_label_tokens": [],
+            "role_witness": "observation label",
+            "role_witness_pages": [
+              15,
+              16
+            ],
+            "role": "documented_other_planet_or_mixed_intent"
+          }
+        }
+      },
+      "visit_status": null,
+      "programme_identity": null
+    },
+    {
+      "programme": 12492,
+      "phase_ii": {
+        "programme": 12492,
+        "readable": true,
+        "page_count": 6,
+        "error": null,
+        "mappings": {
+          "1": {
+            "observation": 1,
+            "exact_numbered_design_pages": [
+              5,
+              6
+            ],
+            "observation_labels": [
+              "TRAPPIST-1 b+e+i?"
+            ],
+            "planned_setup_keywords": [
+              "CLEAR",
+              "NRSRAPID",
+              "PRISM",
+              "SUB512"
+            ],
+            "planet_labels": [
+              "b",
+              "e",
+              "i?"
+            ],
+            "tentative_label_tokens": [
+              "i?"
+            ],
+            "role_witness": "observation label",
+            "role_witness_pages": [
+              5,
+              6
+            ],
+            "role": "documented_other_planet_or_mixed_intent"
+          }
+        }
+      },
+      "visit_status": null,
+      "programme_identity": null
+    }
+  ],
+  "candidate_groups": [
+    {
+      "programme": 2589,
+      "observation": 6,
+      "caom_group": 233644256,
+      "catalogue_id": "jw02589-o006_t001_nirspec_clear-prism-s1600a1-sub512",
+      "catalogue_uri": "mast:JWST/product/jw02589-o006_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "programme_design_role": "documented_other_planet_or_mixed_intent",
+      "numbered_design": {
+        "observation": 6,
+        "exact_numbered_design_pages": [
+          17,
+          18
+        ],
+        "observation_labels": [
+          "TRAPPIST-1g"
+        ],
+        "planned_setup_keywords": [
+          "CLEAR",
+          "NRSRAPID",
+          "PRISM",
+          "SUB512"
+        ],
+        "planet_labels": [
+          "g"
+        ],
+        "tentative_label_tokens": [],
+        "role_witness": "observation label",
+        "role_witness_pages": [
+          17,
+          18
+        ],
+        "role": "documented_other_planet_or_mixed_intent"
+      },
+      "visit_status_evidence": null,
+      "actual_planet_contacts": null,
+      "compatible_off_transit_support": null,
+      "equal_charge_confirmed": null,
+      "independent_validation": null,
+      "admitted": false
+    },
+    {
+      "programme": 2589,
+      "observation": 7,
+      "caom_group": 233637835,
+      "catalogue_id": "jw02589-o007_t001_nirspec_clear-prism-s1600a1-sub512",
+      "catalogue_uri": "mast:JWST/product/jw02589-o007_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "programme_design_role": "documented_other_planet_or_mixed_intent",
+      "numbered_design": {
+        "observation": 7,
+        "exact_numbered_design_pages": [
+          15,
+          16
+        ],
+        "observation_labels": [
+          "TRAPPIST-1g"
+        ],
+        "planned_setup_keywords": [
+          "CLEAR",
+          "NRSRAPID",
+          "PRISM",
+          "SUB512"
+        ],
+        "planet_labels": [
+          "g"
+        ],
+        "tentative_label_tokens": [],
+        "role_witness": "observation label",
+        "role_witness_pages": [
+          15,
+          16
+        ],
+        "role": "documented_other_planet_or_mixed_intent"
+      },
+      "visit_status_evidence": null,
+      "actual_planet_contacts": null,
+      "compatible_off_transit_support": null,
+      "equal_charge_confirmed": null,
+      "independent_validation": null,
+      "admitted": false
+    },
+    {
+      "programme": 12492,
+      "observation": 1,
+      "caom_group": 367206511,
+      "catalogue_id": "jw12492-o001_t001_nirspec_clear-prism-s1600a1-sub512",
+      "catalogue_uri": "mast:JWST/product/jw12492-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "programme_design_role": "documented_other_planet_or_mixed_intent",
+      "numbered_design": {
+        "observation": 1,
+        "exact_numbered_design_pages": [
+          5,
+          6
+        ],
+        "observation_labels": [
+          "TRAPPIST-1 b+e+i?"
+        ],
+        "planned_setup_keywords": [
+          "CLEAR",
+          "NRSRAPID",
+          "PRISM",
+          "SUB512"
+        ],
+        "planet_labels": [
+          "b",
+          "e",
+          "i?"
+        ],
+        "tentative_label_tokens": [
+          "i?"
+        ],
+        "role_witness": "observation label",
+        "role_witness_pages": [
+          5,
+          6
+        ],
+        "role": "documented_other_planet_or_mixed_intent"
+      },
+      "visit_status_evidence": null,
+      "actual_planet_contacts": null,
+      "compatible_off_transit_support": null,
+      "equal_charge_confirmed": null,
+      "independent_validation": null,
+      "admitted": false
+    }
+  ],
+  "purpose_counts": {
+    "documented_other_planet_or_mixed_intent": 3
+  },
+  "admitted_reference_visits": 4,
+  "optimistic_disjoint_block_ceiling": 2,
+  "science_payloads_opened": false,
+  "lhs_1140_b_accessed": false,
+  "empirical_superiority": "not tested"
+}
