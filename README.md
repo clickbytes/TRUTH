@@ -41,6 +41,8 @@ H and M are the primary tracks. F is a gated research subtrack. The reference sc
 | M | [Measured CO line inputs](iterations/I-0003.md) and a [comparison of two isotope mass conventions](iterations/I-0013.md). | [¹²CO uncertainty semantics](iterations/I-0009.md), an independent molecular family and measured material response. |
 | F | [Noiseless receiver controls](iterations/I-0004.md), [white-noise false alarms](iterations/I-0012.md) and [correlated-noise controls](iterations/I-0015.md). | Independent physical timing, source choices and detector calibration. |
 
+The [next-measurement sprint](iterations/I-0038-next-measurement-hour.md) adds an auditable TRAPPIST-1 e card to the [100-world catalogue](src/Truth.Catalogue/README.md). Current findings and negative results are tracked in [FINDING.MD](FINDING.MD).
+
 ## Run the reference checks
 
 From the repository root with .NET 10, these checks build the scientific programs, test deterministic scheduling and interrupted-run recovery, replay the timing controls and reproduce the archived H and M calculations.
