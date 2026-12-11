@@ -1,0 +1,81 @@
+{
+  "protocol": "P-0031",
+  "evidence": "synthetic",
+  "firstSeed": 1001,
+  "seeds": 1024,
+  "visitsPerSeed": 120,
+  "probesPerSeed": 24,
+  "stationary": {
+    "name": "stationary",
+    "hitsPooledContextualGuarded": [
+      62752,
+      83193,
+      75408
+    ],
+    "recipeCountsByPolicy": [
+      [
+        46320,
+        60000,
+        16560
+      ],
+      [
+        44680,
+        43640,
+        34560
+      ],
+      [
+        45164,
+        51356,
+        26360
+      ]
+    ],
+    "fallbacks": 400,
+    "guardedVersusPooled": {
+      "mean": 0.10299479166666702,
+      "lower95": 0.09777757577910698,
+      "upper95": 0.10821200755422705
+    },
+    "guardedVersusContextual": {
+      "mean": -0.06335449218749958,
+      "lower95": -0.0675084152933473,
+      "upper95": -0.059200569081651874
+    }
+  },
+  "shifted": {
+    "name": "shift-at-deployment",
+    "hitsPooledContextualGuarded": [
+      58600,
+      42220,
+      55806
+    ],
+    "recipeCountsByPolicy": [
+      [
+        46320,
+        60000,
+        16560
+      ],
+      [
+        44680,
+        43640,
+        34560
+      ],
+      [
+        46508,
+        58524,
+        17848
+      ]
+    ],
+    "fallbacks": 895,
+    "guardedVersusPooled": {
+      "mean": -0.022737630208333248,
+      "lower95": -0.02482789701250068,
+      "upper95": -0.020647363404165817
+    },
+    "guardedVersusContextual": {
+      "mean": 0.1105631510416668,
+      "lower95": 0.1063566686871912,
+      "upper95": 0.11476963339614239
+    }
+  },
+  "advance": false
+}

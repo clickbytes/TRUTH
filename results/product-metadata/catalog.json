@@ -1,0 +1,654 @@
+{
+  "protocol": "P-0028",
+  "question": "Q-0028",
+  "sourceInput": "sources/world-catalogue-coverage/nasa-spectra.csv",
+  "sourceInputSha256": "8d3e9b0fdef5a582055b8c6cac5f45170cb9bec2b090e880580cf796f930eff2",
+  "seedSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
+  "metadataOnly": true,
+  "payloadsDownloadedOrRead": false,
+  "worlds": [
+    {
+      "id": "nasa-exoplanet-archive:TRAPPIST-1 e",
+      "name": "TRAPPIST-1 e",
+      "holdout": null,
+      "aliases": [
+        {
+          "value": "TRAPPIST-1e",
+          "scope": "planet",
+          "evidence": "NASA Exoplanet Archive overview / linked literature",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/TRAPPIST-1%20e"
+        }
+      ],
+      "exactNameSnapshotRows": [
+        {
+          "pl_name": "TRAPPIST-1 e",
+          "spec_type": "Transmission",
+          "bibcode": "2018AJ....156..178Z",
+          "authors": "Zhang et al. 2018",
+          "num_datapoints": "12",
+          "instrument": "Wide Field Camera 3",
+          "facility": "Hubble Space Telescope satellite",
+          "minwavelng": "1.1377",
+          "maxwavelng": "1.6485",
+          "mintranmid": "2457751.870100",
+          "maxtranmid": "2457751.870100",
+          "note": "from Table 13; G141; transit 5",
+          "spec_path": "05/49/46/85/TRAPPIST_1_e_3.11990_6044_1.tbl"
+        },
+        {
+          "pl_name": "TRAPPIST-1 e",
+          "spec_type": "Transmission",
+          "bibcode": "2018AJ....156..178Z",
+          "authors": "Zhang et al. 2018",
+          "num_datapoints": "12",
+          "instrument": "Wide Field Camera 3",
+          "facility": "Hubble Space Telescope satellite",
+          "minwavelng": "1.1442",
+          "maxwavelng": "1.6550",
+          "mintranmid": "2457764.067100",
+          "maxtranmid": "2457764.067100",
+          "note": "from Table 13; G141; transit 7",
+          "spec_path": "78/10/49/76/TRAPPIST_1_e_3.11990_6044_2.tbl"
+        },
+        {
+          "pl_name": "TRAPPIST-1 e",
+          "spec_type": "Transmission",
+          "bibcode": "2025ApJ...990L..52E",
+          "authors": "Espinoza et al. 2025",
+          "num_datapoints": "67",
+          "instrument": "Near Infrared Spectrograph (NIRSpec) - PRISM",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "0.6292",
+          "maxwavelng": "5.2084",
+          "mintranmid": "2460124.558970",
+          "maxtranmid": "2460124.558970",
+          "note": "Figure 2, Visit 2",
+          "spec_path": "40/38/07/00/TRAPPIST_1_e_3.11990_5756_2.tbl"
+        },
+        {
+          "pl_name": "TRAPPIST-1 e",
+          "spec_type": "Transmission",
+          "bibcode": "2025ApJ...990L..52E",
+          "authors": "Espinoza et al. 2025",
+          "num_datapoints": "67",
+          "instrument": "Near Infrared Spectrograph (NIRSpec) - PRISM",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "0.6292",
+          "maxwavelng": "5.2084",
+          "mintranmid": "2460148.956260",
+          "maxtranmid": "2460148.956260",
+          "note": "Figure 2, Visit 3",
+          "spec_path": "52/45/05/46/TRAPPIST_1_e_3.11990_5756_3.tbl"
+        },
+        {
+          "pl_name": "TRAPPIST-1 e",
+          "spec_type": "Transmission",
+          "bibcode": "2025ApJ...990L..52E",
+          "authors": "Espinoza et al. 2025",
+          "num_datapoints": "67",
+          "instrument": "Near Infrared Spectrograph (NIRSpec) - PRISM",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "0.6292",
+          "maxwavelng": "5.2084",
+          "mintranmid": "2460246.539290",
+          "maxtranmid": "2460246.539290",
+          "note": "Figure 2, Visit 4",
+          "spec_path": "73/78/08/08/TRAPPIST_1_e_3.11990_5756_4.tbl"
+        },
+        {
+          "pl_name": "TRAPPIST-1 e",
+          "spec_type": "Transmission",
+          "bibcode": "2025ApJ...990L..52E",
+          "authors": "Espinoza et al. 2025",
+          "num_datapoints": "67",
+          "instrument": "Near Infrared Spectrograph (NIRSpec) - PRISM",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "0.6292",
+          "maxwavelng": "5.2084",
+          "mintranmid": "2460118.459840",
+          "maxtranmid": "2460118.459840",
+          "note": "Figure 2, Visit 1",
+          "spec_path": "88/64/06/06/TRAPPIST_1_e_3.11990_5756_1.tbl"
+        }
+      ],
+      "p0023ArchiveSpectrumEntryCount": 6,
+      "p0023DistinctSpecPathCount": 6,
+      "nominalCampaignVisits": {
+        "value": 6,
+        "basis": "P-0023 rows explicitly say transit 5, transit 7, and NIRSpec Visits 1–4; a nominal campaign visit is not a pipeline product count",
+        "status": "reported_metadata"
+      },
+      "rowInterpretation": "Six P-0023 rows map to six listed reduced products: two HST/WFC3 G141 entries and four JWST/NIRSpec PRISM visit entries. P-0023 date bounds identify one date per row; do not infer visit duration or exposure count.",
+      "resolution": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot does not report resolving power; no product payload or outcome inspected"
+      },
+      "uncertainty": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot has no uncertainty fields"
+      },
+      "observingCost": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "No comparable monetary cost or total allocation captured; exposure time/overhead not in P-0023"
+      },
+      "extraSources": [
+        "https://ui.adsabs.harvard.edu/abs/2025ApJ...990L..52E/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2018AJ....156..178Z/abstract"
+      ],
+      "interpretationLimit": "Rows are archive metadata records, not unique visits, reduction-independent observations, verified downloads or scientific outcomes."
+    },
+    {
+      "id": "nasa-exoplanet-archive:LHS 1140 b",
+      "name": "LHS 1140 b",
+      "holdout": "metadata_only",
+      "aliases": [
+        {
+          "value": "GJ 3053 b",
+          "scope": "planet",
+          "evidence": "NASA Exoplanet Archive host overview",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/LHS%201140"
+        }
+      ],
+      "exactNameSnapshotRows": [
+        {
+          "pl_name": "LHS 1140 b",
+          "spec_type": "Transmission",
+          "bibcode": "2021AJ....161...44E",
+          "authors": "Edwards et al. 2021",
+          "num_datapoints": "25",
+          "instrument": "Wide Field Camera 3",
+          "facility": "Hubble Space Telescope satellite",
+          "minwavelng": "1.1262",
+          "maxwavelng": "1.6295",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "from Table 2; G141",
+          "spec_path": "15/36/14/66/LHS_1140_b_3.12019_6081_1.tbl"
+        },
+        {
+          "pl_name": "LHS 1140 b",
+          "spec_type": "Transmission",
+          "bibcode": "2021AJ....161...44E",
+          "authors": "Edwards et al. 2021",
+          "num_datapoints": "1",
+          "instrument": "TESS CCD Array",
+          "facility": "Transiting Exoplanet Survey Satellite",
+          "minwavelng": "0.8000",
+          "maxwavelng": "0.8000",
+          "mintranmid": "2458103.083434",
+          "maxtranmid": "2458103.083434",
+          "note": "from Table 2",
+          "spec_path": "38/07/35/47/LHS_1140_b_3.12019_6081_2.tbl"
+        },
+        {
+          "pl_name": "LHS 1140 b",
+          "spec_type": "Transmission",
+          "bibcode": "2024ApJ...968L..22D",
+          "authors": "Damiano et al. 2024",
+          "num_datapoints": "39",
+          "instrument": "Near Infrared Spectrograph (NIRSpec)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "1.6780",
+          "maxwavelng": "3.0522",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Table 8, G235H grating",
+          "spec_path": "02/33/10/72/LHS_1140_b_3.12019_5435_1.tbl"
+        },
+        {
+          "pl_name": "LHS 1140 b",
+          "spec_type": "Transmission",
+          "bibcode": "2024ApJ...968L..22D",
+          "authors": "Damiano et al. 2024",
+          "num_datapoints": "37",
+          "instrument": "Near Infrared Spectrograph (NIRSpec)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "2.9021",
+          "maxwavelng": "5.1503",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Table 9, G395H grating",
+          "spec_path": "59/93/04/78/LHS_1140_b_3.12019_5435_2.tbl"
+        },
+        {
+          "pl_name": "LHS 1140 b",
+          "spec_type": "Transmission",
+          "bibcode": "2024ApJ...970L...2C",
+          "authors": "Cadieux et al. 2024",
+          "num_datapoints": "142",
+          "instrument": "Near Infrared Imager and Slitless Spectrograph (NIRISS)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "0.6534",
+          "maxwavelng": "2.6515",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Table B1",
+          "spec_path": "99/51/35/59/LHS_1140_b_3.12019_5422_1.tbl"
+        }
+      ],
+      "p0023ArchiveSpectrumEntryCount": 5,
+      "p0023DistinctSpecPathCount": 5,
+      "nominalCampaignVisits": {
+        "value": null,
+        "basis": null,
+        "status": "not_derived",
+        "reason": "The P-0023 row set combines different programs and does not provide complete visit identifiers; holdout metadata only"
+      },
+      "rowInterpretation": "Five rows: HST/WFC3 G141, TESS single-band row, two JWST/NIRSpec grating products, and JWST/NIRISS product. Rows are archived spectrum records, not a counted observing-visit set. Strict metadata-only holdout.",
+      "resolution": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot has no resolving power; no product payload or outcome inspected"
+      },
+      "uncertainty": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot has no uncertainty fields; no measured values inspected"
+      },
+      "observingCost": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "No comparable monetary cost or total allocation captured; exposure time/overhead not in P-0023"
+      },
+      "extraSources": [
+        "https://ui.adsabs.harvard.edu/abs/2021AJ....161...44E/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2024ApJ...968L..22D/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2024ApJ...970L...2C/abstract",
+        "https://archive.stsci.edu/"
+      ],
+      "interpretationLimit": "Rows are archive metadata records, not unique visits, reduction-independent observations, verified downloads or scientific outcomes."
+    },
+    {
+      "id": "nasa-exoplanet-archive:eps Ind A b",
+      "name": "eps Ind A b",
+      "holdout": null,
+      "aliases": [
+        {
+          "value": "ε Indi Ab",
+          "scope": "planet",
+          "evidence": "NASA Exoplanet Archive overview and linked literature",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/eps%20Ind%20A"
+        },
+        {
+          "value": "HD 209100 b",
+          "scope": "host catalog designation; identifier equivalence needs primary-source confirmation",
+          "evidence": "unresolved",
+          "url": null
+        }
+      ],
+      "exactNameSnapshotRows": [
+        {
+          "pl_name": "eps Ind A b",
+          "spec_type": "Direct Imaging",
+          "bibcode": "2024Natur.633..789M",
+          "authors": "Matthews et al. 2024",
+          "num_datapoints": "1",
+          "instrument": "VLT Imager and Spectrometer for mid-InfraRed (VISIR)",
+          "facility": "European Southern Observatory (ESO) 8.2m Very Large Telescope (VLT) Melipal (UT3) at Paranal Observatory",
+          "minwavelng": "11.3000",
+          "maxwavelng": "11.3000",
+          "mintranmid": "2460128.500000",
+          "maxtranmid": "2460128.500000",
+          "note": "Combined spectrum from 3 epochs",
+          "spec_path": "06/60/72/02/eps_Ind_A_b_3.12456_5444_2.tbl"
+        },
+        {
+          "pl_name": "eps Ind A b",
+          "spec_type": "Direct Imaging",
+          "bibcode": "2024Natur.633..789M",
+          "authors": "Matthews et al. 2024",
+          "num_datapoints": "2",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "10.5750",
+          "maxwavelng": "15.5000",
+          "mintranmid": "2460128.500000",
+          "maxtranmid": "2460128.500000",
+          "note": "F1065C, F1550C Filters",
+          "spec_path": "10/27/14/22/eps_Ind_A_b_3.12456_5444_1.tbl"
+        },
+        {
+          "pl_name": "eps Ind A b",
+          "spec_type": "Direct Imaging",
+          "bibcode": "2026AJ....172..115S",
+          "authors": "Sanghi et al. 2026",
+          "num_datapoints": "3",
+          "instrument": "Near Infrared Camera (NIRCam)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "1.9880",
+          "maxwavelng": "4.2810",
+          "mintranmid": "2460915.500000",
+          "maxtranmid": "2460915.500000",
+          "note": "Table 2; F200W, F410M, F430M",
+          "spec_path": "40/34/41/76/eps_Ind_A_b_3.12456_6080_1.tbl"
+        },
+        {
+          "pl_name": "eps Ind A b",
+          "spec_type": "Direct Imaging",
+          "bibcode": "2026AJ....172..115S",
+          "authors": "Sanghi et al. 2026",
+          "num_datapoints": "3",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "18.0000",
+          "maxwavelng": "25.5000",
+          "mintranmid": "2460922.500000",
+          "maxtranmid": "2460922.500000",
+          "note": "Table 2; F1800W, F2100W, F2550W",
+          "spec_path": "78/74/20/75/eps_Ind_A_b_3.12456_6080_2.tbl"
+        },
+        {
+          "pl_name": "eps Ind A b",
+          "spec_type": "Direct Imaging",
+          "bibcode": "2026ApJ..1002L...5M",
+          "authors": "Matthews et al. 2026",
+          "num_datapoints": "3",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "10.5750",
+          "maxwavelng": "15.5000",
+          "mintranmid": "2460805.500000",
+          "maxtranmid": "2460805.500000",
+          "note": "Table 2, Adopted Flux values",
+          "spec_path": "00/39/78/89/eps_Ind_A_b_3.12456_5978_1.tbl"
+        }
+      ],
+      "p0023ArchiveSpectrumEntryCount": 5,
+      "p0023DistinctSpecPathCount": 5,
+      "nominalCampaignVisits": {
+        "value": null,
+        "basis": null,
+        "status": "not_derived",
+        "reason": "Rows describe combined 3 epochs or filter sets, not unique telescope visit identifiers"
+      },
+      "rowInterpretation": "Five rows across VLT/VISIR, JWST/MIRI, JWST/NIRCam and another JWST/MIRI product. The VISIR row explicitly says combined spectrum from three epochs; listed filter sets are not visits.",
+      "resolution": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot does not report resolving power; filters and wavelength coverage are not a spectral resolution"
+      },
+      "uncertainty": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot has no uncertainty fields"
+      },
+      "observingCost": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "No comparable monetary cost or total allocation captured; exposure time/overhead not in P-0023"
+      },
+      "extraSources": [
+        "https://ui.adsabs.harvard.edu/abs/2024Natur.633..789M/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2026AJ....172..115S/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2026ApJ..1002L...5M/abstract",
+        "https://exoplanetarchive.ipac.caltech.edu/overview/eps%20Ind%20A"
+      ],
+      "interpretationLimit": "Rows are archive metadata records, not unique visits, reduction-independent observations, verified downloads or scientific outcomes."
+    },
+    {
+      "id": "nasa-exoplanet-archive:LTT 1445 A b",
+      "name": "LTT 1445 A b",
+      "holdout": null,
+      "aliases": [
+        {
+          "value": "TOI-455 b",
+          "scope": "planet",
+          "evidence": "NASA Exoplanet Archive host overview",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/LTT%201445A"
+        },
+        {
+          "value": "LTT-1445A b",
+          "scope": "planet, typography variant",
+          "evidence": "STScI visit-status record for proposal 16039",
+          "url": "https://www.stsci.edu/hst-program-info/visits/?program=16039"
+        }
+      ],
+      "exactNameSnapshotRows": [
+        {
+          "pl_name": "LTT 1445 A b",
+          "spec_type": "Eclipse",
+          "bibcode": "2025AJ....169..311W",
+          "authors": "Wachiraphan et al. 2025",
+          "num_datapoints": "20",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "5.2495",
+          "maxwavelng": "11.8142",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Table 3, Eureka! pipeline, Combined Visits",
+          "spec_path": "54/41/94/29/LTT_1445_A_b_3.12411_5686_2.tbl"
+        },
+        {
+          "pl_name": "LTT 1445 A b",
+          "spec_type": "Eclipse",
+          "bibcode": "2025AJ....169..311W",
+          "authors": "Wachiraphan et al. 2025",
+          "num_datapoints": "20",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "5.2477",
+          "maxwavelng": "11.8128",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Table 2, SPARTA pipeline, Combined Visits",
+          "spec_path": "57/45/90/72/LTT_1445_A_b_3.12411_5686_1.tbl"
+        },
+        {
+          "pl_name": "LTT 1445 A b",
+          "spec_type": "Transmission",
+          "bibcode": "2023AJ....165..169D",
+          "authors": "Diamond-Lowe et al. 2023",
+          "num_datapoints": "20",
+          "instrument": "LDSS-3C",
+          "facility": "Carnegie Institution for Science (CIS) 6.5m Landon Clay Telescope at Las Campanas Observatory (LCO)",
+          "minwavelng": "0.6300",
+          "maxwavelng": "1.0100",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Combination of four data sets",
+          "spec_path": "54/80/08/58/LTT_1445_A_b_3.12411_5233_1.tbl"
+        },
+        {
+          "pl_name": "LTT 1445 A b",
+          "spec_type": "Transmission",
+          "bibcode": "2025AJ....169..111B",
+          "authors": "Bennett et al. 2025",
+          "num_datapoints": "25",
+          "instrument": "Wide Field Camera 3",
+          "facility": "Hubble Space Telescope satellite",
+          "minwavelng": "1.1355",
+          "maxwavelng": "1.6395",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "G141; Figure 8",
+          "spec_path": "24/78/86/68/LTT_1445_A_b_3.12411_5999_1.tbl"
+        },
+        {
+          "pl_name": "LTT 1445 A b",
+          "spec_type": "Transmission",
+          "bibcode": "2025AJ....169..111B",
+          "authors": "Bennett et al. 2025",
+          "num_datapoints": "11",
+          "instrument": "Wide Field Camera 3",
+          "facility": "Hubble Space Telescope satellite",
+          "minwavelng": "0.3995",
+          "maxwavelng": "0.9648",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "G280; 3 visit average; Figure 8",
+          "spec_path": "28/70/46/14/LTT_1445_A_b_3.12411_5999_2.tbl"
+        }
+      ],
+      "p0023ArchiveSpectrumEntryCount": 5,
+      "p0023DistinctSpecPathCount": 5,
+      "nominalCampaignVisits": {
+        "value": 3,
+        "basis": "P-0023 note reports G280 3-visit average; LDSS-3C combines four datasets; MIRI combined visits lacks count",
+        "status": "partial_metadata",
+        "reason": "These are distinct campaigns and one supplied visit count cannot be summed into unique visits"
+      },
+      "rowInterpretation": "Five rows: one ground-based LDSS-3C product combining four datasets; two HST/WFC3 products, one noting a three-visit G280 average; and two MIRI products labeled combined visits, each a different pipeline reduction. Product rows must not be counted as visits.",
+      "resolution": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot does not report resolving power"
+      },
+      "uncertainty": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot has no uncertainty fields"
+      },
+      "observingCost": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "No comparable monetary cost or total allocation captured; exposure time/overhead not in P-0023"
+      },
+      "extraSources": [
+        "https://ui.adsabs.harvard.edu/abs/2023AJ....165..169D/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2025AJ....169..111B/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2025AJ....169..311W/abstract",
+        "https://archive.stsci.edu/hlsp/rocky-worlds"
+      ],
+      "interpretationLimit": "Rows are archive metadata records, not unique visits, reduction-independent observations, verified downloads or scientific outcomes."
+    },
+    {
+      "id": "nasa-exoplanet-archive:GJ 486 b",
+      "name": "GJ 486 b",
+      "holdout": null,
+      "aliases": [
+        {
+          "value": "Gl 486 b",
+          "scope": "planet",
+          "evidence": "NASA Exoplanet Archive overview / linked literature",
+          "url": "https://exoplanetarchive.ipac.caltech.edu/overview/gj%20486%20b"
+        }
+      ],
+      "exactNameSnapshotRows": [
+        {
+          "pl_name": "GJ 486 b",
+          "spec_type": "Eclipse",
+          "bibcode": "2024arXiv240815123W",
+          "authors": "Weiner Mansfield et al. 2024",
+          "num_datapoints": "22",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "5.2100",
+          "maxwavelng": "11.6180",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Eureka! Reduction",
+          "spec_path": "45/84/76/45/GJ_486_b_3.12681_5500_2.tbl"
+        },
+        {
+          "pl_name": "GJ 486 b",
+          "spec_type": "Eclipse",
+          "bibcode": "2024arXiv240815123W",
+          "authors": "Weiner Mansfield et al. 2024",
+          "num_datapoints": "22",
+          "instrument": "Mid-Infrared Instrument (MIRI)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "5.2100",
+          "maxwavelng": "11.6180",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "SPARTA Reduction",
+          "spec_path": "94/09/56/41/GJ_486_b_3.12681_5500_1.tbl"
+        },
+        {
+          "pl_name": "GJ 486 b",
+          "spec_type": "Transmission",
+          "bibcode": "2023ApJ...948L..11M",
+          "authors": "Moran et al. 2023",
+          "num_datapoints": "110",
+          "instrument": "Near Infrared Spectrograph (NIRSpec)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "2.8670",
+          "maxwavelng": "5.1550",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Eureka! pipeline",
+          "spec_path": "00/45/92/75/GJ_486_b_3.12681_5146_1.tbl"
+        },
+        {
+          "pl_name": "GJ 486 b",
+          "spec_type": "Transmission",
+          "bibcode": "2023ApJ...948L..11M",
+          "authors": "Moran et al. 2023",
+          "num_datapoints": "47",
+          "instrument": "Near Infrared Spectrograph (NIRSpec)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "2.8650",
+          "maxwavelng": "5.1190",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "Tiberius pipeline",
+          "spec_path": "22/36/54/32/GJ_486_b_3.12681_5146_3.tbl"
+        },
+        {
+          "pl_name": "GJ 486 b",
+          "spec_type": "Transmission",
+          "bibcode": "2023ApJ...948L..11M",
+          "authors": "Moran et al. 2023",
+          "num_datapoints": "46",
+          "instrument": "Near Infrared Spectrograph (NIRSpec)",
+          "facility": "NASA 6.5m James Webb Space Telescope (JWST) Satellite Mission",
+          "minwavelng": "2.8540",
+          "maxwavelng": "5.0260",
+          "mintranmid": "",
+          "maxtranmid": "",
+          "note": "FIREFLy pipeline",
+          "spec_path": "70/04/27/26/GJ_486_b_3.12681_5146_2.tbl"
+        }
+      ],
+      "p0023ArchiveSpectrumEntryCount": 5,
+      "p0023DistinctSpecPathCount": 5,
+      "nominalCampaignVisits": {
+        "value": null,
+        "basis": null,
+        "status": "not_derived",
+        "reason": "Several rows are alternative reductions of shared observations; P-0023 does not expose a visit ID"
+      },
+      "rowInterpretation": "Five rows: three alternative NIRSpec transmission reductions (Eureka!, Tiberius, FIREFLy) and two MIRI eclipse reductions (Eureka!, SPARTA). These five table rows are not five independent visits.",
+      "resolution": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot does not report resolving power"
+      },
+      "uncertainty": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "P-0023 snapshot has no uncertainty fields"
+      },
+      "observingCost": {
+        "value": null,
+        "unit": null,
+        "status": "missing",
+        "reason": "No comparable monetary cost or total allocation captured; exposure time/overhead not in P-0023"
+      },
+      "extraSources": [
+        "https://ui.adsabs.harvard.edu/abs/2023ApJ...948L..11M/abstract",
+        "https://ui.adsabs.harvard.edu/abs/2024arXiv240815123W/abstract",
+        "https://exoplanetarchive.ipac.caltech.edu/overview/gj%20486%20b"
+      ],
+      "interpretationLimit": "Rows are archive metadata records, not unique visits, reduction-independent observations, verified downloads or scientific outcomes."
+    }
+  ]
+}

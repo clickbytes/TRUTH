@@ -1,5 +1,9 @@
 # TRUTH Catalogue
 
+## Next measurements
+
+Open `/measurements.html` to compare registered follow-ups for a current catalogue target. Supply a versioned comparison document with `--measurement-cards <path>` or `TRUTH_CATALOGUE_MEASUREMENT_CARDS`. The app checks the document against the frozen seed SHA-256 and enforces matched budgets. `GET /api/measurements` returns the current catalogue revision, the card document digest and comparisons joined by exact target ID. Evidence links identify archived observations, synthetic forecasts and protocols.
+
 Local .NET 10 ASP.NET Core app for a versioned set of exactly 100 catalogue objects. It takes an explicit frozen JSON seed on first start; seed entries use the canonical shape:
 
 ```json

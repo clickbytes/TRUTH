@@ -1,12 +1,16 @@
 param(
     [string] $AppProject = 'src/Truth.Catalogue/Truth.Catalogue.csproj',
     [string] $Seed = 'sources/world-catalogue/seed.json',
-    [string] $RunRoot = 'runs'
+    [string] $RunRoot = 'runs',
+    [string] $Cards = '',
+    [string] $AppBinary = ''
 )
 
 $ErrorActionPreference = 'Stop'
 $project = (Resolve-Path -LiteralPath $AppProject).Path
+$binary = if ($AppBinary) { (Resolve-Path -LiteralPath $AppBinary).Path }
 $seedPath = (Resolve-Path -LiteralPath $Seed).Path
+$cardPath = if ($Cards) { (Resolve-Path -LiteralPath $Cards).Path }
 $run = [IO.Directory]::CreateDirectory((Join-Path $RunRoot ('catalogue-check-' + [Guid]::NewGuid().ToString('N')))).FullName
 $database = Join-Path $run 'catalogue.db'
 $listener = [Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback, 0)
@@ -26,12 +30,16 @@ function Assert-Equal($Actual, $Expected, [string] $Label) {
 
 function Start-Catalogue {
     $start = [Diagnostics.ProcessStartInfo]::new('dotnet')
-    foreach ($argument in @('run', '--no-build', '-c', 'Release', '--project', $project, '--', '--seed', $seedPath, '--db', $database)) {
+    $launch = @(if ($binary) { $binary }
+        else { 'run', '--no-build', '-c', 'Release', '--project', $project, '--' })
+    foreach ($argument in ($launch + @('--seed', $seedPath, '--db', $database))) {
         $start.ArgumentList.Add($argument)
     }
     $start.UseShellExecute = $false
     $start.Environment['TRUTH_CATALOGUE_URL'] = $base
     $start.Environment['Logging__LogLevel__Default'] = 'Warning'
+    if ($cardPath) { $start.Environment['TRUTH_CATALOGUE_MEASUREMENT_CARDS'] = $cardPath }
+    else { $start.Environment.Remove('TRUTH_CATALOGUE_MEASUREMENT_CARDS') | Out-Null }
     $script:server = [Diagnostics.Process]::Start($start)
     $deadline = [DateTime]::UtcNow.AddSeconds(25)
     while ([DateTime]::UtcNow -lt $deadline) {
@@ -69,6 +77,21 @@ try {
     Assert-Equal $initial.objects.Count 100 'Initial count'
     Assert-Equal (@($initial.objects.id | Sort-Object -Unique).Count) 100 'Unique initial IDs'
     Assert-Equal (Invoke-WebRequest "$base/").StatusCode 200 'Browser entry point'
+    Assert-Equal (Invoke-WebRequest "$base/measurements.html").StatusCode 200 'Measurement page'
+    $measurement = Invoke-RestMethod "$base/api/measurements" -TimeoutSec 5
+    Assert-Equal $measurement.revision $initial.revision 'Measurement catalogue revision'
+    Assert-Equal ($measurement.targets.id -join ',') ($initial.objects.id -join ',') 'Measurement target join'
+    if ($cardPath) {
+        Assert-Equal $measurement.contentSha256 (Get-FileHash $cardPath).Hash.ToLowerInvariant() 'Card provenance'
+        $reference = $measurement.targets | Where-Object id -eq 'nasa-exoplanet-archive:TRAPPIST-1 e'
+        Assert-Equal $reference.card.options.Count 2 'TRAPPIST-1 e comparison'
+        Assert-Equal $reference.card.options[0].cost $reference.card.options[1].cost 'Matched option costs'
+        $holdout = $measurement.targets | Where-Object id -eq 'nasa-exoplanet-archive:LHS 1140 b'
+        if ($null -ne $holdout.card) { throw 'Holdout has a published comparison.' }
+    }
+    elseif ($null -ne $measurement.contentSha256 -or @($measurement.targets | Where-Object card).Count -ne 0) {
+        throw 'Unexpected recommendations with no sidecar.'
+    }
     $target = ($initial.objects | Where-Object kind -eq 'exoplanet' | Select-Object -Last 1).id
     $proposalIds = @()
     foreach ($i in 1..2) {
@@ -119,6 +142,9 @@ try {
     Start-Catalogue
     $reopened = Invoke-RestMethod "$base/api/catalogue"
     Assert-Equal ($reopened.objects.id -join ',') ($published.objects.id -join ',') 'Database recovery'
+    $afterSwap = Invoke-RestMethod "$base/api/measurements" -TimeoutSec 5
+    Assert-Equal $afterSwap.revision 2 'Measurements reflect approved catalogue revision'
+    Assert-Equal ($afterSwap.targets.id -join ',') ($published.objects.id -join ',') 'Measurement target join after exchange'
     $events = Invoke-RestMethod "$base/api/audit"
     Assert-Equal (@($events | Where-Object event -eq 'proposal.approved').Count) 1 'Audit of approval'
     $job = @{ requestId = 'single-job'; title = 'Check provenance'; createdBy = 'test-reviewer' }
