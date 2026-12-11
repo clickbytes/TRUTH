@@ -1,0 +1,58 @@
+{
+  "protocol": "P-0033",
+  "inputEvidence": "published visit depths",
+  "comparisons": [
+    {
+      "firstVisit": 1,
+      "secondVisit": 2,
+      "lowerMicrometres": 2.2,
+      "upperMicrometres": 2.5,
+      "bins": 4,
+      "interceptPpm": 25.408055360707706,
+      "slopePpmPerMicrometre": -1438.073846606275,
+      "unweightedResidualRmsPpm": 44.12413096242918,
+      "chiSquared": 0.41490101619262554,
+      "degreesOfFreedom": 2
+    },
+    {
+      "firstVisit": 1,
+      "secondVisit": 2,
+      "lowerMicrometres": 3.15,
+      "upperMicrometres": 3.55,
+      "bins": 4,
+      "interceptPpm": -77.45263930725919,
+      "slopePpmPerMicrometre": -210.0292360166183,
+      "unweightedResidualRmsPpm": 87.68752849401316,
+      "chiSquared": 1.6101634497945563,
+      "degreesOfFreedom": 2
+    },
+    {
+      "firstVisit": 3,
+      "secondVisit": 4,
+      "lowerMicrometres": 2.2,
+      "upperMicrometres": 2.5,
+      "bins": 4,
+      "interceptPpm": -357.1307520642236,
+      "slopePpmPerMicrometre": 237.72048190878363,
+      "unweightedResidualRmsPpm": 50.966324698771025,
+      "chiSquared": 0.9429575793836017,
+      "degreesOfFreedom": 2
+    },
+    {
+      "firstVisit": 3,
+      "secondVisit": 4,
+      "lowerMicrometres": 3.15,
+      "upperMicrometres": 3.55,
+      "bins": 4,
+      "interceptPpm": -266.221973733684,
+      "slopePpmPerMicrometre": 75.57871889892292,
+      "unweightedResidualRmsPpm": 102.02798616150028,
+      "chiSquared": 3.1737796915494103,
+      "degreesOfFreedom": 2
+    }
+  ],
+  "totalChiSquared": 6.141801736920193,
+  "totalDegreesOfFreedom": 8,
+  "referenceUpperTail": 0.6313515134731381,
+  "rejectsDiagonalReference": false
+}
