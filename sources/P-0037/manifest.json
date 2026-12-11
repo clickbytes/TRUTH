@@ -1,0 +1,50 @@
+{
+  "protocol": "P-0037",
+  "protocol_commit": "ccb9ec2f4019a64489ce6de7dbaa3b71d89491d1",
+  "status": "blocked",
+  "request_count": 2,
+  "response_bytes": 22264,
+  "elapsed_seconds": 34.952,
+  "response_log": [
+    {
+      "name": "observations_6456",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "status": 200,
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "format": "json",
+        "pagesize": 2000,
+        "page": 1,
+        "removenullcolumns": false,
+        "params": {
+          "columns": "obsid,obs_collection,proposal_id,proposal_pi,proposal_type,obs_id,obs_title,target_name,instrument_name,filters,dataproduct_type,calib_level,dataRights,t_exptime,t_min,t_max,t_obs_release,sequence_number,provenance_name,project,dataURL,s_region",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "6456"
+              ]
+            }
+          ]
+        }
+      },
+      "bytes": 22264,
+      "sha256": "c99da779f13182fe1d9cac085e0d8299e9d3956ee12ca8a9ff89b46f29d889e4",
+      "headers": {
+        "Date": "Fri, 11 Dec 2026 00:28:23 GMT",
+        "Content-Type": "application/json; charset=utf-8",
+        "ETag": null,
+        "Last-Modified": null,
+        "X-RateLimit-Remaining": null
+      },
+      "file": "sources\\P-0037\\observations_6456.json"
+    }
+  ],
+  "error": "ReadTimeout: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Read timed out. (read timeout=25)"
+}

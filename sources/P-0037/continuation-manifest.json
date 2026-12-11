@@ -1,0 +1,102 @@
+{
+  "protocol": "P-0037",
+  "protocol_commit": "ccb9ec2f4019a64489ce6de7dbaa3b71d89491d1",
+  "evidence_type": "official MAST metadata only; no science-product bytes requested",
+  "requests_prior_attempt": 2,
+  "requests_this_continuation": 2,
+  "request_count_total": 4,
+  "response_bytes_total": 22264,
+  "elapsed_seconds_this_continuation": 110.772,
+  "budget": {
+    "requests_max": 8,
+    "bytes_max": 1048576,
+    "total_seconds_max": 180
+  },
+  "response_log": [
+    {
+      "name": "observations_9256",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "request": {
+        "service": "Mast.Caom.Filtered",
+        "format": "json",
+        "pagesize": 2000,
+        "page": 1,
+        "removenullcolumns": false,
+        "params": {
+          "columns": "obsid,obs_collection,proposal_id,proposal_pi,proposal_type,obs_id,obs_title,target_name,instrument_name,filters,dataproduct_type,calib_level,dataRights,t_exptime,t_min,t_max,t_obs_release,sequence_number,provenance_name,project,dataURL,s_region",
+          "filters": [
+            {
+              "paramName": "obs_collection",
+              "values": [
+                "JWST"
+              ]
+            },
+            {
+              "paramName": "proposal_id",
+              "values": [
+                "9256"
+              ]
+            }
+          ]
+        }
+      },
+      "status": null,
+      "saved": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Read timed out. (read timeout=55)"
+    },
+    {
+      "name": "products_6456",
+      "url": "https://mast.stsci.edu/api/v0/invoke",
+      "request": {
+        "service": "Mast.Caom.Products",
+        "format": "json",
+        "pagesize": 10000,
+        "page": 1,
+        "params": {
+          "obsid": "218206951,218207090,218207135,218207176,219393014,219393487,219393597,219393714,233432294,233432329,233432469,233432547,233498454,233637779,233637993,268601076,268601077,268601078,268647667,271299725,271299774,271300017,272025849,278748176,278748179,278748261"
+        }
+      },
+      "status": null,
+      "saved": false,
+      "error": "ReadTimeout: HTTPSConnectionPool(host='mast.stsci.edu', port=443): Read timed out. (read timeout=55)"
+    }
+  ],
+  "observations_6456_rows": 26,
+  "observations_9256_rows": null,
+  "obsids_6456": [
+    "218206951",
+    "218207090",
+    "218207135",
+    "218207176",
+    "219393014",
+    "219393487",
+    "219393597",
+    "219393714",
+    "233432294",
+    "233432329",
+    "233432469",
+    "233432547",
+    "233498454",
+    "233637779",
+    "233637993",
+    "268601076",
+    "268601077",
+    "268601078",
+    "268647667",
+    "271299725",
+    "271299774",
+    "271300017",
+    "272025849",
+    "278748176",
+    "278748179",
+    "278748261"
+  ],
+  "obsids_9256": [],
+  "products_6456_rows": null,
+  "products_9256_rows": null,
+  "restrictions": {
+    "depth_or_science_outcomes_read": false,
+    "science_product_bytes_downloaded": false,
+    "lhs_1140_b_accessed": false
+  }
+}

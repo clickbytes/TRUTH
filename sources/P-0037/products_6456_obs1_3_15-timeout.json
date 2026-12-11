@@ -1,0 +1,15 @@
+{
+  "protocol": "P-0037",
+  "request_url": "https://mast.stsci.edu/api/v0/invoke",
+  "service": "Mast.Caom.Products",
+  "format": "json",
+  "pagesize": 1000,
+  "page": 1,
+  "params": {
+    "obsid": "233637993,233637779,233498454"
+  },
+  "request_outcome": "ReadTimeout after 55 seconds; no response body returned",
+  "purpose": "retrieve metadata only for the three previously identified level-3 product groups; no product file content requested",
+  "attempt_count": 1,
+  "science_data_accessed": false
+}

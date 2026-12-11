@@ -1,0 +1,324 @@
+{
+  "protocol": "P-0037",
+  "protocol_commit": "ccb9ec2f4019a64489ce6de7dbaa3b71d89491d1",
+  "decision_status": "identity_only_cost_missing",
+  "evidence_type": "archival and programme metadata only; no spectra or science outcomes",
+  "target_system": "TRAPPIST-1; planets b/e are design labels from the published programme, MAST target_name is the host star",
+  "published_lead": {
+    "doi": "10.3847/1538-3881/ae28cb",
+    "programme_6456_observations": [
+      1,
+      3,
+      15
+    ],
+    "published_dates": [
+      "2024-07-05",
+      "2024-07-11",
+      "2024-12-10"
+    ],
+    "identity_match": "MAST level-3 observation IDs and x1dints dataURI filenames match the three published observation numbers"
+  },
+  "requests": {
+    "total_count_including_two_official_visit_xml_fetches": 7,
+    "mast_api_request_count": 5,
+    "successful_mast_responses": 1,
+    "failed_mast_requests": 4,
+    "mast_bytes_returned": 22264,
+    "official_visit_xml_bytes_returned": 5170,
+    "total_bytes_returned": 27434,
+    "limits": {
+      "requests": 8,
+      "bytes": 1048576,
+      "elapsed_seconds": 180
+    },
+    "cumulative_mast_elapsed_seconds_approx": 200.724,
+    "time_budget_exceeded_by_seconds_approx": 20.724,
+    "budget_status": "DEVIATION: the metadata deadline exceeded 180 seconds; request and byte caps stayed within limits; no further archive requests were made"
+  },
+  "raw_metadata": {
+    "mast_search_6456": {
+      "file": "sources\\P-0037\\observations_6456.json",
+      "rows": 26,
+      "bytes": 22264,
+      "sha256": "c99da779f13182fe1d9cac085e0d8299e9d3956ee12ca8a9ff89b46f29d889e4",
+      "status": "COMPLETE"
+    },
+    "mast_search_9256": "two read timeouts (25 s and 55 s); no response body",
+    "mast_products_6456": "two read timeouts (55 s each), first for all 26 group IDs and second for the three lead level-3 group IDs; no response body",
+    "visit_status_6456": "sources\\P-0037\\visits_6456.xml",
+    "visit_status_9256": "sources\\P-0037\\visits_9256.xml"
+  },
+  "mast_6456_caom_row_count": 26,
+  "mast_6456_calibration_level_row_counts": {
+    "3": 6,
+    "2": 20
+  },
+  "selected_6456_products_at_level_3": [
+    {
+      "published_observation_number": 1,
+      "mast_obs_id": "jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512",
+      "mast_obsid_product_group_id": 233637993,
+      "proposal_id": "6456",
+      "target_name": "TRAPPIST-1",
+      "instrument_name": "NIRSPEC/SLIT",
+      "filters": "CLEAR;PRISM",
+      "calib_level": 3,
+      "data_rights": "PUBLIC",
+      "dataproduct_type": "timeseries",
+      "data_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "t_exptime_seconds_CAOM": 99827.024,
+      "t_min_MJD": 60496.07595940973,
+      "t_max_MJD": 60496.43208938657,
+      "sequence_number": -999,
+      "group_row_count_all_levels": 5,
+      "group_level_counts": {
+        "3": 1,
+        "2": 4
+      }
+    },
+    {
+      "published_observation_number": 3,
+      "mast_obs_id": "jw06456-o003_t001_nirspec_clear-prism-s1600a1-sub512",
+      "mast_obsid_product_group_id": 233637779,
+      "proposal_id": "6456",
+      "target_name": "TRAPPIST-1",
+      "instrument_name": "NIRSPEC/SLIT",
+      "filters": "CLEAR;PRISM",
+      "calib_level": 3,
+      "data_rights": "PUBLIC",
+      "dataproduct_type": "timeseries",
+      "data_uri": "mast:JWST/product/jw06456-o003_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "t_exptime_seconds_CAOM": 83588.736,
+      "t_min_MJD": 60502.16965892361,
+      "t_max_MJD": 60502.46867215278,
+      "sequence_number": -999,
+      "group_row_count_all_levels": 5,
+      "group_level_counts": {
+        "3": 1,
+        "2": 4
+      }
+    },
+    {
+      "published_observation_number": 15,
+      "mast_obs_id": "jw06456-o015_t001_nirspec_clear-prism-s1600a1-sub512",
+      "mast_obsid_product_group_id": 233498454,
+      "proposal_id": "6456",
+      "target_name": "TRAPPIST-1",
+      "instrument_name": "NIRSPEC/SLIT",
+      "filters": "CLEAR;PRISM",
+      "calib_level": 3,
+      "data_rights": "PUBLIC",
+      "dataproduct_type": "timeseries",
+      "data_uri": "mast:JWST/product/jw06456-o015_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "t_exptime_seconds_CAOM": 105707.184,
+      "t_min_MJD": 60654.65499195602,
+      "t_max_MJD": 60655.05894137731,
+      "sequence_number": -999,
+      "group_row_count_all_levels": 5,
+      "group_level_counts": {
+        "2": 4,
+        "3": 1
+      }
+    }
+  ],
+  "6456_visit_status": {
+    "source_file": "sources\\P-0037\\visits_6456.xml",
+    "sha256": "bc7d8b3875deb9f3479da2e0b55bd1d6c2ed4d2e4729675c93f0d404d20d9536",
+    "bytes": 2146,
+    "report_time": "Thu Dec 10 19:35:11 EST 2026",
+    "visit_count": 6,
+    "archived_count": 6,
+    "archived_reported_hours_sum": 52.07,
+    "visits": [
+      {
+        "observation_number": 1,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 10.79,
+        "start": "Jul 5, 2024 01:12:34",
+        "end": "Jul 5, 2024 10:23:43"
+      },
+      {
+        "observation_number": 3,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 9.2,
+        "start": "Jul 11, 2024 03:29:24",
+        "end": "Jul 11, 2024 11:16:21"
+      },
+      {
+        "observation_number": 15,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 11.37,
+        "start": "Dec 10, 2024 15:07:35",
+        "end": "Dec 11, 2024 01:26:22"
+      },
+      {
+        "observation_number": 4,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 8.47,
+        "start": "Jun 5, 2025 11:56:05",
+        "end": "Jun 5, 2025 19:54:24"
+      },
+      {
+        "observation_number": 5,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 6.89,
+        "start": "Jun 11, 2025 14:19:04",
+        "end": "Jun 11, 2025 20:55:53"
+      },
+      {
+        "observation_number": 2,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 5.35,
+        "start": "Jun 17, 2025 16:41:32",
+        "end": "Jun 17, 2025 21:58:30"
+      }
+    ],
+    "program_allocation_hours_reported_by_STScI": 52.2,
+    "allocation_minus_archived_visit_hours": 0.13
+  },
+  "9256_visit_status": {
+    "source_file": "sources\\P-0037\\visits_9256.xml",
+    "sha256": "fa3b020738cbc6832eb3f9ea3bdef49283e360b17fac7bd250756bfe654ffbf3",
+    "bytes": 3024,
+    "report_time": "Thu Dec 10 19:34:21 EST 2026",
+    "visit_count": 9,
+    "archived_count": 8,
+    "archived_reported_hours_sum": 82.31,
+    "visits": [
+      {
+        "observation_number": 6,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 6.18,
+        "start": "Jun 29, 2025 20:02:09",
+        "end": "Jun 30, 2025 01:56:23"
+      },
+      {
+        "observation_number": 8,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 9.33,
+        "start": "Jul 11, 2025 22:21:02",
+        "end": "Jul 12, 2025 06:43:39"
+      },
+      {
+        "observation_number": 9,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 10.91,
+        "start": "Jul 17, 2025 23:03:52",
+        "end": "Jul 18, 2025 09:08:24"
+      },
+      {
+        "observation_number": 7,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 15.28,
+        "start": "Oct 29, 2025 19:34:48",
+        "end": "Oct 30, 2025 09:25:40"
+      },
+      {
+        "observation_number": 10,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 10.92,
+        "start": "Nov 5, 2025 00:37:44",
+        "end": "Nov 5, 2025 10:12:13"
+      },
+      {
+        "observation_number": 11,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 7.75,
+        "start": "Nov 17, 2025 05:11:08",
+        "end": "Nov 17, 2025 12:16:30"
+      },
+      {
+        "observation_number": 12,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 11.34,
+        "start": "Nov 23, 2025 05:56:29",
+        "end": "Nov 23, 2025 15:59:28"
+      },
+      {
+        "observation_number": 13,
+        "visit_number": 1,
+        "status": "Archived",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 10.6,
+        "start": "Jun 6, 2026 06:45:45",
+        "end": "Jun 6, 2026 16:33:53"
+      },
+      {
+        "observation_number": 14,
+        "visit_number": 1,
+        "status": "Withdrawn",
+        "target": "TRAPPIST-1",
+        "configuration": "NIRSpec Bright Object Time Series",
+        "reported_hours": 7.08,
+        "start": null,
+        "end": null
+      }
+    ],
+    "program_allocation_hours_reported_by_STScI": 82.4,
+    "allocation_minus_archived_visit_hours": 0.09
+  },
+  "cost_interpretation": {
+    "visit_xml_hours": "reported visit-status hours for archived visits; sum is an executed-visit accounting field, not total on-source integration time",
+    "mast_t_exptime": "CAOM field documented in seconds; values attached to level-3 x1dints groups exceed the corresponding visit-status hours, so do not sum across calibration levels or equate to telescope wall-clock/charged time",
+    "programme_allocation": "external allocation is proposal-level planned/awarded time, not observed exposure time",
+    "missing": [
+      "MAST Products-file metadata for 9256",
+      "9256 product-level exposure/integration records",
+      "a validated mapping of MAST t_exptime aggregation to visit-level charged time",
+      "file-level subgroup details because the Products API timed out"
+    ]
+  },
+  "planned_vs_executed": {
+    "6456_phase_ii_plan": "six planned observations 1-5 and 15; current visit XML reports all six Archived",
+    "9256_phase_ii_plan": "nine planned observations 6-14; current visit XML reports 6,7,8,9,10,11,12,13 Archived and 14 Withdrawn",
+    "observation_7": "official Phase II describes a change request and later window; status XML reports Archived on 2025-10-29",
+    "do_not_count_withdrawn_obs14_as_executed": true
+  },
+  "restrictions": {
+    "measured_depths_read": false,
+    "spectra_or_images_downloaded": false,
+    "science_outcomes_read": false,
+    "lhs_1140_b_accessed": false
+  },
+  "next_lead": "For a separately registered observation-level analysis, query MAST by proposal_id=6456 and acquire only the three explicit dataURI files listed above; obtain the missing 9256 file-level metadata using a healthy MAST Products endpoint before any download."
+}
