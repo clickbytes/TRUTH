@@ -49,6 +49,8 @@ The [paired-visit follow-up](iterations/I-0048-paired-visit-hour.md) adds native
 
 ## Run the reference checks
 
+The [historical host pilot](iterations/I-0049-hwr.md) traces seven catalogue worlds to their host astrometry, tests space-motion and emission-time calculations against controlled references, and records the GIZA replay gate. The [catalogue](src/Truth.Catalogue/README.md) can display the versioned pilot cards at `/hwr.html`.
+
 From the repository root with .NET 10, these checks build the scientific programs, test deterministic scheduling and interrupted-run recovery, replay the timing controls and reproduce the archived H and M calculations.
 
 ```powershell

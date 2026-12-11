@@ -31,6 +31,8 @@ var measurements = MeasurementCards.Load(
     string.IsNullOrWhiteSpace(measurementPath) ? null : ResolveInputPath(measurementPath), seedSha256, seedIds);
 var store = new CatalogueStore(dbPath);
 await store.EnsureInitializedAsync(seed);
+var hwrPath = ReadArgument(args, "--hwr-cards") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_HWR_CARDS");
+var historicalCards = new HistoricalWorldCards(string.IsNullOrWhiteSpace(hwrPath) ? null : ResolveInputPath(hwrPath), seedSha256, store);
 
 app.UseDefaultFiles();
 app.UseStaticFiles();
@@ -38,6 +40,7 @@ app.MapGet("/api/health", () => Results.Ok(new { status = "ok", currentRevision 
 app.MapGet("/api/catalogue", () => Results.Ok(store.Current()));
 app.MapGet("/api/context", () => Results.Ok(worldContext.For(store.Current().Objects)));
 app.MapGet("/api/measurements", () => Results.Ok(measurements.For(store.Current())));
+app.MapGet("/api/hwr", () => Results.Ok(historicalCards.For(store.Current())));
 app.MapGet("/api/revisions", () => Results.Ok(store.Revisions()));
 app.MapGet("/api/revisions/{revision:int}", (int revision) => store.Revision(revision) is { } snapshot ? Results.Ok(snapshot) : Results.NotFound(new { error = "revision_not_found" }));
 app.MapGet("/api/proposals", () => Results.Ok(store.Proposals()));

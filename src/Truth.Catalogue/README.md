@@ -2,6 +2,8 @@
 
 ## Next measurements
 
+The [historical host view](wwwroot/hwr.html) reads `GET /api/hwr`. Load the seven-world pilot with `--hwr-cards results/hwr/catalogue-cards.json` or `TRUTH_CATALOGUE_HWR_CARDS`. The loader checks the seed digest, published revision, canonical export digest and unique member/host pairs. The API reports `unavailable` without a file and `stale` after a catalogue exchange. The view links planet identities to the host-state evidence in the pilot. Membership changes use the existing proposal workflow.
+
 Open `/measurements.html` to compare registered follow-ups for a current catalogue target. Supply a versioned comparison document with `--measurement-cards <path>` or `TRUTH_CATALOGUE_MEASUREMENT_CARDS`. The app checks the document against the frozen seed SHA-256 and enforces matched budgets. `GET /api/measurements` returns the current catalogue revision, the card document digest and comparisons joined by exact target ID. Evidence links identify archived observations, synthetic forecasts and protocols.
 
 The TRAPPIST-1 e card keeps the original three PRISM options separate from two optional records. `archiveReadiness` is P-0039 metadata for a separate b/e comparison. APT charge matches are not verified event windows or usable exposure. `syntheticVisitPlanning` is P-0040 model power under labeled assumptions, not an observed power estimate or a scheduling recommendation. Neither supplies a preferred option. Existing schema-version 1 sidecars without these properties still load and omit both sections. With no sidecar, all targets still have no published card.

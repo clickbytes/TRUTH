@@ -1,0 +1,42 @@
+{
+  "artifacts_sha256": {
+    "analysis/hwr/giza-c1-geometry.py": "0eb70301fb3510368bf721a9028ab88e455ffe27425d005868e4a230276e35af",
+    "analysis/hwr/giza-c1-procedure.md": "1428544302a1dba7771e668c0ad8a86ee6077a233774c9acc1fea8a322a2c708",
+    "protocols/P-0048.md": "c5c579576f46659c9a72a161f55578c190f191b925f00e57e09ac05ae47191de",
+    "results/hwr/giza/c1-geometry.json": "5f0234d9ffa98092eb7c1a2c532aafb028075a2107019e96fbe98866f1604104",
+    "sources/hwr-giza/R02-source-audit.md": "b94d2f0f74ad3622e11c90a01e35aad8f76ebf357e9ec3de18f86e2758f88eef"
+  },
+  "blocked_inputs": [
+    "two R02 source objects with exact filenames and expected SHA-256 values",
+    "distribution rights or license record",
+    "run.py",
+    "pinned replay environment",
+    "separate 75-row crossmatch"
+  ],
+  "fallback": {
+    "cases": 4,
+    "command": "python analysis/hwr/giza-c1-geometry.py --output results/hwr/giza/c1-geometry.json",
+    "gpu": false,
+    "passed": true,
+    "processes": 1,
+    "python": "3.14.7",
+    "scope": "analytic geometry controls only; no GIZA site outcomes",
+    "tolerance_deg": 1e-08
+  },
+  "frozen_repository_revision": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+  "limitations": [
+    "No GIZA sites, coordinates, chronologies, visibility data, or outcomes were used.",
+    "The fallback does not reproduce or validate R02 results.",
+    "No catalogue scan or global significance calculation was performed."
+  ],
+  "protocol": "P-0048",
+  "record": "HWR-GIZA-C1",
+  "required_replay_counts_not_observed": {
+    "crossmatch_rows": 75,
+    "minima": 750,
+    "stars": 75,
+    "triangles": 78
+  },
+  "status": "R02 replay blocked; fallback analytic geometry controls passed",
+  "uncertainty": "Analytic constructed controls have no sampling uncertainty; floating point residuals are recorded per quantity. No site measurement uncertainty is available."
+}

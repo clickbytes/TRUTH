@@ -1,0 +1,8 @@
+{
+  "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+pl_name%2Chostname%2Cra%2Cdec%2Cgaia_dr3_id%2Cgaia_dr2_id%2Csy_snum%2Csy_pnum+FROM+pscomppars+ORDER+BY+pl_name%2Chostname&format=votable&MAXREC=100000",
+  "query": "SELECT pl_name,hostname,ra,dec,gaia_dr3_id,gaia_dr2_id,sy_snum,sy_pnum FROM pscomppars ORDER BY pl_name,hostname",
+  "utc": "2026-12-11T15:49:27.462000+00:00",
+  "httpStatus": 200,
+  "bytes": 2034528,
+  "sha256": "5f205b8db1b8f9e54e6940ced67920a0b4ba81dfb686e3d436d318d1e4710f09"
+}

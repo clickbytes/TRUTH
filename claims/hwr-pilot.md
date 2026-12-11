@@ -1,0 +1,6 @@
+# Historical host pilot claim records
+
+| ID and statement | Evidence, scope and inputs | Uncertainty, falsifier and reproduction |
+|---|---|---|
+| C-HWR-01. The four registered spherical-geometry fixtures pass the 1e-8 degree limit. | Constructed analytic controls in P-0048. R02 archive provenance and observed counts are missing. [Frozen cases](../analysis/hwr/giza-c1-procedure.md) · [Result and hashes](../results/hwr/giza/c1-manifest.json) | Maximum angular residual approximately 8.22e-15 degrees. A registered control outside tolerance falsifies the statement. Run `python analysis/hwr/giza-c1-geometry.py --output runs/hwr-geometry.json`. |
+| C-HWR-02. Under P-0050 the ten-year simultaneous relative-direction displacement is bounded by 3.267e-5 mas. | Conditional analytical bound for a spherical log potential and the registered observer/source distance envelope. [Protocol](../protocols/P-0050.md) · [Result](../results/hwr/tidal-bound.json) | The deterministic inequality uses the minimum allowed endpoint distance. No statistical error was estimated. A larger displacement within the same assumptions or an incorrect acceleration norm falsifies it. Run `python analysis/hwr/tidal_bound.py`. |

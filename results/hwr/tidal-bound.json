@@ -1,0 +1,10 @@
+{
+  "protocol": "P-0050",
+  "evidence": "analytic model bound on simultaneous relative direction",
+  "tidalJacobianBoundPerSecondSquared": 7.950577957499723e-31,
+  "relativeAccelerationBoundKmPerSecondSquared": 9.813168065342528e-17,
+  "relativeDisplacementBoundKm": 4.886379297424059,
+  "angularBoundMas": 3.266342812608e-05,
+  "belowOneMas": true,
+  "empiricalImprovement": null
+}

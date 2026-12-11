@@ -1,0 +1,17 @@
+{
+  "baseCommit": "fd136de73c56f5c652c0d8c9f3189bf4a91003b5",
+  "seed": "sources/world-catalogue/seed.json",
+  "seedSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
+  "database": "runs/catalogue-local/catalogue.db",
+  "revision": 1,
+  "canonicalExportSha256": "61f16d7fe9a88141dafd7960ff5737ee6f9e576aaeb8022b6da1f5be70961a18",
+  "storedRevisionBodySha256": "6da3eb1e979eccc60e9a369f797b7cfced29da2baf650c84b373020eeebc5bc5",
+  "members": 100,
+  "seedEqualsPublishedObjects": true,
+  "solarControls": 6,
+  "reservedSpectroscopyTargets": 2,
+  "queueRowsAtAudit": 0,
+  "previousIteration": "I-0048",
+  "positionBaseline": "P-0024",
+  "existingMeasurementGenerator": "analysis/GenerateMeasurementCards.cs"
+}
