@@ -1,0 +1,19 @@
+# TRAPPIST-1 e — porównanie dwóch iteracji
+
+Pierwsza iteracja ustaliła, co zachować w analizie jednej wizyty PRISM. Druga ustaliła, które archiwalne wizyty warto sprawdzić i dlaczego nie można jeszcze uczciwie porównać użycia b jako referencji gwiazdowej z powtórnym pomiarem e. To synteza istniejących wyników, nie nowy eksperyment.
+
+| Obszar | Pierwsza iteracja | Druga iteracja i wpływ na decyzję |
+|---|---|---|
+| Pasma i szum | Zachowanie obu okien tej samej ekspozycji poprawiało modelowe SD o 0,0016–1,20 ppm względem lepszego wariantu jednopasmowego. Cztery wizyty e nie wystarczyły do rozstrzygnięcia korelacji błędów. | Zachować oba okna przy redukcji. Wynik modelowy nie uzasadnia osobnej wizyty ani nie rozstrzyga o atmosferze. [I-0033](../iterations/I-0033.md), [I-0035](../iterations/I-0035.md) |
+| Koszt i dostępność | Zidentyfikowano pierwsze ścieżki programu 6456. Nie potwierdzono porównywalnego kosztu ani pełnego zestawu 9256. | Spośród 14 kandydatów sześciu mieści się w ±10% względem 11,30 h rozliczanych przez APT za dwie wizyty e. Pięć spełnia również kryterium prognozowanych okien przy marginesie 60 min — **6456-001, 6456-015, 9256-009, 9256-010 i 9256-013**. Koszt APT nie oznacza równego użytecznego czasu ekspozycji. [I-0037](../iterations/I-0037.md), [I-0039](../iterations/I-0039.md), [I-0042](../iterations/I-0042.md) |
+| Pokrycie i zegar | Dostępność produktu wskazywała, gdzie szukać, ale nie potwierdzała pokrycia tranzytów. | Z trzech plików odczytano tabele czasu dla 54 897 integracji bez bloków widmowych i tablic jakości. Około 83,33% pokrycia pasuje do kadencji 5:1. Próg 95% nadal nie jest spełniony. Krok czasowy jest ok. 20,7 ms dłuższy od nominalnego, bez ustalonej przyczyny. Nie potwierdzono czasów kontaktów fizycznych. [I-0045](../iterations/I-0045.md), [I-0047](../iterations/I-0047.md) |
+| Niezależne odniesienie | Bliski tranzyt b był warunkowo obiecującą referencją, a nie zweryfikowaną poprawą. | Żadna z ośmiu dodatkowych grup objętych audytem nie poszerzyła zestawu wizyt samej e. Cztery wizyty odniesienia pozwalają na najwyżej dwa rozłączne porównania. Najbliższa pełna para wymaga promienia 347,82 dnia, co nie mówi, jak długo gwiazda zachowuje stabilność. [I-0036](../iterations/I-0036.md), [I-0041](../iterations/I-0041.md), [I-0043](../iterations/I-0043.md), [I-0046](../iterations/I-0046.md) |
+| Wiarygodność testu | Nie było empirycznego werdyktu o przewadze którejkolwiek strategii. | W centralnej symulacji czulszy test przy 768 blokach osiągnął 68,0% mocy wobec 38,7% dla testu znaków, poniżej celu 80%. W stresie ze wspólnym szumem walidatora czulszy test wykazał fałszywą przewagę w 2048/2048 prób przy jednakowym rzeczywistym MSE. To wynik symulacji, nie obserwacji gwiazdy. [I-0040](../iterations/I-0040.md), [I-0044](../iterations/I-0044.md) |
+
+Pierwsza iteracja obejmowała też kontrole sześcianu 1 ly, geometrii Ziemi i Tytana oraz reguły kolejki. Druga ich nie powtarzała ani nie zmieniała tych ustaleń. Katalog nadal zawiera 100 obiektów, a karta TRAPPIST-1 e ma status nierozstrzygnięty. LHS 1140 b pozostaje bez oceny. [Raport pierwszej iteracji](../iterations/I-0038-next-measurement-hour.md) · [Raport drugiej iteracji](../iterations/I-0048-paired-visit-hour.md)
+
+## Następny test
+
+Zidentyfikować bliskie czasowo, niezależne wizyty samej e o porównywalnym koszcie i osobno zweryfikować czasy kontaktów oraz maski jakości dla pięciu kandydatów. Przed porównaniem amplitud ustalić granice bloków bez ponownego używania wizyty, warunki niezależności walidatora i sposób rozdzielenia regularnej kadencji od nieoczekiwanych luk. Nie zmieniać wstecz niezaliczonego progu. Jeśli kontroli nadal nie ma, pozostawić wynik nierozstrzygnięty.
+
+Protokoły, wersje wejść, niepewności, polecenia odtworzenia i wyniki negatywne pozostają w źródłowych raportach. [Rejestr ustaleń](../FINDING.MD) · [Twierdzenia i sprawdzenia](../claims/paired-visit-readiness.md)

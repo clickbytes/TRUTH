@@ -34,6 +34,8 @@ Ostatnia aktualizacja: 2026-12-11. Rejestr wskazuje wyniki, które zmieniają de
 | TRUTH-028 | Kalendarzowa kontrola odległości od wizyt referencyjnych | Z 30 kosztowo i czasowo zgodnych zestawień żadne nie ma obu wizyt e w promieniu 180 dni. Do najbliższej pełnej pary potrzeba promienia 347,82 dnia, a do najbliższej pojedynczej wizyty 250,23 dnia. [Audyt](iterations/I-0046.md) | Nie traktować starej kampanii jako równoczesnej kontroli gwiazdy. Promienie to analiza czułości, nie pomiar czasu stabilności gwiazdy. |
 | TRUTH-029 | Eksploracyjny audyt kadencji z zapisanych znaczników czasu | Proporcja pięciu klatek integracji do jednej klatki przerwy jest zgodna z wszystkimi sześcioma porównaniami obiekt–skala czasu. Żadne nie odtwarza bezwzględnej kadencji z nagłówka w granicy 2 ms. Różnica pełnego kroku to około 20,7 ms. [Audyt](iterations/I-0047.md) | Oddzielić regularne przerwy, jakość danych i bezwzględną zgodność zegara. Nie przeskalowywać osi czasu bez walidacji. Pierwotna bramka 95% pozostaje niespełniona. |
 
+[Porównanie obu iteracji TRAPPIST-1 e](docs/COMPARISON-TRAPPIST-1.md) łączy wyniki i decyzje z ich zapisami źródłowymi.
+
 ## Aktualizacja w każdej iteracji
 
 W tym samym PR-ze co nowy wynik lub zmiana decyzji dopisz ustalenie albo zaktualizuj właściwy identyfikator. Zachowaj poprzedni wniosek w historii i wskaż, co go zmieniło. Uwzględnij wyniki dodatnie, negatywne i nierozstrzygnięte. Każdy wpis podaje rodzaj dowodu, zakres, liczbę i niepewność, jeśli są dostępne, wpływ na decyzję oraz odnośnik do źródłowej iteracji. [Raport pilotażu katalogu](iterations/I-0027-world-catalogue.md)
