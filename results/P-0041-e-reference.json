@@ -1,0 +1,1019 @@
+{
+  "protocol": "P-0041",
+  "status": "no_admitted_extension_in_scope",
+  "input_p0039_sha256": "3bea7de56273876ed500f4a99805ece0aa9e6b2473aede943cf298485356afed",
+  "capture": {
+    "protocol": "P-0041",
+    "python": "3.14.7",
+    "pypdf": "6.12.2",
+    "request_cap": 6,
+    "per_transfer_byte_cap": 340000,
+    "wall_cap_seconds": 120,
+    "requests": [
+      {
+        "name": "caom_exact",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Caom.Filtered",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "obsid,obs_collection,proposal_id,obs_id,target_name,instrument_name,filters,dataproduct_type,calib_level,dataRights,t_exptime,t_min,t_max,provenance_name,obs_title,dataURL",
+            "filters": [
+              {
+                "paramName": "obs_collection",
+                "values": [
+                  "JWST"
+                ]
+              },
+              {
+                "paramName": "calib_level",
+                "values": [
+                  "3"
+                ]
+              },
+              {
+                "paramName": "instrument_name",
+                "values": [
+                  "NIRSPEC/SLIT"
+                ]
+              },
+              {
+                "paramName": "target_name",
+                "values": [
+                  "TRAPPIST-1",
+                  "TRAPPIST-1 E",
+                  "TRAPPIST-1e"
+                ]
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:17:39.418743+00:00",
+        "http": 200,
+        "bytes": 17432,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:17:42 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "sha256": "f2d43cfdf5c8b5594d9643050a7cc6fd65aa3fe802fd661a64039679541a9d00",
+        "elapsed_seconds": 0.97605,
+        "api_status": "COMPLETE",
+        "api_row_count": 29,
+        "advertised_counts": {
+          "paging": {
+            "page": 1,
+            "pageSize": 1000,
+            "pagesFiltered": 1,
+            "rows": 29,
+            "rowsFiltered": 29,
+            "rowsTotal": 29
+          }
+        }
+      },
+      {
+        "name": "caom_wildcard",
+        "url": "https://mast.stsci.edu/api/v0/invoke",
+        "request": {
+          "service": "Mast.Caom.Filtered",
+          "format": "json",
+          "pagesize": 1000,
+          "page": 1,
+          "removenullcolumns": false,
+          "params": {
+            "columns": "obsid,obs_collection,proposal_id,obs_id,target_name,instrument_name,filters,dataproduct_type,calib_level,dataRights,t_exptime,t_min,t_max,provenance_name,obs_title,dataURL",
+            "filters": [
+              {
+                "paramName": "obs_collection",
+                "values": [
+                  "JWST"
+                ]
+              },
+              {
+                "paramName": "calib_level",
+                "values": [
+                  "3"
+                ]
+              },
+              {
+                "paramName": "instrument_name",
+                "values": [
+                  "NIRSPEC/SLIT"
+                ]
+              },
+              {
+                "paramName": "target_name",
+                "values": [],
+                "freeText": "TRAPPIST%1%"
+              }
+            ]
+          }
+        },
+        "utc": "2026-12-11T01:17:40.395115+00:00",
+        "http": 200,
+        "bytes": 17432,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:17:43 GMT",
+          "Content-Type": "application/json; charset=utf-8"
+        },
+        "sha256": "f2d43cfdf5c8b5594d9643050a7cc6fd65aa3fe802fd661a64039679541a9d00",
+        "elapsed_seconds": 0.91821,
+        "api_status": "COMPLETE",
+        "api_row_count": 29,
+        "advertised_counts": {
+          "paging": {
+            "page": 1,
+            "pageSize": 1000,
+            "pagesFiltered": 1,
+            "rows": 29,
+            "rowsFiltered": 29,
+            "rowsTotal": 29
+          }
+        }
+      },
+      {
+        "name": "phase_1201",
+        "url": "https://www.stsci.edu/jwst/phase2-public/1201.pdf",
+        "request": null,
+        "utc": "2026-12-11T01:17:41.314577+00:00",
+        "http": 200,
+        "bytes": 135193,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:17:44 GMT",
+          "Content-Type": "application/pdf",
+          "ETag": "\"21019-6192125ea6f40\"",
+          "Last-Modified": "Thu, 23 May 2024 16:00:21 GMT"
+        },
+        "sha256": "81be193b3f63ed83b0d4a93f465031916cee0e33bb0170f47d2d136e9c8b1592",
+        "elapsed_seconds": 1.04084
+      },
+      {
+        "name": "phase_1981",
+        "url": "https://www.stsci.edu/jwst/phase2-public/1981.pdf",
+        "request": null,
+        "utc": "2026-12-11T01:17:42.543205+00:00",
+        "http": 200,
+        "bytes": 96605,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:17:45 GMT",
+          "Content-Type": "application/pdf",
+          "ETag": "\"1795d-618fec8452b40\"",
+          "Last-Modified": "Tue, 21 May 2024 23:00:21 GMT"
+        },
+        "sha256": "da5e7a2a1ff9641771fcc23b0b9b938b34c030163e99563d31add9b18bac0590",
+        "elapsed_seconds": 0.97375
+      },
+      {
+        "name": "phase_2420",
+        "url": "https://www.stsci.edu/jwst/phase2-public/2420.pdf",
+        "request": null,
+        "utc": "2026-12-11T01:17:43.653843+00:00",
+        "http": 200,
+        "bytes": 35927,
+        "failure": null,
+        "headers": {
+          "Date": "Fri, 11 Dec 2026 01:17:46 GMT",
+          "Content-Type": "application/pdf",
+          "ETag": "\"8c57-63b9f7b13fbd2\"",
+          "Last-Modified": "Tue, 05 Aug 2025 15:00:11 GMT"
+        },
+        "sha256": "dbab094c3a16618beb3ea41ae0c3d697b310cd81e9f774d9cd3e97ea458b1163",
+        "elapsed_seconds": 0.75777
+      }
+    ],
+    "skipped": [],
+    "elapsed_seconds": 5.03788,
+    "captured_bytes": 302589,
+    "retrieved_science_payloads": 0
+  },
+  "programme_ids_in_catalogue_filter": [
+    1201,
+    1331,
+    1981,
+    2420,
+    2589,
+    6456,
+    9256,
+    12492
+  ],
+  "programme_ids_for_phase_review_in_numeric_order": [
+    1201,
+    1981,
+    2420
+  ],
+  "new_candidate_programme_ids": [
+    1201,
+    1981,
+    2420,
+    2589,
+    12492
+  ],
+  "catalogue_candidates": [
+    {
+      "programme": 1201,
+      "observation": 111,
+      "caom_group": 234590316,
+      "archive_id": "jw01201-o111_t012_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01201-o111_t012_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "NIRISS Exploration of the Atmospheric diversity of Transiting exoplanets (NEAT)",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        59892.70774211806,
+        59892.85034142361
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 9770.112,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1201,
+      "observation": 112,
+      "caom_group": 234590249,
+      "archive_id": "jw01201-o112_t012_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01201-o112_t012_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "NIRISS Exploration of the Atmospheric diversity of Transiting exoplanets (NEAT)",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        59888.6417530787,
+        59888.80087976852
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 9770.112,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1331,
+      "observation": 1,
+      "caom_group": 233595071,
+      "archive_id": "jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01331-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Transit Spectroscopy of TRAPPIST-1e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60123.95546253472,
+        60124.127187743055
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 11870.008,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1331,
+      "observation": 2,
+      "caom_group": 233637653,
+      "archive_id": "jw01331-o002_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01331-o002_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Transit Spectroscopy of TRAPPIST-1e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60245.93804137732,
+        60246.110014722224
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 11870.008,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1331,
+      "observation": 3,
+      "caom_group": 233595615,
+      "archive_id": "jw01331-o003_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01331-o003_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Transit Spectroscopy of TRAPPIST-1e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60117.8515593287,
+        60118.02340731482
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 11870.008,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1331,
+      "observation": 104,
+      "caom_group": 233637651,
+      "archive_id": "jw01331-o104_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01331-o104_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Transit Spectroscopy of TRAPPIST-1e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60148.342728344905,
+        60148.514577256945
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 11870.008,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1981,
+      "observation": 51,
+      "caom_group": 234366373,
+      "archive_id": "jw01981-o051_t005_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01981-o051_t005_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Tell Me How Im Supposed To Breathe With No Air: Measuring the Prevalence and Diversity of M-Dwarf Planet Atmospheres",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60289.22592349537,
+        60289.42148275463
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 11929.94,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 1981,
+      "observation": 53,
+      "caom_group": 234367124,
+      "archive_id": "jw01981-o053_t005_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw01981-o053_t005_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Tell Me How Im Supposed To Breathe With No Air: Measuring the Prevalence and Diversity of M-Dwarf Planet Atmospheres",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60139.14192423611,
+        60139.314121284726
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 11929.94,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 2420,
+      "observation": 5,
+      "caom_group": 233637998,
+      "archive_id": "jw02420-o005_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw02420-o005_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Probing the Terrestrial Planet TRAPPIST-1c for the Presence of an Atmosphere",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60500.75963807871,
+        60500.95944028935
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 27703.696,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 2589,
+      "observation": 6,
+      "caom_group": 233644256,
+      "archive_id": "jw02589-o006_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw02589-o006_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Atmospheric reconnaissance of the TRAPPIST-1 planets",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        59777.18952607639,
+        59777.404212719906
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 15085.324,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 2589,
+      "observation": 7,
+      "caom_group": 233637835,
+      "archive_id": "jw02589-o007_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw02589-o007_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Atmospheric reconnaissance of the TRAPPIST-1 planets",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        59925.39570681713,
+        59925.62244751157
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 30170.648,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 6456,
+      "observation": 1,
+      "caom_group": 233637993,
+      "archive_id": "jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw06456-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60496.07595940973,
+        60496.43208938657
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 99827.024,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 6456,
+      "observation": 2,
+      "caom_group": 278748261,
+      "archive_id": "jw06456-o002_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw06456-o002_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60843.74357512732,
+        60843.91456106481
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 22231.528,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 6456,
+      "observation": 3,
+      "caom_group": 233637779,
+      "archive_id": "jw06456-o003_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw06456-o003_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60502.16965892361,
+        60502.46867215278
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 83588.736,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 6456,
+      "observation": 4,
+      "caom_group": 268647667,
+      "archive_id": "jw06456-o004_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw06456-o004_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60831.53190538195,
+        60831.82837861111
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 57128.016,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 6456,
+      "observation": 5,
+      "caom_group": 272025849,
+      "archive_id": "jw06456-o005_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw06456-o005_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60837.64471802083,
+        60837.87108243055
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 45118.92,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 6456,
+      "observation": 15,
+      "caom_group": 233498454,
+      "archive_id": "jw06456-o015_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw06456-o015_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60654.65499195602,
+        60655.05894137731
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 105707.184,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 6,
+      "caom_group": 295129097,
+      "archive_id": "jw09256-o006_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o006_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60855.88315952546,
+        60856.07978539352
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 26483.336,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 7,
+      "caom_group": 355634388,
+      "archive_id": "jw09256-o007_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o007_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60977.84223092593,
+        60978.39174391203
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 218199.168,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 8,
+      "caom_group": 298436661,
+      "archive_id": "jw09256-o008_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o008_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60867.97404974537,
+        60868.27927038194
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 84900.464,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 9,
+      "caom_group": 298686669,
+      "archive_id": "jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o009_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60874.00856001157,
+        60874.3797531713
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 101003.056,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 10,
+      "caom_group": 356837864,
+      "archive_id": "jw09256-o010_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o010_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60984.05398138889,
+        60984.4240634375
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 101093.52,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 11,
+      "caom_group": 361600733,
+      "archive_id": "jw09256-o011_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o011_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        60996.24602100695,
+        60996.51036908565
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 51700.176,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 12,
+      "caom_group": 361654093,
+      "archive_id": "jw09256-o012_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o012_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        61002.27082549768,
+        61002.66521696759
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 105426.744,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 9256,
+      "observation": 13,
+      "caom_group": 408062819,
+      "archive_id": "jw09256-o013_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw09256-o013_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Using stellar contamination proxy TRAPPIST-1 b to search for an atmosphere on TRAPPIST-1 e",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        61197.32130969907,
+        61197.68911174768
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 97701.12,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    },
+    {
+      "programme": 12492,
+      "observation": 1,
+      "caom_group": 367206511,
+      "archive_id": "jw12492-o001_t001_nirspec_clear-prism-s1600a1-sub512",
+      "target_label": "TRAPPIST-1",
+      "filters": "CLEAR;PRISM",
+      "instrument": "NIRSPEC/SLIT",
+      "public_rights": "PUBLIC",
+      "catalogue_uri": "mast:JWST/product/jw12492-o001_t001_nirspec_clear-prism-s1600a1-sub512_x1dints.fits",
+      "proposal_title": "Confirming an 8th planet in the TRAPPIST-1 system",
+      "aperture_in_catalogue_id": "S1600A1",
+      "subarray_in_catalogue_id": "SUB512",
+      "start_end_mjd": [
+        61020.35825204861,
+        61021.17934287037
+      ],
+      "caom_t_exptime_seconds_never_charged_hours": 219981.312,
+      "capture_queries": [
+        "caom_exact",
+        "caom_wildcard"
+      ]
+    }
+  ],
+  "out_of_scope_catalogue_occurrence_counts_across_queries": {
+    "aperture_or_subarray": 6
+  },
+  "phase_ii_reviews": [
+    {
+      "programme": 1201,
+      "readable": true,
+      "page_count": 38,
+      "observations": [
+        {
+          "observation": 111,
+          "phase_pages": [
+            28,
+            29
+          ],
+          "observation_labels": [
+            "Planet d - transit 1"
+          ],
+          "planet_labels": [
+            "d"
+          ],
+          "design_role_source": {
+            "kind": "explicit_observation_label",
+            "pages": [
+              28,
+              29
+            ]
+          },
+          "planned_setup_keywords": [
+            "CLEAR",
+            "NRSRAPID",
+            "PRISM",
+            "SUB512"
+          ],
+          "planned_readout_patterns": [
+            "NRSRAPID"
+          ],
+          "role": "explicit_other_or_mixed_planet_label",
+          "actual_event_contacts": null,
+          "compatible_off_transit_support": null
+        },
+        {
+          "observation": 112,
+          "phase_pages": [
+            30,
+            31
+          ],
+          "observation_labels": [
+            "Planet d - transit 1"
+          ],
+          "planet_labels": [
+            "d"
+          ],
+          "design_role_source": {
+            "kind": "explicit_observation_label",
+            "pages": [
+              30,
+              31
+            ]
+          },
+          "planned_setup_keywords": [
+            "CLEAR",
+            "NRSRAPID",
+            "PRISM",
+            "SUB512"
+          ],
+          "planned_readout_patterns": [
+            "NRSRAPID"
+          ],
+          "role": "explicit_other_or_mixed_planet_label",
+          "actual_event_contacts": null,
+          "compatible_off_transit_support": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "programme": 1981,
+      "readable": true,
+      "page_count": 29,
+      "observations": [
+        {
+          "observation": 51,
+          "phase_pages": [
+            28
+          ],
+          "observation_labels": [
+            "Visit 1"
+          ],
+          "planet_labels": [
+            "h"
+          ],
+          "design_role_source": {
+            "kind": "explicit_planet_folder_with_observation_row",
+            "pages": [
+              2
+            ]
+          },
+          "planned_setup_keywords": [
+            "CLEAR",
+            "NRSRAPID",
+            "PRISM",
+            "SUB512"
+          ],
+          "planned_readout_patterns": [
+            "NRSRAPID"
+          ],
+          "role": "explicit_other_or_mixed_planet_label",
+          "actual_event_contacts": null,
+          "compatible_off_transit_support": null
+        },
+        {
+          "observation": 53,
+          "phase_pages": [
+            29
+          ],
+          "observation_labels": [
+            "Visit 3"
+          ],
+          "planet_labels": [
+            "h"
+          ],
+          "design_role_source": {
+            "kind": "explicit_planet_folder_with_observation_row",
+            "pages": [
+              2
+            ]
+          },
+          "planned_setup_keywords": [
+            "CLEAR",
+            "NRSRAPID",
+            "PRISM",
+            "SUB512"
+          ],
+          "planned_readout_patterns": [
+            "NRSRAPID"
+          ],
+          "role": "explicit_other_or_mixed_planet_label",
+          "actual_event_contacts": null,
+          "compatible_off_transit_support": null
+        }
+      ],
+      "error": null
+    },
+    {
+      "programme": 2420,
+      "readable": true,
+      "page_count": 9,
+      "observations": [
+        {
+          "observation": 5,
+          "phase_pages": [
+            7
+          ],
+          "observation_labels": [
+            "Transit 2-WOPR COPY"
+          ],
+          "planet_labels": [
+            "c"
+          ],
+          "design_role_source": {
+            "kind": "explicit_design_scope_and_unique_original_visit_of_wopr_copy",
+            "pages": [
+              2,
+              6
+            ],
+            "original_observation": 2
+          },
+          "planned_setup_keywords": [
+            "CLEAR",
+            "NRSRAPID",
+            "PRISM",
+            "SUB512"
+          ],
+          "planned_readout_patterns": [
+            "NRSRAPID"
+          ],
+          "role": "explicit_other_or_mixed_planet_label",
+          "actual_event_contacts": null,
+          "compatible_off_transit_support": null
+        }
+      ],
+      "error": null
+    }
+  ],
+  "documented_e_only_not_admitted": [],
+  "visit_status": null,
+  "admitted_extension": [],
+  "total_admitted_reference_visits": 4,
+  "optimistic_reference_block_ceiling": 2,
+  "coverage": "This is the registered bounded search only, not a complete archive census.",
+  "limits": [
+    "The CAOM catalogue is not retrieval of a data product.",
+    "Phase II per-observation roles are plans, not proof of actual events or contact times.",
+    "Catalogue time and t_exptime are not APT charged hours.",
+    "No independent full equivalent-visit readiness validation follows."
+  ],
+  "gates": {
+    "science_payloads_opened": false,
+    "lhs_1140_b_accessed": false,
+    "empirical_superiority": "not tested"
+  }
+}
