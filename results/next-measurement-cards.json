@@ -175,6 +175,39 @@
             }
           }
         ]
+      },
+      "archiveReadiness": {
+        "protocol": "P-0039",
+        "evidence": "archival metadata",
+        "sourceSha256": "3bea7de56273876ed500f4a99805ece0aa9e6b2473aede943cf298485356afed",
+        "status": "unresolved_metadata_or_design",
+        "repeatPairAptHours": 11.30,
+        "chargeMatchTolerance": 0.1,
+        "costMatchedJointVisits": 6,
+        "archivedJointVisits": 14,
+        "archivedRepeatVisits": 4,
+        "optimisticDisjointBlockCeiling": 2,
+        "requiredBlockFloor": 3,
+        "unresolvedGaps": [
+          "actual b/e event midtimes, contacts and common baseline not verified",
+          "full equivalence of exposure/masks/readout and close-epoch support not verified",
+          "no independent validation arm beyond the four reference visits was admitted",
+          "minimum disjoint-block floor cannot be reached in the frozen reference cohort"
+        ],
+        "sourceUrl": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0039.md"
+      },
+      "syntheticVisitPlanning": {
+        "protocol": "P-0040",
+        "evidence": "synthetic analysis",
+        "sourceSha256": "9dc645d295898f9abaae12794a033d15a027186de88ac00f63b817b388a52434",
+        "hypotheticalRmsGain": 0.1,
+        "armErrorCorrelation": 0.5,
+        "validatorSdPpm": 100,
+        "largestTestedBlockCount": 768,
+        "exactModelPowerAtLargestCount": 0.3677049689933778,
+        "targetPower": 0.8,
+        "firstAdequateBlockCount": null,
+        "sourceUrl": "https://github.com/clickbytes/TRUTH/blob/main/iterations/I-0040.md"
       }
     }
   ]

@@ -1,5 +1,6 @@
 using System.Security.Cryptography;
 using System.Text.Json;
+using System.Text.Json.Serialization;
 
 namespace Truth.Catalogue;
 
@@ -97,7 +98,40 @@ internal sealed class MeasurementCards
                     throw new InvalidDataException($"Invalid scenario row for {card.TargetId}.");
             }
         }
+
+        if (card.ArchiveReadiness is { } readiness)
+        {
+            if (readiness.Protocol != "P-0039" || readiness.Evidence != "archival metadata" ||
+                readiness.Status != "unresolved_metadata_or_design" || card.Status != "unresolved" ||
+                card.TargetId != "nasa-exoplanet-archive:TRAPPIST-1 e" ||
+                !ValidSource(readiness.SourceSha256, readiness.SourceUrl) ||
+                readiness.RepeatPairAptHours <= 0 || !Probability(readiness.ChargeMatchTolerance) ||
+                readiness.ArchivedJointVisits <= 0 || readiness.CostMatchedJointVisits < 0 ||
+                readiness.CostMatchedJointVisits > readiness.ArchivedJointVisits || readiness.ArchivedRepeatVisits <= 0 ||
+                readiness.OptimisticDisjointBlockCeiling < 0 ||
+                readiness.OptimisticDisjointBlockCeiling > readiness.ArchivedRepeatVisits / 2 ||
+                readiness.RequiredBlockFloor <= readiness.OptimisticDisjointBlockCeiling ||
+                readiness.UnresolvedGaps is not { Length: > 0 } || readiness.UnresolvedGaps.Any(string.IsNullOrWhiteSpace))
+                throw new InvalidDataException($"Invalid archival readiness evidence for {card.TargetId}.");
+        }
+
+        if (card.SyntheticVisitPlanning is { } planning)
+        {
+            if (card.ArchiveReadiness is null || planning.Protocol != "P-0040" || planning.Evidence != "synthetic analysis" ||
+                !ValidSource(planning.SourceSha256, planning.SourceUrl) || !Probability(planning.HypotheticalRmsGain) ||
+                !double.IsFinite(planning.ArmErrorCorrelation) || Math.Abs(planning.ArmErrorCorrelation) > 1 ||
+                !double.IsFinite(planning.ValidatorSdPpm) || planning.ValidatorSdPpm < 0 ||
+                planning.LargestTestedBlockCount <= 0 || !Probability(planning.ExactModelPowerAtLargestCount) ||
+                !Probability(planning.TargetPower) || planning.FirstAdequateBlockCount is <= 0 ||
+                planning.FirstAdequateBlockCount > planning.LargestTestedBlockCount)
+                throw new InvalidDataException($"Invalid synthetic planning evidence for {card.TargetId}.");
+        }
     }
+
+    private static bool Probability(double value) => double.IsFinite(value) && value >= 0 && value <= 1;
+    private static bool ValidSource(string? sha256, string? url) =>
+        sha256 is { Length: 64 } && sha256.All(c => c is >= '0' and <= '9' or >= 'a' and <= 'f') &&
+        Uri.TryCreate(url, UriKind.Absolute, out var link) && link.Scheme == Uri.UriSchemeHttps;
 }
 
 internal sealed record MeasurementDocument(int SchemaVersion, string SeedSha256, MeasurementCard[] Cards);
@@ -105,10 +139,18 @@ internal sealed record MeasurementIndex(int Revision, string? ContentSha256, Mea
 internal sealed record MeasurementTarget(string Id, string Name, MeasurementCard? Card);
 internal sealed record MeasurementCard(string TargetId, string Protocol, string Question, string Status, string Scope,
     string[] Explanations, MeasurementOption[] Options, string? PreferredOptionId, string Decision,
-    MeasurementReference[] References, MeasurementScenarios? Scenarios);
+    MeasurementReference[] References, MeasurementScenarios? Scenarios,
+    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] MeasurementArchiveReadiness? ArchiveReadiness,
+    [property: JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)] MeasurementSyntheticVisitPlanning? SyntheticVisitPlanning);
 internal sealed record MeasurementOption(string Id, string Label, double Cost, string CostUnit, string Summary,
     MeasurementMetric[] Metrics);
 internal sealed record MeasurementMetric(string Label, double Estimate, double? Lower, double? Upper, string Unit);
 internal sealed record MeasurementReference(string Label, string Url, string Evidence);
 internal sealed record MeasurementScenarios(string Label, string Unit, MeasurementScenarioRow[] Rows);
 internal sealed record MeasurementScenarioRow(string Label, Dictionary<string, double> ByOption);
+internal sealed record MeasurementArchiveReadiness(string Protocol, string Evidence, string SourceSha256, string Status,
+    decimal RepeatPairAptHours, double ChargeMatchTolerance, int CostMatchedJointVisits, int ArchivedJointVisits,
+    int ArchivedRepeatVisits, int OptimisticDisjointBlockCeiling, int RequiredBlockFloor, string[] UnresolvedGaps, string SourceUrl);
+internal sealed record MeasurementSyntheticVisitPlanning(string Protocol, string Evidence, string SourceSha256,
+    double HypotheticalRmsGain, double ArmErrorCorrelation, double ValidatorSdPpm, int LargestTestedBlockCount,
+    double ExactModelPowerAtLargestCount, double TargetPower, int? FirstAdequateBlockCount, string SourceUrl);
