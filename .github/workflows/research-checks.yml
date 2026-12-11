@@ -37,12 +37,13 @@ jobs:
       - run: dotnet run --file analysis/CoMassSensitivity.cs -- sources/P-0002-observed-v1.json sources/P-0013-mass-inputs.json results/P-0013-mass-sensitivity.json
       - run: git diff --exit-code -- results/P-0013-mass-sensitivity.json
       - run: dotnet run --file analysis/AuditLineBenchmark.cs -- results/P-0016/benchmark.json.gz
-      - run: dotnet run --file analysis/GenerateMeasurementCards.cs -- sources/world-catalogue/seed.json results/P-0030-transit-band-choice.json results/P-0035-joint-windows.json runs/ci-next-measurement-cards.json
+      - run: dotnet run --file analysis/GenerateMeasurementCards.cs -- sources/world-catalogue/seed.json results/P-0030-transit-band-choice.json results/P-0035-joint-windows.json runs/ci-next-measurement-cards.json results/P-0039-readiness.json results/P-0040-paired-power.json
       - run: |
           $expected = (Get-FileHash results/next-measurement-cards.json).Hash
           $actual = (Get-FileHash runs/ci-next-measurement-cards.json).Hash
           if ($actual -ne $expected) { throw 'Measurement card replay digest mismatch.' }
-          ./tests/CheckWorldCatalogue.ps1 -Cards runs/ci-next-measurement-cards.json
+          ./tests/CheckWorldCatalogue.ps1 -Cards runs/ci-next-measurement-cards.json -ExpectArchiveReadiness -ExpectSyntheticVisitPlanning
+          ./tests/CheckWorldCatalogue.ps1
         shell: pwsh
       - run: python analysis/verify_p0039_readiness.py
       - run: dotnet run --file analysis/PairedVisitPower.cs -- results/P-0039-readiness.json runs/ci-paired-power.json 2
