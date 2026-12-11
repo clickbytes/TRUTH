@@ -1,0 +1,36 @@
+{
+  "protocol": "P-0028",
+  "question": "Q-0028",
+  "createdUtc": "2026-12-11",
+  "reproductionCommand": "python sources/product-metadata/generate_catalog.py",
+  "runtime": {
+    "python": "3.14.7",
+    "dependencies": "Python standard library only"
+  },
+  "frozenInput": "sources/world-catalogue-coverage/nasa-spectra.csv",
+  "frozenInputSha256": "8d3e9b0fdef5a582055b8c6cac5f45170cb9bec2b090e880580cf796f930eff2",
+  "seedSha256": "42da5d3129ad4771519b40d71c302811963dabd24112872126434bb22823d6cf",
+  "output": "results/product-metadata/catalog.json",
+  "outputSha256": "3dc753ee60519e07b0f20ad9596dac2516c6f32342608a03cb3a35d6b6c1c379",
+  "targetCount": 5,
+  "p0023ExactMatchRowCount": 26,
+  "p0023ExactMatchRowsByTarget": {
+    "TRAPPIST-1 e": 6,
+    "LHS 1140 b": 5,
+    "eps Ind A b": 5,
+    "LTT 1445 A b": 5,
+    "GJ 486 b": 5
+  },
+  "spectralPayloadsDownloadedOrRead": false,
+  "lhs1140b": "metadata-only holdout; a search preview displayed outcome-bearing text, which was not transcribed or opened; only frozen P-0023 rows and identifiers retained",
+  "missingFields": [
+    "complete campaign-to-visit map",
+    "native archive visit/exposure IDs",
+    "reduction software versions",
+    "spectral resolving power",
+    "per-bin uncertainty definitions",
+    "total exposure and overhead",
+    "monetary observing cost"
+  ],
+  "interpretationLimit": "Archive rows and reported campaign metadata are not proof of payload retrieval, unique visits, independent reductions, or scientific suitability."
+}
