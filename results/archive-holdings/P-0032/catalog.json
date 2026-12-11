@@ -27,7 +27,10 @@
           "em_max": 5300,
           "obs_title": "Transit Spectroscopy of TRAPPIST-1e",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.1717252083,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "TRAPPIST-1",
@@ -44,7 +47,10 @@
           "em_max": 5300,
           "obs_title": "Transit Spectroscopy of TRAPPIST-1e",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.1719733449,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "TRAPPIST-1",
@@ -61,7 +67,10 @@
           "em_max": 5300,
           "obs_title": "Transit Spectroscopy of TRAPPIST-1e",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.1718479861,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "TRAPPIST-1",
@@ -78,7 +87,10 @@
           "em_max": 5300,
           "obs_title": "Transit Spectroscopy of TRAPPIST-1e",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.171848912,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         }
       ],
       "mastLevel3ScienceProducts": [
@@ -119,9 +131,9 @@
           "size": 634731840
         }
       ],
-      "visitVsProductAssessment": "Four distinct JWST observation IDs o001-o004. The eight calibration-level-2 NRS1/NRS2 segment rows are components of these visits, not eight additional visits. Product listings are CALJWST pipeline outputs; no alternative independent MAST reduction was identified.",
+      "visitVsProductAssessment": "Four distinct JWST observation IDs o001, o002, o003 and o104. The eight calibration-level-2 NRS1/NRS2 segment rows are components of these visits, not eight additional visits. Product listings are CALJWST pipeline outputs; no alternative independent MAST reduction was identified.",
       "resolutionAndErrors": "No uncertainty vectors or spectral resolving-power value were read or present in CAOM fields captured.",
-      "exposureSemantics": "t_min/t_max are MJD and t_exptime is seconds per the official CAOM field guide. Record separately; infer no overhead."
+      "exposureSemantics": "t_min/t_max are MJD and t_exptime is seconds per the official CAOM field guide. Record the endpoint span separately; infer no overhead."
     },
     {
       "id": "nasa-exoplanet-archive:eps Ind A b",
@@ -144,7 +156,10 @@
           "em_max": 11685,
           "obs_title": "Confirmation of the closest directly detected exoplanet: a super-Jupiter orbiting Eps Ind A",
           "provenance_name": "CALJWST",
-          "calib_level": 2
+          "calib_level": 2,
+          "elapsedSpanDaysFromMjdEndpoints": 0.0252302083,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "BG-NEAR-eps-Ind",
@@ -161,7 +176,10 @@
           "em_max": 11685,
           "obs_title": "Confirmation of the closest directly detected exoplanet: a super-Jupiter orbiting Eps Ind A",
           "provenance_name": "CALJWST",
-          "calib_level": 2
+          "calib_level": 2,
+          "elapsedSpanDaysFromMjdEndpoints": 0.0484048148,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "BG-NEAR-DI-TUC",
@@ -178,7 +196,10 @@
           "em_max": 11685,
           "obs_title": "Confirmation of the closest directly detected exoplanet: a super-Jupiter orbiting Eps Ind A",
           "provenance_name": "CALJWST",
-          "calib_level": 2
+          "calib_level": 2,
+          "elapsedSpanDaysFromMjdEndpoints": 0.0252302083,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "-eps-Ind",
@@ -195,7 +216,10 @@
           "em_max": 11685,
           "obs_title": "Confirmation of the closest directly detected exoplanet: a super-Jupiter orbiting Eps Ind A",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.2051805208,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "BG-NEAR-eps-Ind",
@@ -212,7 +236,10 @@
           "em_max": 11685,
           "obs_title": "Confirmation of the closest directly detected exoplanet: a super-Jupiter orbiting Eps Ind A",
           "provenance_name": "CALJWST",
-          "calib_level": 2
+          "calib_level": 2,
+          "elapsedSpanDaysFromMjdEndpoints": 0.0484048148,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         }
       ],
       "mastLevel3ScienceProducts": [],
@@ -240,7 +267,10 @@
           "em_max": 10000,
           "obs_title": "The Thermal Emission Spectrum of the Closest M Dwarf Transiting Rocky Planet",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.1664841667,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "LTT1445A",
@@ -257,7 +287,10 @@
           "em_max": 10000,
           "obs_title": "The Thermal Emission Spectrum of the Closest M Dwarf Transiting Rocky Planet",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.1794597106,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "LTT1445A",
@@ -274,7 +307,10 @@
           "em_max": 10000,
           "obs_title": "The Thermal Emission Spectrum of the Closest M Dwarf Transiting Rocky Planet",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.2598277778,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         }
       ],
       "mastLevel3ScienceProducts": [
@@ -330,7 +366,10 @@
           "em_max": 10000,
           "obs_title": "Constraining the Atmosphere of the Terrestrial Exoplanet Gl486b",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.1957049421,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         },
         {
           "target_name": "GL486",
@@ -347,7 +386,10 @@
           "em_max": 10000,
           "obs_title": "Constraining the Atmosphere of the Terrestrial Exoplanet Gl486b",
           "provenance_name": "CALJWST",
-          "calib_level": 3
+          "calib_level": 3,
+          "elapsedSpanDaysFromMjdEndpoints": 0.2188263657,
+          "elapsedSpanBasis": "t_max - t_min; MJD days, derived from archive endpoints",
+          "t_exptimeUnit": "s (MAST CAOM field definition)"
         }
       ],
       "mastLevel3ScienceProducts": [

@@ -1,0 +1,58 @@
+{
+  "method": "standard-library math and hashlib; metadata endpoints only",
+  "earth": {
+    "phase_deg": 57.521,
+    "illuminated_fraction": 0.7684952265772325,
+    "range_km": 27220559.8234,
+    "mean_radius_m": 6371008.8,
+    "angular_diameter_rad": 0.00046810270615305625,
+    "angular_diameter_arcsec": 96.55311398840163,
+    "HRII_vs_Clear6": {
+      "intersection_um": 0.0,
+      "fraction_of_narrower": 0.0
+    }
+  },
+  "titan_vims_vs_Clear6": {
+    "intersection_um": 0.06579999999999997,
+    "fraction_of_narrower": 0.10966666666666662
+  },
+  "source_files": {
+    "P-0034-earth-catinfo.txt": {
+      "bytes": 3840,
+      "sha256": "8bfc071e18ff1fa9b40177d02e2d2eaab1f2ca4f7ba60dcef920a7e8f21b7760"
+    },
+    "P-0034-earth-index-prefix.bin": {
+      "bytes": 65536,
+      "sha256": "6e00a59996db407fd9e5c8668a45d94c00e41f4ceaf79e86b7f365d26d1e27ec"
+    },
+    "P-0034-earth-index.lbl": {
+      "bytes": 13840,
+      "sha256": "edd76d8c28d2fbd24b4c0dc50d3c075ff1d63b44fad15b061230991838a40907"
+    },
+    "P-0034-earth-product-label.lbl": {
+      "bytes": 36000,
+      "sha256": "3741359f2778def98c7de65160c1082a95a24071b3954e5b0f21639e172e15ab"
+    },
+    "P-0034-exoplanet-photometry-index.tab": {
+      "bytes": 3612,
+      "sha256": "7eeb2580502294eb0493595bbbd4de8f6c3a8ff872a5996999ead1915a266449"
+    },
+    "P-0034-exoplanet-product-label.lbl": {
+      "bytes": 10000,
+      "sha256": "a86db92e203b451b10450c4866d64348462447c92e9f395eb4c976f1488c138e"
+    },
+    "P-0034-titan-occultation-list.csv": {
+      "bytes": 11712,
+      "sha256": "d13aadefdc1b6852177444255586d032f49b6c08355233304ea194ae205c61ab"
+    },
+    "P-0034-titan-opus-metadata.json": {
+      "bytes": 2436,
+      "sha256": "bda9fb148f06d23efceecf96b1035728f119275269a7e802d78d410335e025df"
+    },
+    "P-0034-titan-product-metadata.json": {
+      "bytes": 8646,
+      "sha256": "e2ab00716e26c79e832172e7a9ec8b303faeb2133d3cda9699c2f947b262eeda"
+    }
+  },
+  "limits": "No spectrum/pixel/FITS/QUBE samples read; overlap is metadata envelope only."
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Next measurements · TRUTH</title>
+  <link rel="stylesheet" href="/measurements.css">
+  <script src="/measurements.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="/">World catalogue</a>
+      <h1>Next measurements</h1>
+      <label for="target">Catalogue target</label>
+      <select id="target" disabled></select>
+      <p class="muted" id="revision"></p>
+    </header>
+    <p id="message" role="status">Loading registered comparisons…</p>
+    <article id="card" hidden>
+      <header class="card-heading">
+        <p id="status" class="state"></p>
+        <h2 id="question"></h2>
+        <p id="scope" class="muted"></p>
+      </header>
+      <section>
+        <h3>Competing explanations</h3>
+        <ol id="explanations"></ol>
+      </section>
+      <section>
+        <h3>Matched-budget options</h3>
+        <div id="options" class="options"></div>
+        <details id="scenario-panel" hidden>
+          <summary>Compare all sensitivity cases</summary>
+          <div class="table-scroll" id="scenarios"></div>
+        </details>
+      </section>
+      <section class="decision">
+        <h3>Decision</h3>
+        <p id="decision"></p>
+      </section>
+      <section>
+        <h3>Observation and comparison records</h3>
+        <ul id="references"></ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

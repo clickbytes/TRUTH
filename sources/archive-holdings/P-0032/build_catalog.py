@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 """Build compact P-0032 holdings metadata from local MAST response captures."""
-import datetime as dt
 import hashlib
 import json
 from pathlib import Path
@@ -58,6 +57,15 @@ def main():
     ltt_rows = [project_observation(r) for r in rows("ltt1445a_proposal_2708_only.json")]
     gj_rows = [project_observation(r) for r in rows("gj486_proposal_1743_only.json")]
     captures = source_capture_manifest()
+    inputs = {
+        "p0028CatalogSha256": ("results/product-metadata/catalog.json", "3dc753ee60519e07b0f20ad9596dac2516c6f32342608a03cb3a35d6b6c1c379"),
+        "p0023SnapshotSha256": ("sources/world-catalogue-coverage/nasa-spectra.csv", "8d3e9b0fdef5a582055b8c6cac5f45170cb9bec2b090e880580cf796f930eff2"),
+    }
+    for source, expected in inputs.values():
+        if hashlib.sha256((ROOT / source).read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Frozen input byte mismatch: {source}")
+    if len(captures) != 52 or any(not row["responseSha256"] for row in captures):
+        raise ValueError("Missing or incomplete P-0032 local capture set")
     result = {
         "protocol": "P-0032", "question": "Q-0032", "evidenceType": "archive metadata; no spectral payloads accessed",
         "p0028CatalogSha256": "3dc753ee60519e07b0f20ad9596dac2516c6f32342608a03cb3a35d6b6c1c379",

@@ -10,6 +10,7 @@
     <Project Path="analysis/NativeDownload/Truth.NativeDownload.csproj" />
     <Project Path="analysis/Truth.CentroidBaseline/Truth.CentroidBaseline.csproj" />
     <Project Path="analysis/Truth.PilotReport/Truth.PilotReport.csproj" />
+    <Project Path="analysis/TransitBandChoice/TransitBandChoice.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Truth.ArchiveChecks/Truth.ArchiveChecks.csproj" />

@@ -1,5 +1,9 @@
 # TRUTH Catalogue
 
+## Next measurements
+
+Open `/measurements.html` to compare registered follow-ups for a current catalogue target. Supply a versioned comparison document with `--measurement-cards <path>` or `TRUTH_CATALOGUE_MEASUREMENT_CARDS`. The app checks the document against the frozen seed SHA-256 and enforces matched budgets. `GET /api/measurements` returns the current catalogue revision, the card document digest and comparisons joined by exact target ID. Evidence links identify archived observations, synthetic forecasts and protocols.
+
 Local .NET 10 ASP.NET Core app for a versioned set of exactly 100 catalogue objects. It takes an explicit frozen JSON seed on first start; seed entries use the canonical shape:
 
 ```json
@@ -13,7 +17,7 @@ The seed must be an array of 100 distinct objects. The app preserves that initia
 Run from the repository root:
 
 ```powershell
-dotnet run --project src/Truth.Catalogue -- --seed D:\data\worlds.json --db D:\data\catalogue.db --world-cells results\P-0024-world-cells.json --coverage-registry D:\Git\physics\truth-coverage\results\world-catalogue-coverage\coverage-registry.json
+dotnet run --project src/Truth.Catalogue -- --seed sources/world-catalogue/seed.json --db runs/world-catalogue.db --world-cells results/P-0024-world-cells.json --coverage-registry results/world-catalogue-coverage/coverage-registry.json --measurement-cards results/next-measurement-cards.json
 ```
 
 Open `http://127.0.0.1:5080/`. Set `TRUTH_CATALOGUE_URL` to bind a different local URL. If the database already contains a published catalogue, it remains authoritative and the supplied seed is not imported again.
@@ -29,6 +33,7 @@ Open `http://127.0.0.1:5080/`. Set `TRUTH_CATALOGUE_URL` to bind a different loc
 - `GET /api/audit?take=200` — newest-first append-only audit entries.
 - `GET /api/catalogue/export` and `GET /api/revisions/{revision}/export` — canonical object-array JSON with SHA-256 in `X-Catalogue-SHA256` and its revision in `X-Catalogue-Revision`.
 - `GET /api/health` — process and current revision status.
+- `GET /api/measurements` — next-measurement cards joined to the current revision, including source digest.
 
 Reusing a `requestId` with the same operation, target, and body returns the original result. Reusing it for another operation, target, or body returns HTTP 409. Solar System controls (Earth, Venus, Mars, Titan, Europa and Enceladus, identified by kind, ID or name) cannot be exchanged. The reserved TRAPPIST-1 e and LHS 1140 b science controls must retain their semantic role. Other exoplanets can be exchanged regardless of their current ranking role. Every approval requires an explicit decision reason.
 
