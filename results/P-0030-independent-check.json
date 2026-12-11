@@ -1,0 +1,25 @@
+{
+  "protocol": "P-0030",
+  "evidence_type": "independent deterministic numerical check",
+  "implementation": "NumPy dense covariance solve, independent from C# triangular factorization",
+  "python_version": "3.14.7",
+  "numpy_version": "2.5.4",
+  "source_sha256": "7639248bb3b9e84ac3a26d03f51b83a541ac85748a76e7b532918d739b758a91",
+  "rho": 0.4,
+  "prior_correlation": 0.0,
+  "checks": [
+    {
+      "arm": "repeat_3.15_3.55",
+      "csharp_sd_ppm": 80.1887503725821,
+      "numpy_sd_ppm": 80.18875037258219,
+      "absolute_difference_ppm": 8.526512829121202e-14
+    },
+    {
+      "arm": "add_2.20_2.50",
+      "csharp_sd_ppm": 81.83911057894115,
+      "numpy_sd_ppm": 81.83911057894123,
+      "absolute_difference_ppm": 8.526512829121202e-14
+    }
+  ],
+  "tolerance_ppm": 1e-08
+}
