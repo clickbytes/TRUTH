@@ -7,4 +7,5 @@
 - Q-0006: Is there a consistent specified alternative causal model with an operational fresh-information prediction? If none, record blocked; conventional tracks remain active.
 - Q-0007: Which architecture is Pareto-optimal at matched resources, and can an independent group reproduce it?
 - Q-0008: How do the pinned published local H I sightline endpoints sample Sun-centred 1, 4, and 16 light-year radii, and does a fixed Galactic-direction plus distance term improve held-out prediction of reported log column density over distance alone? Protocol P-0021. The table-level audit is complete; independent map or volume-density validation remains open.
+- Q-0029: For a common synthetic Solar-origin 1 ly cube, which spectral signatures differ under two observing alternatives that vary only foreground absorption, what independent foreground measurement restores the intrinsic signature, and how do Earth/Titan ray geometries compare? Protocol P-0029. Synthetic identifiability only; the published local H I table has no endpoint within 4 ly for empirical voxel validation.
 Q-0001 through Q-0007 remain open. No result or experiment is implied by those questions.
