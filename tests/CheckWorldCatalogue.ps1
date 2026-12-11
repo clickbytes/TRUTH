@@ -84,8 +84,15 @@ try {
     if ($cardPath) {
         Assert-Equal $measurement.contentSha256 (Get-FileHash $cardPath).Hash.ToLowerInvariant() 'Card provenance'
         $reference = $measurement.targets | Where-Object id -eq 'nasa-exoplanet-archive:TRAPPIST-1 e'
-        Assert-Equal $reference.card.options.Count 2 'TRAPPIST-1 e comparison'
-        Assert-Equal $reference.card.options[0].cost $reference.card.options[1].cost 'Matched option costs'
+        if ($reference.card.options.Count -lt 2) { throw 'TRAPPIST-1 e requires at least two compared options.' }
+        Assert-Equal (@($reference.card.options.cost | Sort-Object -Unique).Count) 1 'Matched option costs'
+        Assert-Equal (@($reference.card.options.costUnit | Sort-Object -Unique).Count) 1 'Matched option cost units'
+        if ($reference.card.scenarios) {
+            Assert-Equal $reference.card.scenarios.rows.Count 9 'Published covariance and prior scenarios'
+            foreach ($case in $reference.card.scenarios.rows) {
+                Assert-Equal (@($case.byOption.PSObject.Properties.Name).Count) $reference.card.options.Count 'Options per scenario'
+            }
+        }
         $holdout = $measurement.targets | Where-Object id -eq 'nasa-exoplanet-archive:LHS 1140 b'
         if ($null -ne $holdout.card) { throw 'Holdout has a published comparison.' }
     }

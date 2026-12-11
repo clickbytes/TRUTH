@@ -84,6 +84,19 @@ internal sealed class MeasurementCards
         if (card.Status == "unresolved" ? card.PreferredOptionId is not null :
             card.PreferredOptionId is null || !optionIds.Contains(card.PreferredOptionId))
             throw new InvalidDataException($"Preferred measurement does not match the decision status for {card.TargetId}.");
+        if (card.Scenarios is { } scenarios)
+        {
+            if (string.IsNullOrWhiteSpace(scenarios.Label) || string.IsNullOrWhiteSpace(scenarios.Unit) ||
+                scenarios.Rows is not { Length: > 0 })
+                throw new InvalidDataException($"Incomplete scenario table for {card.TargetId}.");
+            var labels = new HashSet<string>(StringComparer.Ordinal);
+            foreach (var row in scenarios.Rows)
+            {
+                if (row is null || string.IsNullOrWhiteSpace(row.Label) || !labels.Add(row.Label) ||
+                    row.ByOption is null || !optionIds.SetEquals(row.ByOption.Keys) || row.ByOption.Values.Any(value => !double.IsFinite(value)))
+                    throw new InvalidDataException($"Invalid scenario row for {card.TargetId}.");
+            }
+        }
     }
 }
 
@@ -92,8 +105,10 @@ internal sealed record MeasurementIndex(int Revision, string? ContentSha256, Mea
 internal sealed record MeasurementTarget(string Id, string Name, MeasurementCard? Card);
 internal sealed record MeasurementCard(string TargetId, string Protocol, string Question, string Status, string Scope,
     string[] Explanations, MeasurementOption[] Options, string? PreferredOptionId, string Decision,
-    MeasurementReference[] References);
+    MeasurementReference[] References, MeasurementScenarios? Scenarios);
 internal sealed record MeasurementOption(string Id, string Label, double Cost, string CostUnit, string Summary,
     MeasurementMetric[] Metrics);
 internal sealed record MeasurementMetric(string Label, double Estimate, double? Lower, double? Upper, string Unit);
 internal sealed record MeasurementReference(string Label, string Url, string Evidence);
+internal sealed record MeasurementScenarios(string Label, string Unit, MeasurementScenarioRow[] Rows);
+internal sealed record MeasurementScenarioRow(string Label, Dictionary<string, double> ByOption);
