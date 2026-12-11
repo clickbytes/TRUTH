@@ -2,19 +2,28 @@
 
 Reads only wavelength centres and reported errors from the P-0020 files.
 """
-from pathlib import Path
+import argparse
+import hashlib
 import json
-import numpy as np
 import platform
-import hashlib
-import hashlib
+from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-PHYSICS = ROOT.parent
-RUN = PHYSICS / "truth-run-spectra" / "runs" / "P-0020"
-RESULT = ROOT / "results" / "P-0030-transit-band-choice.json"
-OUT = ROOT / "results" / "P-0030-independent-check.json"
-VISITS = [np.loadtxt(RUN / f"visit{i}.txt", skiprows=1, usecols=(0, 4)) for i in range(1, 5)]
+import numpy as np
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("visit_directory", type=Path)
+parser.add_argument("reference_report", type=Path)
+parser.add_argument("output", type=Path)
+args = parser.parse_args()
+result = json.loads(args.reference_report.read_bytes())
+VISITS = []
+for index, entry in enumerate(result["inputs"], 1):
+    source = args.visit_directory / f"visit{index}.txt"
+    if hashlib.sha256(source.read_bytes()).hexdigest() != entry["sha256"]:
+        raise SystemExit(f"Input checksum mismatch for {source.name}.")
+    VISITS.append(np.loadtxt(source, skiprows=1, usecols=(0, 4)))
+if len(VISITS) != 4:
+    raise SystemExit("Expected all four locked P-0020 visits.")
 BANDS = ((3.15, 3.55), (2.20, 2.50))
 
 
@@ -76,7 +85,6 @@ def pooled_sd(rho, prior_rho, arm):
     return float(np.sqrt(posterior[0, 0]))
 
 
-result = json.loads(RESULT.read_text())
 checked = []
 for arm in ("repeat_3.15_3.55", "add_2.20_2.50"):
     expected = next(s["equal_visit_pooled"]["atmospheric_sd_ppm"] for s in result["scenarios"]
@@ -90,8 +98,9 @@ for arm in ("repeat_3.15_3.55", "add_2.20_2.50"):
 report={"protocol":"P-0030","evidence_type":"independent deterministic numerical check",
         "implementation":"NumPy dense covariance solve, independent from C# triangular factorization",
         "python_version":platform.python_version(),"numpy_version":np.__version__,
-        "source_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
-        "source_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+        "lf_normalized_source_sha256":hashlib.sha256(Path(__file__).read_bytes().replace(b"\r\n", b"\n")).hexdigest(),
         "rho":0.4,"prior_correlation":0.0,"checks":checked,"tolerance_ppm":1e-8}
-OUT.write_text(json.dumps(report,indent=2)+"\n")
+with args.output.open("x", encoding="utf-8", newline="\n") as file:
+    json.dump(report, file, indent=2)
+    file.write("\n")
 print(json.dumps(report,indent=2))

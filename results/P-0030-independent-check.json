@@ -4,7 +4,7 @@
   "implementation": "NumPy dense covariance solve, independent from C# triangular factorization",
   "python_version": "3.14.7",
   "numpy_version": "2.5.4",
-  "source_sha256": "7639248bb3b9e84ac3a26d03f51b83a541ac85748a76e7b532918d739b758a91",
+  "lf_normalized_source_sha256": "63c7f5201cf62d7cd5914fe729fdb08a148b71d1cb5e5523b6ffd47a957c2d7b",
   "rho": 0.4,
   "prior_correlation": 0.0,
   "checks": [
