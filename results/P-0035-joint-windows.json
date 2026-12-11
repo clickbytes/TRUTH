@@ -1,0 +1,103 @@
+{
+  "protocol": "P-0035",
+  "numpyVersion": "2.5.4",
+  "p0030Sha256": "ba2896b779cacc642ce481a2a59e4f16f6cf6cd744dfa7f04802392970eed17f",
+  "p0020AuditSha256": "8d07e909eccfb560980c3c149c37737c92827b6b3cf2f54c284479b392bff72d",
+  "matchedVisitEquivalents": 1,
+  "singleBandReferenceDecision": "conditional_no_robust_band_preference",
+  "scenarios": [
+    {
+      "rho": 0,
+      "priorCorrelation": -0.5,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 92.17070516044207,
+        "add_2.20_2.50": 92.93119280071706,
+        "joint_windows": 91.86760670371386
+      },
+      "improvementOverBestAblationPpm": 0.30309845672820757
+    },
+    {
+      "rho": 0,
+      "priorCorrelation": 0,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 84.06643718947633,
+        "add_2.20_2.50": 85.54604608258185,
+        "joint_windows": 84.06479455545902
+      },
+      "improvementOverBestAblationPpm": 0.0016426340173154586
+    },
+    {
+      "rho": 0,
+      "priorCorrelation": 0.5,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 68.29557451105326,
+        "add_2.20_2.50": 69.59443489540301,
+        "joint_windows": 68.08902049772755
+      },
+      "improvementOverBestAblationPpm": 0.20655401332571444
+    },
+    {
+      "rho": 0.4,
+      "priorCorrelation": -0.5,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 88.51807124490031,
+        "add_2.20_2.50": 89.4420363250922,
+        "joint_windows": 88.02015831841892
+      },
+      "improvementOverBestAblationPpm": 0.4979129264813906
+    },
+    {
+      "rho": 0.4,
+      "priorCorrelation": 0,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 80.18875037258218,
+        "add_2.20_2.50": 81.83911057894123,
+        "joint_windows": 80.12946397077293
+      },
+      "improvementOverBestAblationPpm": 0.059286401809245604
+    },
+    {
+      "rho": 0.4,
+      "priorCorrelation": 0.5,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 64.18342725470767,
+        "add_2.20_2.50": 65.66118953737357,
+        "joint_windows": 64.12210750924554
+      },
+      "improvementOverBestAblationPpm": 0.061319745462128594
+    },
+    {
+      "rho": 0.8,
+      "priorCorrelation": -0.5,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 73.67984196726857,
+        "add_2.20_2.50": 74.85489159327696,
+        "joint_windows": 72.4764467315366
+      },
+      "improvementOverBestAblationPpm": 1.2033952357319748
+    },
+    {
+      "rho": 0.8,
+      "priorCorrelation": 0,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 67.58928605032315,
+        "add_2.20_2.50": 69.2718874058515,
+        "joint_windows": 66.98184033259774
+      },
+      "improvementOverBestAblationPpm": 0.6074457177254118
+    },
+    {
+      "rho": 0.8,
+      "priorCorrelation": 0.5,
+      "posteriorSdPpm": {
+        "repeat_3.15_3.55": 54.77975464459644,
+        "add_2.20_2.50": 56.35283230424938,
+        "joint_windows": 54.67587340374156
+      },
+      "improvementOverBestAblationPpm": 0.10388124085487505
+    }
+  ],
+  "minimumImprovementPpm": 0.0016426340173154586,
+  "maximumImprovementPpm": 1.2033952357319748,
+  "exceedsOnePpmInEveryCase": false
+}
