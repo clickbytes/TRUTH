@@ -14,12 +14,10 @@ if (string.IsNullOrWhiteSpace(seedPath))
 }
 if (!File.Exists(seedPath)) { Console.Error.WriteLine($"Seed file not found: {seedPath}"); return 2; }
 var dbPath = ReadArgument(args, "--db") ?? Path.Combine(Environment.CurrentDirectory, "catalogue.db");
-var store = new CatalogueStore(dbPath);
 var seedOptions = new JsonSerializerOptions(JsonSerializerDefaults.Web) { PropertyNameCaseInsensitive = true };
 var seedBytes = await File.ReadAllBytesAsync(seedPath);
 var seed = JsonSerializer.Deserialize<List<CatalogueObject>>(seedBytes, seedOptions)
     ?? throw new InvalidDataException("Seed JSON must be an array of catalogue objects.");
-await store.EnsureInitializedAsync(seed);
 var seedSha256 = Convert.ToHexString(SHA256.HashData(seedBytes)).ToLowerInvariant();
 var cellsPath = ReadArgument(args, "--world-cells") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_WORLD_CELLS");
 var coveragePath = ReadArgument(args, "--coverage-registry") ?? Environment.GetEnvironmentVariable("TRUTH_CATALOGUE_COVERAGE_REGISTRY");
@@ -31,6 +29,8 @@ var worldContext = WorldContextStore.Load(
     seedSha256, seedIds);
 var measurements = MeasurementCards.Load(
     string.IsNullOrWhiteSpace(measurementPath) ? null : ResolveInputPath(measurementPath), seedSha256, seedIds);
+var store = new CatalogueStore(dbPath);
+await store.EnsureInitializedAsync(seed);
 
 app.UseDefaultFiles();
 app.UseStaticFiles();

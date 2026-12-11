@@ -45,6 +45,7 @@ function render(index) {
         return panel;
     });
     document.querySelector("#options").replaceChildren(...options);
+    renderScenarios(card);
     document.querySelector("#decision").textContent = card.decision;
     document.querySelector("#references").replaceChildren(...card.references.map(reference => {
         const row = element("li");
@@ -53,6 +54,38 @@ function render(index) {
         row.append(link, document.createTextNode(" (" + reference.evidence + ")"));
         return row;
     }));
+}
+
+function renderScenarios(card) {
+    const panel = document.querySelector("#scenario-panel");
+    const comparison = card.scenarios;
+    panel.hidden = !comparison;
+    panel.open = false;
+    if (!comparison) return;
+
+    const table = element("table");
+    table.append(element("caption", comparison.label + " (" + comparison.unit + ")"));
+    const header = element("tr");
+    for (const label of ["Scenario", ...card.options.map(option => option.label)]) {
+        const cell = element("th", label);
+        cell.scope = "col";
+        header.append(cell);
+    }
+    const head = element("thead");
+    head.append(header);
+    table.append(head);
+    const body = element("tbody");
+    for (const data of comparison.rows) {
+        const row = element("tr");
+        const label = element("th", data.label);
+        label.scope = "row";
+        row.append(label);
+        for (const option of card.options)
+            row.append(element("td", number.format(data.byOption[option.id])));
+        body.append(row);
+    }
+    table.append(body);
+    document.querySelector("#scenarios").replaceChildren(table);
 }
 
 async function load() {
