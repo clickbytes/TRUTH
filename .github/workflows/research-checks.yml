@@ -55,3 +55,4 @@ jobs:
       - run: python analysis/verify_p0044_robustness.py runs/ci-paired-loss.json results/P-0040-paired-power.json runs/ci-paired-loss-verified.json
       - run: python analysis/capture_p0045.py --self-test
       - run: python analysis/verify_p0045_integration_clock.py
+      - run: python analysis/verify_p0046_epoch_overlap.py
