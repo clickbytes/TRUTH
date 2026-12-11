@@ -1,0 +1,44 @@
+{
+  "protocol": "P-0037",
+  "evidence_type": "official programme and archive metadata; not science outcomes",
+  "sources": [
+    {
+      "url": "https://doi.org/10.3847/1538-3881/ae28cb",
+      "role": "published observing design; identifies first observations 1, 3 and 15 and dates 2024-07-05, 2024-07-11 and 2024-12-10",
+      "inspection_scope": "bibliographic and observing-design metadata only; no measured-depth outcome used"
+    },
+    {
+      "url": "https://www.stsci.edu/jwst-program-info/program/?program=6456",
+      "role": "current Cycle 3 programme status, completed, external allocation 52.2 hours, related programme 9256"
+    },
+    {
+      "url": "https://www.stsci.edu/jwst-program-info/program/?program=9256",
+      "role": "current Cycle 4 programme status, completed, external allocation 82.4 hours, related programme 6456"
+    },
+    {
+      "url": "https://www.stsci.edu/jwst-program-info/download/jwst/pdf/6456/",
+      "role": "Phase II plan: observations 1-5 and 15; 6456 is the Cycle 3 programme"
+    },
+    {
+      "url": "https://www.stsci.edu/jwst/phase2-public/9256.pdf",
+      "role": "Phase II plan: observations 6-14, NIRSpec Bright Object Time Series, planned durations and changes; plan is not execution"
+    },
+    {
+      "url": "https://www.stsci.edu/jwst-program-info/visits/?download=&program=6456",
+      "role": "saved current visit-status XML at sources/P-0037/visits_6456.xml"
+    },
+    {
+      "url": "https://www.stsci.edu/jwst-program-info/visits/?download=&program=9256",
+      "role": "saved current visit-status XML at sources/P-0037/visits_9256.xml"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0/_c_a_o_mfields.html",
+      "role": "CAOM field definitions: obs_id, obsid, calib_level, t_exptime (seconds), t_min/t_max (MJD)"
+    },
+    {
+      "url": "https://mast.stsci.edu/api/v0/_services.html",
+      "role": "MAST service definitions: Mast.Caom.Filtered and Mast.Caom.Products; Products accepts one or more obsid group IDs"
+    }
+  ],
+  "notes": "The article, Phase II PDFs, and programme pages were inspected as metadata/provenance sources. No spectra or measured transit-depth outcomes were downloaded or used."
+}
