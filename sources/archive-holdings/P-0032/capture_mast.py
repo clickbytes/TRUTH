@@ -13,16 +13,14 @@ ROOT = Path(__file__).resolve().parents[3]
 OUT = ROOT / "sources/archive-holdings/P-0032"
 API = "https://mast.stsci.edu/api/v0/invoke"
 
-# This second pass uses only each P-0022 seed host string after the exact planet
-# target names produced reproducible zero-row misses. No LHS 1140 identifier,
-# alias, host, coordinate, or product is in the query set.
+# This third pass queries only proposal IDs linked to allowed P-0028 targets.
+# Host strings are retained for target-level filtering of the response. No LHS
+# 1140 identifier, alias, host, coordinate, or product is in the query set.
 OBS_QUERIES = [
-    {"id": "trappist1_host_jwst_1331", "planet": "TRAPPIST-1 e", "target": "TRAPPIST-1", "collection": "JWST", "proposal_id": "1331"},
-    {"id": "trappist1_host_hst", "planet": "TRAPPIST-1 e", "target": "TRAPPIST-1", "collection": "HST"},
-    {"id": "eps_ind_a_host_jwst", "planet": "eps Ind A b", "target": "eps Ind A", "collection": "JWST"},
-    {"id": "ltt1445a_host_jwst", "planet": "LTT 1445 A b", "target": "LTT 1445 A", "collection": "JWST"},
-    {"id": "ltt1445a_host_hst", "planet": "LTT 1445 A b", "target": "LTT 1445 A", "collection": "HST"},
-    {"id": "gj486_host_jwst", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST"},
+    {"id": "eps_ind_a_proposal_5037", "planet": "eps Ind A b", "target": "eps Ind A", "collection": "JWST", "proposal_id": "5037"},
+    {"id": "ltt1445a_proposal_2708", "planet": "LTT 1445 A b", "target": "LTT 1445 A", "collection": "JWST", "proposal_id": "2708"},
+    {"id": "gj486_proposal_1743", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST", "proposal_id": "1743"},
+    {"id": "gj486_proposal_1981", "planet": "GJ 486 b", "target": "GJ 486", "collection": "JWST", "proposal_id": "1981"},
 ]
 
 def mast_post(request_obj):
