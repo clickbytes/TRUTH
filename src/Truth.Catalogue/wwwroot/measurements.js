@@ -2,6 +2,8 @@ const target = document.querySelector("#target");
 const message = document.querySelector("#message");
 const article = document.querySelector("#card");
 const number = new Intl.NumberFormat(undefined, { maximumSignificantDigits: 4 });
+const hours = new Intl.NumberFormat(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const percent = new Intl.NumberFormat(undefined, { style: "percent", maximumFractionDigits: 2 });
 
 function element(tag, value) {
     const node = document.createElement(tag);
@@ -47,6 +49,8 @@ function render(index) {
     document.querySelector("#options").replaceChildren(...options);
     renderScenarios(card);
     document.querySelector("#decision").textContent = card.decision;
+    renderArchiveReadiness(card.archiveReadiness);
+    renderSyntheticVisitPlanning(card.syntheticVisitPlanning);
     document.querySelector("#references").replaceChildren(...card.references.map(reference => {
         const row = element("li");
         const link = element("a", reference.label);
@@ -54,6 +58,65 @@ function render(index) {
         row.append(link, document.createTextNode(" (" + reference.evidence + ")"));
         return row;
     }));
+}
+
+function evidenceLink(label, url) {
+    const link = element("a", label);
+    if (new URL(url).protocol === "https:") link.href = url;
+    return link;
+}
+
+function renderArchiveReadiness(record) {
+    const panel = document.querySelector("#archive-readiness");
+    const details = document.querySelector("#archive-readiness-details");
+    panel.hidden = !record;
+    details.replaceChildren();
+    if (!record) return;
+
+    const facts = element("dl");
+    facts.append(
+        element("dt", "Two e-only visits"),
+        element("dd", hours.format(record.repeatPairAptHours) + " APT charged visit-hours"),
+        element("dt", "Joint visit leads within the ±" + percent.format(record.chargeMatchTolerance) + " charge screen"),
+        element("dd", number.format(record.costMatchedJointVisits) + " of " + number.format(record.archivedJointVisits)),
+        element("dt", "Archived e-only repeat visits"),
+        element("dd", number.format(record.archivedRepeatVisits)),
+        element("dt", "Optimistic ceiling for disjoint blocks"),
+        element("dd", number.format(record.optimisticDisjointBlockCeiling) +
+            " versus an eligibility floor of " + number.format(record.requiredBlockFloor))
+    );
+    const unresolved = element("ul");
+    unresolved.append(...record.unresolvedGaps.map(gap => element("li", gap)));
+    details.replaceChildren(
+        element("p", record.evidence + " · " + record.protocol + " · Unresolved"),
+        facts,
+        element("p", "Unverified before a fair comparison"),
+        unresolved,
+        element("p", "APT charge is not elapsed time or usable exposure. A charge match is not a validated comparison block."),
+        evidenceLink("Archive readiness and evidence limits", record.sourceUrl)
+    );
+}
+
+function renderSyntheticVisitPlanning(record) {
+    const panel = document.querySelector("#synthetic-visit-planning");
+    const details = document.querySelector("#synthetic-visit-planning-details");
+    panel.hidden = !record;
+    details.replaceChildren();
+    if (!record) return;
+
+    const assumptions = "The registered central model assumes a " + percent.format(record.hypotheticalRmsGain) +
+        " RMS reduction, arm-error correlation " + number.format(record.armErrorCorrelation) +
+        " and a common validator with SD " + number.format(record.validatorSdPpm) + " ppm.";
+    const result = "Exact model power at " + number.format(record.largestTestedBlockCount) + " independent blocks is " +
+        percent.format(record.exactModelPowerAtLargestCount) + ". " + (record.firstAdequateBlockCount === null
+            ? "No tested size met the " + percent.format(record.targetPower) + " power gate."
+            : "First tested size meeting the power gate was " + number.format(record.firstAdequateBlockCount) + " blocks.");
+    details.replaceChildren(
+        element("p", record.evidence + " · " + record.protocol + " · Not an observing recommendation"),
+        element("p", assumptions),
+        element("p", result),
+        evidenceLink("Synthetic power model and its assumptions", record.sourceUrl)
+    );
 }
 
 function renderScenarios(card) {

@@ -4,6 +4,16 @@
 
 Open `/measurements.html` to compare registered follow-ups for a current catalogue target. Supply a versioned comparison document with `--measurement-cards <path>` or `TRUTH_CATALOGUE_MEASUREMENT_CARDS`. The app checks the document against the frozen seed SHA-256 and enforces matched budgets. `GET /api/measurements` returns the current catalogue revision, the card document digest and comparisons joined by exact target ID. Evidence links identify archived observations, synthetic forecasts and protocols.
 
+The TRAPPIST-1 e card keeps the original three PRISM options separate from two optional records. `archiveReadiness` is P-0039 metadata for a separate b/e comparison. APT charge matches are not verified event windows or usable exposure. `syntheticVisitPlanning` is P-0040 model power under labeled assumptions, not an observed power estimate or a scheduling recommendation. Neither supplies a preferred option. Existing schema-version 1 sidecars without these properties still load and omit both sections. With no sidecar, all targets still have no published card.
+
+Regenerate the current sidecar into an unused path (optional input order is P-0039, then verified P-0040):
+
+```powershell
+dotnet run --file analysis/GenerateMeasurementCards.cs -- sources/world-catalogue/seed.json results/P-0030-transit-band-choice.json results/P-0035-joint-windows.json runs/next-measurement-replay.json results/P-0039-readiness.json results/P-0040-paired-power.json
+```
+
+The generator checks the P-0039 and P-0040 digests and their provenance linkage before writing. Without either optional source it emits the original card shape. With P-0039 only, it emits archive readiness without synthetic planning. [Readiness audit](../../iterations/I-0039.md) · [Synthetic planning audit](../../iterations/I-0040.md)
+
 Local .NET 10 ASP.NET Core app for a versioned set of exactly 100 catalogue objects. It takes an explicit frozen JSON seed on first start; seed entries use the canonical shape:
 
 ```json
