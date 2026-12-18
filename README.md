@@ -92,7 +92,3 @@ The [native ESO input inventory](iterations/I-0007.md) identifies the NGC 628 PH
 A more sensitive detector does not change the speed of propagation. No algorithm may use future samples or inaccessible ground truth. Report both error and throughput; reject a filter that merely destroys information. Real physical transformations (redshift, Doppler, lensing, absorption) are not automatically errors. All empirical claims need a declared reference, uncertainty, control, reproducible code and independent validation. No unmeasured value is silently treated as known.
 
 Hardware, materials and held-out scientific validation remain open.
-
-## Cross-programme research checkpoint
-
-[Material Time — current research handoff](docs/material-time.md): scoped findings, limitations, local next steps and upstream revision.
